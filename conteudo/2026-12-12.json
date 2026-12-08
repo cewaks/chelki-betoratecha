@@ -1,0 +1,100 @@
+{
+ "data": "2026-12-12",
+ "parasha": {
+  "en": "Miketz",
+  "he": "מקץ"
+ },
+ "blocos": [
+  {
+   "id": "mishna",
+   "titulo": "Mishná",
+   "tituloHe": "משנה",
+   "ref": "Mishnah Negaim 8:2-3",
+   "heRef": "משנה נגעים ח׳:ב׳-ג׳",
+   "he": [
+    "בַּהֶרֶת כַּגְּרִיס וּבָהּ מִחְיָה כָעֲדָשָׁה, פָּרְחָה בְכֻלּוֹ וְאַחַר כָּךְ הָלְכָה לָהּ הַמִּחְיָה, אוֹ שֶׁהָלְכָה לָהּ הַמִּחְיָה וְאַחַר כָּךְ פָּרְחָה בְכֻלּוֹ, טָהוֹר. נוֹלְדָה לוֹ מִחְיָה, טָמֵא. נוֹלַד לוֹ שֵׂעָר לָבָן, רַבִּי יְהוֹשֻׁעַ מְטַמֵּא, וַחֲכָמִים מְטַהֲרִין:",
+    "בַּהֶרֶת וּבָהּ שֵׂעָר לָבָן, פָּרְחָה בְכֻלּוֹ, אַף עַל פִּי שֶׁשֵּׂעָר לָבָן בִּמְקוֹמוֹ, טָהוֹר. בַּהֶרֶת וּבָהּ פִּשְׂיוֹן, פָּרְחָה בְכֻלּוֹ, טָהוֹר. וְכֻלָּן שֶׁחָזְרוּ בָהֶן רָאשֵׁי אֵבָרִים, הֲרֵי אֵלּוּ טְמֵאִין. פָּרְחָה בְמִקְצָתוֹ, טָמֵא. פָּרְחָה בְכֻלּוֹ, טָהוֹר:"
+   ],
+   "fonte": {
+    "he": "Torat Emet 357",
+    "heLicenca": "CC-BY-NC",
+    "en": "Mishnah Yomit by Dr. Joshua Kulp",
+    "enLicenca": "CC-BY"
+   },
+   "pt": [
+    "Uma mancha branca do tamanho de uma grís com carne viva do tamanho de uma lentilha: se [a mancha] se espalhou por todo o corpo e depois a carne viva sumiu, ou a carne viva sumiu e depois [a mancha] se espalhou por todo o corpo — é puro. Se depois surgiu carne viva — impuro. Se surgiu pelo branco — Rabi Yehoshua declara impuro, e os Sábios declaram puro.",
+    "Uma mancha branca com pelo branco que se espalhou por todo o corpo — mesmo que o pelo branco continue no seu lugar — é puro. Uma mancha que tinha expansão (pisyon) e se espalhou por todo o corpo — é puro. E em todos esses casos, se reapareceram as extremidades dos membros, são impuros. Se se espalhou por parte do corpo — impuro; por todo o corpo — puro."
+   ],
+   "explicacao": "Continua a regra de ontem: a mancha que cobre todo o corpo purifica, mesmo que antes houvesse sinais de impureza. Mas se volta a aparecer pele normal (as extremidades), a impureza retorna. O processo da tsaraat não é mecânico: ele depende do estado global da pessoa."
+  },
+  {
+   "id": "guemara",
+   "titulo": "Guemará",
+   "tituloHe": "גמרא",
+   "ref": "Arakhin 25a:1-3",
+   "heRef": "ערכין כ״ה א:א׳-ג׳",
+   "he": [
+    "בְּאֶמְצַע יוֹבֵל, דְּכֹל כַּמָּה דְּלָא מָלְיָא לֵיהּ שָׁנָה לָא מְגָרַע לֵיהּ.",
+    "מַאי קָא מַשְׁמַע לַן, דְּאֵין מְחַשְּׁבִין חֳדָשִׁים עִם הַהֶקְדֵּשׁ? הָא בְּהֶדְיָא קָתָנֵי: ״אֵין מְחַשְּׁבִין חֳדָשִׁים עִם הַהֶקְדֵּשׁ!״ מָה טַעַם קָאָמַר: מָה טַעַם לֹא גּוֹאֲלִין לְאַחַר יוֹבֵל פָּחוֹת מִשָּׁנָה — מִשּׁוּם דְּאֵין מְחַשְּׁבִין חֳדָשִׁים עִם הַהֶקְדֵּשׁ.",
+    "אֵין מְחַשְּׁבִין חֳדָשִׁים וְכוּ׳. תָּנוּ רַבָּנַן: מִנַּיִן שֶׁאֵין מְחַשְּׁבִין חֳדָשִׁים עִם הַהֶקְדֵּשׁ? תַּלְמוּד לוֹמַר: ״וְחִשַּׁב לוֹ הַכֹּהֵן אֶת הַכֶּסֶף עַל פִּי הַשָּׁנִים הַנּוֹתָרוֹת״ — שָׁנִים אַתָּה מְחַשֵּׁב, וְאִי אַתָּה מְחַשֵּׁב חֳדָשִׁים."
+   ],
+   "fonte": {
+    "he": "William Davidson Edition - Vocalized Aramaic",
+    "heLicenca": "CC-BY-NC",
+    "en": "William Davidson Edition - English",
+    "enLicenca": "CC-BY-NC"
+   },
+   "daf": "Arakhin 25",
+   "pt": [
+    "[A Mishná fala de] no meio do ciclo do Jubileu: enquanto não se completa um ano, não se desconta dele.",
+    "O que [a Mishná] nos ensina? Que não se contam meses a favor [de quem paga] ao Templo? Isso já está ensinado explicitamente: 'não se contam meses com o hekdesh'! [Resposta:] Ela explica o motivo: por que não se resgata depois do Jubileu por menos de um ano? Porque não se contam meses com o hekdesh.",
+    "'Não se contam meses' etc. Os Sábios ensinaram: de onde se aprende que não se contam meses com o hekdesh? Diz o versículo: 'E o cohen calculará para ele o dinheiro conforme os anos que restam' (Vayikrá 27:18) — anos você calcula, meses você não calcula."
+   ],
+   "explicacao": "Um campo herdado que foi consagrado é resgatado por um preço fixo por ano até o Jubileu (cinquenta siclos por área de semeadura, divididos pelos anos). A Guemará ensina que se arredonda sempre a favor do Templo: um ano incompleto não baixa o preço. Quem dá ao sagrado não fica fazendo conta de meses."
+  },
+  {
+   "id": "halacha",
+   "titulo": "Halachá",
+   "tituloHe": "הלכה",
+   "ref": "Shulchan Arukh, Orach Chayim 302:4-6",
+   "heRef": "שולחן ערוך, אורח חיים ש״ב:ד׳-ו׳",
+   "he": [
+    "מַכְבֵּשׁ  הוּא כְּלִי שֶׁכּוֹבְשִׁין בּוֹ בְּגָדִים אַחַר הַכְּבִיסָה, וְהֵם שְׁתֵּי לוּחוֹת זֶה עַל זֶה וְהַבְּגָדִים בֵּינֵיהֶם,  שֶׁל בַּעַל הַבַּיִת, מַתִּירִין אוֹתוֹ לִטֹּל מִמֶּנּוּ בְּגָדִים לְצֹרֶךְ הַשַּׁבָּת; וְשֶׁל אֻמָּן, אָסוּר מִפְּנֵי שֶׁהוּא תָּחוּב בְּחָזְקָה וְהַתָּרָתוֹ דּוֹמָה לִסְתִירָה.",
+    "חָלוּק לְאַחַר כְּבִיסָה הוּא מִתְקַשֶּׁה וּמְשַׁפְשְׁפִים אוֹתוֹ בַּיָּדַיִם לְרַכְּכוֹ, מֻתָּר לַעֲשׂוֹתוֹ בְּשַׁבָּת שֶׁאֵינוֹ מִתְכַּוֵּן אֶלָּא לְרַכְּכוֹ. אֲבָל סוּדָר אָסוּר, מִפְּנֵי שֶׁמִּתְכַּוֵּן לְצַחְצְחוֹ וְהָוֵי כִּמְלַבֵּן.  הַגָּה: וְכוֹבָעִים וּשְׁאָר   כְּלֵי פִּשְׁתָּן דִּינָן כְּסוּדָר  (בֵּית יוֹסֵף בְּשֵׁם ש\"ל).",
+    "טִיט שֶׁעַל רַגְלוֹ,  אוֹ עַל מִנְעָלָיו,  (בֵּית יוֹסֵף וְר' יְרוּחָם חי\"ג) מְקַנְּחוֹ בַּכֹּתֶל אֲבָל לֹא בַּקַּרְקַע, דִּלְמָא אָתֵי לְאַשְׁווּיֵי גּוּמוֹת. וְיֵשׁ מִי שֶׁאוֹסֵר אַף בְּכֹתֶל.  הַגָּה: וְיֵשׁ מִי שֶׁמַּתִּיר בִּשְׁנֵיהֶם,  (הָרֹא\"שׁ).   וְהוּא הַדִּין דְּמֻתָּר לַהֲסִירוֹ בִּמְעַט   חֶרֶס הָרָאוּי לְטַלְטֵל,  (רַבִּי יְרוּחָם חי\"ג)."
+   ],
+   "fonte": {
+    "he": "Torat Emet 363",
+    "heLicenca": "CC-BY-NC",
+    "en": "Sefaria Community Translation",
+    "enLicenca": "CC0"
+   },
+   "pt": [
+    "Uma prensa — um utensílio em que se apertam as roupas depois de lavadas, formado por duas tábuas uma sobre a outra com as roupas entre elas: a de um dono de casa pode ser solta para tirar dela roupas para o Shabat; mas a de um artesão é proibida, pois está apertada com força e soltá-la parece com demolir.",
+    "Uma camisa que endureceu depois de lavada e que se esfrega com as mãos para amaciá-la — é permitido fazer isso no Shabat, pois a intenção é só amaciar. Mas um lenço é proibido, pois a intenção é fazê-lo brilhar, e é como branquear. Rema: chapéus e outras peças de linho têm a lei do lenço (Beit Yossef).",
+    "Barro no pé ou nos sapatos (Beit Yossef e Rabeinu Yerucham) pode ser limpo na parede, mas não no chão, para que não venha a nivelar buracos no chão. E há quem proíba mesmo na parede. Rema: há quem permita nos dois (Rosh); e também é permitido tirá-lo com um pedaço de caco que pode ser carregado (Rabeinu Yerucham)."
+   ],
+   "explicacao": "Três melachot aparecem aqui disfarçadas: soltar uma prensa firme lembra 'demolir' (setirá), esfregar um tecido para ficar bonito lembra 'lavar/branquear' (melaben), e esfregar o pé no chão pode acabar 'nivelando a terra' (parte de arar ou construir). A halachá olha para o que o gesto parece e para onde ele pode levar."
+  },
+  {
+   "id": "avot",
+   "titulo": "Pirkei Avot",
+   "tituloHe": "פרקי אבות",
+   "ref": "Pirkei Avot 1:5",
+   "heRef": "משנה אבות א׳:ה׳",
+   "he": [
+    "יוֹסֵי בֶן יוֹחָנָן אִישׁ יְרוּשָׁלַיִם אוֹמֵר, יְהִי בֵיתְךָ פָתוּחַ לִרְוָחָה, וְיִהְיוּ עֲנִיִּים בְּנֵי בֵיתֶךָ, וְאַל תַּרְבֶּה שִׂיחָה עִם הָאִשָּׁה. בְּאִשְׁתּוֹ אָמְרוּ, קַל וָחֹמֶר בְּאֵשֶׁת חֲבֵרוֹ. מִכָּאן אָמְרוּ חֲכָמִים, כָּל זְמַן שֶׁאָדָם מַרְבֶּה שִׂיחָה עִם הָאִשָּׁה, גּוֹרֵם רָעָה לְעַצְמוֹ, וּבוֹטֵל מִדִּבְרֵי תוֹרָה, וְסוֹפוֹ יוֹרֵשׁ גֵּיהִנֹּם:"
+   ],
+   "fonte": {
+    "he": "Torat Emet 357",
+    "heLicenca": "CC-BY-NC",
+    "en": "Mishnah Yomit by Dr. Joshua Kulp",
+    "enLicenca": "CC-BY"
+   },
+   "pt": [
+    "Yossi ben Yochanan, de Jerusalém, diz: que tua casa esteja aberta de par em par, que os pobres sejam como gente da tua casa, e não multipliques conversa com a mulher. Disseram isso sobre a própria esposa — quanto mais sobre a esposa do próximo. Daqui disseram os Sábios: todo aquele que multiplica conversa com a mulher causa mal a si mesmo, deixa de lado as palavras da Torá e acaba herdando o Guehinom."
+   ],
+   "explicacao": "Hospitalidade sem cálculo: os pobres não são 'visitas', são da casa. A segunda parte fala de conversa fútil (sichá) — o comentário clássico entende que se trata de conversa vazia que toma o lugar da Torá e da intimidade verdadeira, e não de falar com a esposa sobre o que importa."
+  }
+ ]
+}

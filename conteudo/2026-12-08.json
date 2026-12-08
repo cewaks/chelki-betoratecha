@@ -1,0 +1,100 @@
+{
+ "data": "2026-12-08",
+ "parasha": {
+  "en": "Miketz",
+  "he": "מקץ"
+ },
+ "blocos": [
+  {
+   "id": "mishna",
+   "titulo": "Mishná",
+   "tituloHe": "משנה",
+   "ref": "Mishnah Negaim 6:7-8",
+   "heRef": "משנה נגעים ו׳:ז׳-ח׳",
+   "he": [
+    "עֶשְׂרִים וְאַרְבָּעָה רָאשֵׁי אֵבָרִין בָּאָדָם שֶׁאֵינָן מִטַּמְּאִין מִשּׁוּם מִחְיָה, רָאשֵׁי אֶצְבְּעוֹת יָדַיִם וְרַגְלַיִם, וְרָאשֵׁי אָזְנַיִם, וְרֹאשׁ הַחֹטֶם, וְרֹאשׁ הַגְּוִיָּה, וְרָאשֵׁי הַדַּדִּים שֶׁבָּאִשָּׁה. רַבִּי יְהוּדָה אוֹמֵר, אַף שֶׁל אִישׁ. רַבִּי אֱלִיעֶזֶר אוֹמֵר, אַף הַיַּבָּלוֹת וְהַדִּלְדּוּלִין אֵינָן מִטַּמְּאִין מִשּׁוּם מִחְיָה:",
+    "אֵלּוּ מְקוֹמוֹת בָּאָדָם שֶׁאֵינָן מִטַּמְּאִין בְּבַהֶרֶת, תּוֹךְ הָעַיִן, תּוֹךְ הָאֹזֶן, תּוֹךְ הַחֹטֶם, תּוֹךְ הַפֶּה, הַקְּמָטִין, וְהַקְּמָטִין שֶׁבַּצַּוָּאר, תַּחַת הַדַּד, וּבֵית הַשֶּׁחִי, כַּף הָרֶגֶל, וְהַצִּפֹּרֶן, הָרֹאשׁ, וְהַזָּקָן, הַשְּׁחִין וְהַמִּכְוָה וְהַקֶּדַח הַמּוֹרְדִין, אֵינָן מִטַּמְּאִין בַּנְּגָעִים, וְאֵינָן מִצְטָרְפִים בַּנְּגָעִים, וְאֵין הַנֶּגַע פּוֹשֶׂה לְתוֹכָן, וְאֵינָן מִטַּמְּאִין מִשּׁוּם מִחְיָה, וְאֵינָן מְעַכְּבִין אֶת הַהוֹפֵךְ כֻּלּוֹ לָבָן. חָזַר הָרֹאשׁ וְהַזָּקָן וְנִקְרְחוּ, הַשְּׁחִין וְהַמִּכְוָה וְהַקֶּדַח וְנַעֲשׂוּ צָרֶבֶת, הֲרֵי אֵלּוּ מִטַּמְּאִין בַּנְּגָעִים, וְאֵינָן מִצְטָרְפִין בַּנְּגָעִים, וְאֵין הַנֶּגַע פּוֹשֶׂה לְתוֹכָן, וְאֵינָן מִטַּמְּאִין מִשּׁוּם מִחְיָה, אֲבָל מְעַכְּבִין אֶת הַהוֹפֵךְ כֻּלּוֹ לָבָן. הָרֹאשׁ וְהַזָּקָן עַד שֶׁלֹּא הֶעֱלוּ שֵׂעָר, וְהַדִּלְדּוּלִין שֶׁבָּרֹאשׁ וְשֶׁבַּזָּקָן, נִדּוֹנִים כְּעוֹר הַבָּשָׂר:"
+   ],
+   "fonte": {
+    "he": "Torat Emet 357",
+    "heLicenca": "CC-BY-NC",
+    "en": "Mishnah Yomit by Dr. Joshua Kulp",
+    "enLicenca": "CC-BY"
+   },
+   "pt": [
+    "Há vinte e quatro extremidades de membros no corpo humano que não se tornam impuras por causa de carne viva (michyá): as pontas dos dedos das mãos e dos pés, as pontas das orelhas, a ponta do nariz, a ponta do membro, e os mamilos da mulher. Rabi Yehudá diz: também os do homem. Rabi Eliézer diz: também verrugas e verrugas pendentes não se tornam impuras por causa de carne viva.",
+    "Estes são os lugares do corpo que não se tornam impuros por uma mancha branca (baheret): o interior do olho, o interior da orelha, o interior do nariz, o interior da boca, as rugas e as dobras do pescoço, debaixo do seio, a axila, a sola do pé, a unha, a cabeça e a barba, o furúnculo, a queimadura e a ferida que estão supurando. Esses não se tornam impuros pelas manchas, não se somam a outras manchas, a mancha não é considerada como se espalhando para dentro deles, não se tornam impuros por carne viva, e não impedem que a pessoa seja considerada como tendo ficado toda branca. Se depois a cabeça ou a barba ficaram calvas, ou o furúnculo, a queimadura ou a ferida viraram cicatriz, então se tornam impuros pelas manchas, mas não se somam a outras manchas, a mancha não se espalha para dentro deles e não se tornam impuros por carne viva — porém impedem que a pessoa seja considerada toda branca. A cabeça e a barba antes de crescer pelo, e as verrugas pendentes da cabeça e da barba, são julgadas como a pele comum do corpo."
+   ],
+   "explicacao": "O tratado Negaim trata da tsaraat (Vayikrá 13), uma afecção espiritual da pele examinada pelo cohen. Um dos sinais de impureza é a 'michyá' — um pedaço de carne viva dentro da mancha. A Mishná ensina que só se avalia uma mancha onde a pele é plana e visível ao cohen; nas extremidades e em lugares escondidos (dobras, dentro do olho, da boca) o exame não se aplica, porque a Torá diz 'em toda a visão dos olhos do cohen'."
+  },
+  {
+   "id": "guemara",
+   "titulo": "Guemará",
+   "tituloHe": "גמרא",
+   "ref": "Arakhin 21a:1-3",
+   "heRef": "ערכין כ״א א:א׳-ג׳",
+   "he": [
+    "הִקְדִּישׁוֹ הַדָּר בּוֹ — מַעֲלֶה שָׂכָר לַהֶקְדֵּשׁ. הִקְדִּישׁוֹ הַדָּר בּוֹ? הֵיכִי מָצֵי מַקְדֵּישׁ לֵהּ? ״אִישׁ כִּי יַקְדִּישׁ בֵּיתוֹ קֹדֶשׁ״ אָמַר רַחֲמָנָא, מָה בֵּיתוֹ בִּרְשׁוּתוֹ — אַף כֹּל בִּרְשׁוּתוֹ! הָכִי קָאָמַר: הִקְדִּישׁוֹ מַשְׂכִּיר — הַדָּר בּוֹ מַעֲלֶה שָׂכָר לַהֶקְדֵּשׁ.",
+    "הִקְדִּישׁוֹ מַשְׂכִּיר, הֵיכִי דָּיַיר בֵּיהּ? בִּמְעִילָה קָאֵי! וְתוּ מַעֲלֶה שָׂכָר לַהֶקְדֵּשׁ? כֵּיוָן דִּמְעַל בֵּיהּ, נָפֵיק לֵיהּ שָׂכָר לְחוּלִּין!",
+    "דְּאָמַר: ״לִכְשֶׁיָּבֹא שְׂכָרוֹ יִקְדַּשׁ״, וְהָא אֵין אָדָם מַקְדִּישׁ דָּבָר שֶׁלֹּא בָּא לָעוֹלָם!"
+   ],
+   "fonte": {
+    "he": "William Davidson Edition - Vocalized Aramaic",
+    "heLicenca": "CC-BY-NC",
+    "en": "William Davidson Edition - English",
+    "enLicenca": "CC-BY-NC"
+   },
+   "daf": "Arakhin 21",
+   "pt": [
+    "Se aquele que mora na casa a consagrou — ele paga o aluguel ao Templo (hekdesh). A Guemará se espanta: o morador a consagrou? Como ele pode consagrá-la? A Torá diz: 'Quando um homem consagrar a sua casa como santa' (Vayikrá 27:14) — assim como 'sua casa' está em sua posse, também tudo o que se consagra precisa estar em sua posse! Responde: é isto que a baraita quer dizer — se o dono que aluga a casa a consagrou, quem mora nela paga o aluguel ao Templo.",
+    "Pergunta: se o dono que aluga a consagrou, como o inquilino pode continuar morando nela? Ele estaria cometendo me'ilá (uso indevido de bem consagrado)! E mais: por que pagaria o aluguel ao Templo? Assim que cometeu me'ilá, o dinheiro do aluguel já sai para o profano!",
+    "Responde: trata-se de quando o dono disse 'quando o aluguel chegar a mim, que seja consagrado'. Pergunta: mas uma pessoa não pode consagrar algo que ainda não veio ao mundo!"
+   ],
+   "explicacao": "O tema é o hekdesh — bens dedicados ao Templo. Um princípio importante aparece aqui: 'ein adam makdish davar shelo ba laolam' — não se pode consagrar algo que ainda não existe (como um aluguel futuro). A Guemará continua no daf respondendo a essa dificuldade; quem quiser, pode abrir o daf completo na Sefaria."
+  },
+  {
+   "id": "halacha",
+   "titulo": "Halachá",
+   "tituloHe": "הלכה",
+   "ref": "Shulchan Arukh, Orach Chayim 301:43-45",
+   "heRef": "שולחן ערוך, אורח חיים ש״א:מ״ג-מ״ה",
+   "he": [
+    "הַמּוֹצֵא סֵפֶר תּוֹרָה בַּשָּׂדֶה, אִם אֵינוֹ שְׁעַת סַכָּנָה יוֹשֵׁב וּמְשַׁמְּרוֹ וּמַחְשִׁיךְ עָלָיו  לְשׁוֹן הָרַמְבָּ\"ם: וּבְסַכָּנָה מַנִּיחוֹ וְהוֹלֵךְ לוֹ.  וְאִם הָיוּ גְּשָׁמִים יוֹרְדִים, מִתְעַטֵּף בְּעוֹר וְחוֹזֵר וּמְכַסֶה אוֹתוֹ, וְנִכְנָס בּוֹ.",
+    "הַבָּא לְהַצִּיל כֵּלָיו מִפְּנֵי הַדְּלֵקָה לוֹבֵשׁ כָּל מַה שֶּׁיָּכוֹל לִלְבֹּשׁ, וְעוֹטֵף כָּל מַה שֶּׁיָּכוֹל לַעֲטֹף, וּפוֹשֵׁט, וְחוֹזֵר וְלוֹבֵשׁ וּמוֹצִיא.",
+    "מִי שֶׁנִּשְׁרוּ כֵּלָיו בְּמַיִם, הוֹלֵךְ בָּהֶם וְאֵינוֹ חוֹשֵׁשׁ שֶׁמָּא יָבֹא לִידֵי סְחִיטָה. וְלֹא יִשְׁטְחֵם לְנַגְּבָם, מִפְּנֵי מַרְאִית הָעַיִן, שֶׁלֹּא יַחְשְׁדוּהוּ שֶׁכִּבְּסָן בְּשַׁבָּת. וַאֲפִלּוּ בְּחַדְרֵי חֲדָרִים, שֶׁאֵין שָׁם רוֹאִים, אָסוּר. וְלֹא אָסְרוּ אֶלָּא לְשָׁטְחָן בְּשַׁבָּת, אֲבָל אִם שָׁטַח מֵעֶרֶב שַׁבָּת כֵּלִים הַמְכֻבָּסִים, אֵינוֹ חַיָּב לְסַלְּקָן בְּשַׁבָּת."
+   ],
+   "fonte": {
+    "he": "Torat Emet 363",
+    "heLicenca": "CC-BY-NC",
+    "en": "Sefaria Community Translation",
+    "enLicenca": "CC0"
+   },
+   "pt": [
+    "Quem encontra um Sefer Torá no campo [no Shabat], se não for um momento de perigo, senta-se e o guarda até escurecer (palavras do Rambam: e em momento de perigo, deixa-o e vai embora). E se estiver chovendo, cobre-o com uma pele, volta, cobre-o e o leva para dentro.",
+    "Quem vem salvar suas roupas de um incêndio [no Shabat] veste tudo o que puder vestir, enrola-se em tudo o que puder enrolar, tira, volta a vestir e leva para fora.",
+    "Aquele cujas roupas caíram na água pode continuar andando com elas, e não se teme que venha a torcê-las. Mas não as estenda para secar, por causa de mar'it ha'ayin (aparência), para que não suspeitem que as lavou no Shabat. E mesmo num quarto bem fechado, onde ninguém vê, é proibido. Só proibiram estendê-las no Shabat; mas se estendeu roupas lavadas na véspera do Shabat, não é obrigado a recolhê-las no Shabat."
+   ],
+   "explicacao": "Siman 301 trata do que se pode usar e carregar no Shabat. Repare no princípio de mar'it ha'ayin: algo permitido em si pode ser proibido quando parece uma transgressão (estender roupa molhada parece lavar roupa). Os Sábios aplicaram isso até em lugar fechado, para não fazer distinções."
+  },
+  {
+   "id": "avot",
+   "titulo": "Pirkei Avot",
+   "tituloHe": "פרקי אבות",
+   "ref": "Pirkei Avot 1:1",
+   "heRef": "משנה אבות א׳:א׳",
+   "he": [
+    "משֶׁה קִבֵּל תּוֹרָה מִסִּינַי, וּמְסָרָהּ לִיהוֹשֻׁעַ, וִיהוֹשֻׁעַ לִזְקֵנִים, וּזְקֵנִים לִנְבִיאִים, וּנְבִיאִים מְסָרוּהָ לְאַנְשֵׁי כְנֶסֶת הַגְּדוֹלָה. הֵם אָמְרוּ שְׁלשָׁה דְבָרִים, הֱווּ מְתוּנִים בַּדִּין, וְהַעֲמִידוּ תַלְמִידִים הַרְבֵּה, וַעֲשׂוּ סְיָג לַתּוֹרָה:"
+   ],
+   "fonte": {
+    "he": "Torat Emet 357",
+    "heLicenca": "CC-BY-NC",
+    "en": "Mishnah Yomit by Dr. Joshua Kulp",
+    "enLicenca": "CC-BY"
+   },
+   "pt": [
+    "Moshé recebeu a Torá no Sinai e a transmitiu a Yehoshua; Yehoshua aos anciãos; os anciãos aos profetas; e os profetas a transmitiram aos Homens da Grande Assembleia. Eles disseram três coisas: sejam ponderados no julgamento, formem muitos alunos e façam uma cerca em volta da Torá."
+   ],
+   "explicacao": "Avot começa com a corrente da tradição: a Torá Oral é uma herança recebida e passada adiante, elo por elo. Os três conselhos são para quem ensina e decide: não ter pressa em julgar, multiplicar o estudo e proteger a Torá com precauções."
+  }
+ ]
+}

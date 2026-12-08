@@ -1,0 +1,98 @@
+{
+ "data": "2026-12-14",
+ "parasha": {
+  "en": "Vayigash",
+  "he": "ויגש"
+ },
+ "blocos": [
+  {
+   "id": "mishna",
+   "titulo": "Mishná",
+   "tituloHe": "משנה",
+   "ref": "Mishnah Negaim 8:6-7",
+   "heRef": "משנה נגעים ח׳:ו׳-ז׳",
+   "he": [
+    "שְׁתֵּי בֶהָרוֹת, אַחַת טְמֵאָה וְאַחַת טְהוֹרָה, פָּרְחָה מִזּוֹ לָזוֹ וְאַחַר כָּךְ פָּרְחָה בְכֻלּוֹ, טָהוֹר. בִּשְׂפָתוֹ הָעֶלְיוֹנָה, בִּשְׂפָתוֹ הַתַּחְתּוֹנָה, בִּשְׁתֵּי אֶצְבְּעוֹתָיו, בִּשְׁנֵי רִיסֵי עֵינָיו, אַף עַל פִּי שֶׁמְּדֻבָּקִים זֶה לָזֶה וְהֵם נִרְאִים כְּאֶחָד, טָהוֹר. פָּרְחָה בְכֻלּוֹ, אֲבָל לֹא בַבֹּהַק, טָמֵא. חָזְרוּ בוֹ רָאשֵׁי אֵבָרִים כְּמִין בֹּהַק, טָהוֹר. חָזְרוּ בוֹ רָאשֵׁי אֵבָרִים פָּחוֹת מִכָּעֲדָשָׁה, רַבִּי מֵאִיר מְטַמֵּא. וַחֲכָמִים אוֹמְרִים, בֹּהַק פָּחוֹת מִכָּעֲדָשָׁה, סִימַן טֻמְאָה בַתְּחִלָּה, וְאֵין סִימַן טֻמְאָה בַסּוֹף:",
+    "הַבָּא כֻלּוֹ לָבָן, יַסְגִּיר. נוֹלַד לוֹ שֵׂעָר לָבָן, יַחְלִיט. הִשְׁחִירוּ שְׁתֵּיהֶם אוֹ אַחַת מֵהֶן, הִקְצִירוּ שְׁתֵּיהֶן אוֹ אַחַת מֵהֶן, נִסְמַךְ הַשְּׁחִין לִשְׁתֵּיהֶן אוֹ לְאַחַת מֵהֶן, הִקִּיף הַשְּׁחִין אֶת שְׁתֵּיהֶן אוֹ אֶת אַחַת מֵהֶן, אוֹ חִלְּקָן הַשְּׁחִין וּמִחְיַת הַשְּׁחִין הַמִּכְוָה וּמִחְיַת הַמִּכְוָה וְהַבֹּהַק. נוֹלַד לוֹ מִחְיָה אוֹ שֵׂעָר לָבָן, טָמֵא. לֹא נוֹלַד לוֹ לֹא מִחְיָה וְלֹא שֵׂעָר לָבָן, טָהוֹר. וְכֻלָּן שֶׁחָזְרוּ בָהֶן רָאשֵׁי אֵבָרִים, הֲרֵי אֵלּוּ כְמוֹת שֶׁהָיוּ. פָּרְחָה בְמִקְצָתוֹ, טָמֵא. פָּרְחָה בְכֻלּוֹ, הֲרֵי הוּא טָהוֹר:"
+   ],
+   "fonte": {
+    "he": "Torat Emet 357",
+    "heLicenca": "CC-BY-NC",
+    "en": "Mishnah Yomit by Dr. Joshua Kulp",
+    "enLicenca": "CC-BY"
+   },
+   "pt": [
+    "Duas manchas brancas, uma impura e uma pura, que se espalharam uma até a outra e depois se espalharam por todo o corpo — é puro. [Manchas] no lábio superior e no inferior, em dois dedos, nas duas pálpebras — mesmo que estejam grudadas uma na outra e pareçam uma só — é puro. Se se espalhou por todo o corpo, mas não sobre o bohak (mancha esbranquiçada inofensiva) — é impuro. Se reapareceram as extremidades dos membros com aparência de bohak — é puro. Se reapareceram as extremidades dos membros em menos que uma lentilha — Rabi Meir declara impuro; e os Sábios dizem: bohak de menos de uma lentilha é sinal de impureza no começo, mas não é sinal de impureza no fim.",
+    "Quem vem [ao cohen] todo branco é isolado. Se surgiu pelo branco, é declarado impuro. Se [os dois pelos] escureceram, os dois ou um deles; se encurtaram, os dois ou um deles; se um furúnculo encostou nos dois ou num deles; se um furúnculo cercou os dois ou um deles; ou se os separou um furúnculo, a carne viva do furúnculo, uma queimadura, a carne viva da queimadura ou um bohak — [é puro]. Se surgiu carne viva ou pelo branco, é impuro; se não surgiu nem carne viva nem pelo branco, é puro. E em todos esses casos em que reapareceram as extremidades dos membros, ficam como eram. Se se espalhou por parte do corpo, impuro; por todo o corpo, é puro."
+   ],
+   "explicacao": "Termina o capítulo 8 com casos-limite: manchas que se juntam, manchas que parecem uma só, e o bohak — uma descoloração inofensiva que não é tsaraat. O pelo branco como sinal de impureza exige dois pelos brancos, longos e dentro da mancha; qualquer alteração neles anula o sinal."
+  },
+  {
+   "id": "guemara",
+   "titulo": "Guemará",
+   "tituloHe": "גמרא",
+   "ref": "Arakhin 27a:1-2",
+   "heRef": "ערכין כ״ז א:א׳-ב׳",
+   "he": [
+    "וְהָכָא קְרָא אַשְׁכֻּחַ וּדְרֻשׁי: לִכְתּוֹב רַחֲמָנָא ״אִם מִשְּׂדֵה מִקְנָתוֹ אֲשֶׁר לֹא שְׂדֵה אֲחוּזָּתוֹ״, אִי נָמֵי: ״אֲשֶׁר לֹא שְׂדֵה אֲחוּזָּה״, מַאי ״מִשְּׂדֵה אֲחֻזָּתוֹ״? שָׂדֶה שֶׁאֵינָהּ רְאוּיָה לִהְיוֹת שְׂדֵה אֲחוּזָּה, יָצְתָה זוֹ שֶׁרְאוּיָה לִהְיוֹת שְׂדֵה אֲחוּזָּה.",
+    "הַכֹּהֲנִים וְהַלְוִיִּם מַקְדִּישִׁין לְעוֹלָם וְכוּ׳. בִּשְׁלָמָא גּוֹאֲלִין אִצְטְרִיךְ, לְאַפּוֹקֵי מִדְּיִשְׂרָאֵל דְּלָא פָּרְקִי אֶלָּא עַד יוֹבֵל, קָא מַשְׁמַע לַן דְּכֹהֲנִים וּלְוִיִּם גּוֹאֲלִין לְעוֹלָם. אֶלָּא מַקְדִּישִׁין, מַאי אִירְיָא כֹּהֲנִים וּלְוִיִּם? אֲפִילּוּ יִשְׂרָאֵל נָמֵי!"
+   ],
+   "fonte": {
+    "he": "William Davidson Edition - Vocalized Aramaic",
+    "heLicenca": "CC-BY-NC",
+    "en": "William Davidson Edition - English",
+    "enLicenca": "CC-BY-NC"
+   },
+   "daf": "Arakhin 27",
+   "pt": [
+    "E aqui [os Sábios] encontraram um versículo e o interpretaram: a Torá poderia ter escrito 'se [consagrar] um campo comprado, que não é o campo da sua herança', ou 'que não é campo de herança'. Por que [escreveu] 'que não é do campo da sua herança'? [Para ensinar:] um campo que não está destinado a ser campo de herança [é tratado como comprado] — excluindo este, que está destinado a ser campo de herança.",
+    "'Os cohanim e os leviim consagram sempre' etc. Está bem que [a Mishná precisou ensinar que] resgatam [sempre] — para excluir o israelita, que só resgata até o Jubileu; ela nos ensina que cohanim e leviim resgatam sempre. Mas consagrar — por que justamente cohanim e leviim? Até um israelita [pode consagrar sempre]!"
+   ],
+   "explicacao": "O primeiro trecho é sobre um filho que comprou o campo do pai e o consagrou antes de herdá-lo: já conta como 'campo de herança' porque está destinado a sê-lo. O segundo começa a tratar dos cohanim e leviim, cujos campos têm regras próprias, já que eles não receberam porção de terra como as outras tribos."
+  },
+  {
+   "id": "halacha",
+   "titulo": "Halachá",
+   "tituloHe": "הלכה",
+   "ref": "Shulchan Arukh, Orach Chayim 302:10-12",
+   "heRef": "שולחן ערוך, אורח חיים ש״ב:י׳-י״ב",
+   "he": [
+    "הָרוֹחֵץ יָדָיו, טוֹב לְנַגְּבָם בְּכֹחַ זוֹ בְּזוֹ וּלְהָסִיר מֵהֶם הַמַּיִם כְּפִי יְכָלְתּוֹ קֹדֶם שֶׁיְּקַנְּחָם בְּמַפָּה.  הַגָּה: וְיֵשׁ שֶׁכָּתְבוּ דְּאֵין לָחוּשׁ לָזֶה, דְּלֹא אָמְרֵי' שְׁרִיַּת בֶּגֶד זֶהוּ כִּבּוּסוֹ בְּכִי הַאי גַּוְנָא, דְּאֵין זֶה רַק דֶּרֶךְ   לִכְלוּךְ, וְכֵן נוֹהֲגִין  (טוּר וּבֵית יוֹסֵף וְאָגוּר).   לָכֵן מֻתָּר   לְנַגֵּב יָדָיו בְּבֶגֶד שֶׁהֵטִיל בּוֹ תִּינוֹק   מֵי רַגְלַיִם,   כְּדֵי לְבַטְּלָם שֶׁאֵין זֶה רַק דֶּרֶךְ לִכְלוּךְ בְּעָלְמָא.  (טוּר)  אֲבָל אָסוּר לִתֵּן   מַיִם מַמָּשׁ עַל הַמֵּי רַגְלַיִם כְּדֵי לְבַטְּלָם  (הַגָּהוֹת מַיְמוֹנִי פכ\"ב וְתו' פ' ח' שְׁרָצִים).",
+    "מִי שֶׁנִּתְלַכְלְכָה יָדוֹ בְּטִיט, מְקַנְּחָהּ בִּזְנַב הַסוּס וּבִזְנַב הַפָּרָה וּבְמַפָּה הַקָּשָׁה הָעֲשׂוּיָה לֶאֱחֹז בָּהּ קוֹצִים; אֲבָל לֹא בְּמַפָּה שֶׁמְּקַנְּחִים בָּהּ יָדַיִם, שֶׁלֹּא יַעֲשֶׂה כַּדֶּרֶךְ שֶׁהוּא עוֹשֶׂה בְּחֹל וְיָבֹא לְכַבֵּס הַמַּפָּה.",
+    "אָסוּר לְנַגֵּב כּוֹס שֶׁהָיָה בּוֹ מַיִם אוֹ יַיִן, בְּמַפָּה, מִשּׁוּם דְּאָתֵי לִידֵי סְחִיטָה."
+   ],
+   "fonte": {
+    "he": "Torat Emet 363",
+    "heLicenca": "CC-BY-NC",
+    "en": "Sefaria Community Translation",
+    "enLicenca": "CC0"
+   },
+   "pt": [
+    "Quem lava as mãos, é bom esfregá-las com força uma na outra e tirar delas a água o quanto puder antes de enxugá-las numa toalha. Rema: e há quem escreva que não é preciso se preocupar com isso, pois não se diz que 'molhar o tecido é lavá-lo' nesse caso, já que é um modo de sujar; e assim é o costume (Tur, Beit Yossef e Agur). Por isso é permitido secar as mãos numa roupa em que uma criança urinou, para anular [a urina], pois isso não passa de um modo de sujar (Tur). Mas é proibido pôr água diretamente sobre a urina para anulá-la.",
+    "Quem sujou a mão de barro pode limpá-la no rabo do cavalo, no rabo da vaca ou num pano áspero feito para segurar espinhos; mas não num pano de enxugar as mãos, para que não faça como faz nos dias comuns e venha a lavar o pano.",
+    "É proibido enxugar com um pano um copo que tinha água ou vinho, porque pode chegar a torcer [o pano]."
+   ],
+   "explicacao": "Molhar um tecido pode contar como lavá-lo — mas não quando o ato é 'de sujar' (derech lichluch), como enxugar as mãos. Daí o costume de usar toalha normalmente no Shabat. Enxugar o copo é diferente: o pano fica bem molhado e a pessoa tende a torcê-lo."
+  },
+  {
+   "id": "avot",
+   "titulo": "Pirkei Avot",
+   "tituloHe": "פרקי אבות",
+   "ref": "Pirkei Avot 1:7",
+   "heRef": "משנה אבות א׳:ז׳",
+   "he": [
+    "נִתַּאי הָאַרְבֵּלִי אוֹמֵר, הַרְחֵק מִשָּׁכֵן רָע, וְאַל תִּתְחַבֵּר לָרָשָׁע, וְאַל תִּתְיָאֵשׁ מִן הַפֻּרְעָנוּת:"
+   ],
+   "fonte": {
+    "he": "Torat Emet 357",
+    "heLicenca": "CC-BY-NC",
+    "en": "Mishnah Yomit by Dr. Joshua Kulp",
+    "enLicenca": "CC-BY"
+   },
+   "pt": [
+    "Nitai, de Arbel, diz: afasta-te de um vizinho mau, não te associes ao ímpio, e não desesperes da punição."
+   ],
+   "explicacao": "O ambiente forma a pessoa — por isso a escolha de vizinhos e amigos é uma questão espiritual. 'Não desesperes da punição' tem duas leituras: não ache que o mal fica impune, e também, quando vier um sofrimento, não perca a esperança — ele passa."
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "data": "2026-12-11",
+ "parasha": {
+  "en": "Miketz",
+  "he": "מקץ"
+ },
+ "blocos": [
+  {
+   "id": "mishna",
+   "titulo": "Mishná",
+   "tituloHe": "משנה",
+   "ref": "Mishnah Negaim 7:5-8:1",
+   "heRef": "משנה נגעים ז׳:ה׳-ח׳:א׳",
+   "he": [
+    "מִי שֶׁהָיְתָה בוֹ בַהֶרֶת וְנִקְצְצָה, טְהוֹרָה. קְצָצָהּ מִתְכַּוֵּן, רַבִּי אֱלִיעֶזֶר אוֹמֵר, לִכְשֶׁיִּוָּלֶד לוֹ נֶגַע אַחֵר וְיִטְהַר מִמֶּנּוּ. וַחֲכָמִים אוֹמְרִים, עַד שֶׁתִּפְרַח בְּכֻלּוֹ. הָיְתָה בְרֹאשׁ הָעָרְלָה, יִמֹּל:",
+    "הַפּוֹרֵחַ מִן הַטָּמֵא, טָהוֹר. חָזְרוּ בוֹ רָאשֵׁי אֵבָרִים, טָמֵא, עַד שֶׁתִּתְמַעֵט בַּהַרְתּוֹ מִכַּגְּרִיס. מִן הַטָּהוֹר, טָמֵא. חָזְרוּ בוֹ רָאשֵׁי אֵבָרִים, טָמֵא, עַד שֶׁתַּחֲזֹר בַּהַרְתּוֹ לִכְמוֹת שֶׁהָיְתָה:"
+   ],
+   "fonte": {
+    "he": "Torat Emet 357",
+    "heLicenca": "CC-BY-NC",
+    "en": "Mishnah Yomit by Dr. Joshua Kulp",
+    "enLicenca": "CC-BY"
+   },
+   "pt": [
+    "Quem tinha uma mancha branca e ela foi cortada [sem intenção] — é puro. Se a cortou de propósito: Rabi Eliézer diz [que só se purifica] quando lhe surgir outra mancha e ele se purificar dela; e os Sábios dizem: só quando [a mancha] se espalhar por todo o corpo. Se estava na ponta do prepúcio, faça-se a circuncisão.",
+    "Se [a mancha] se espalhou por todo o corpo de quem era impuro — ele fica puro. Se reapareceram nele as extremidades dos membros [na cor normal], fica impuro, até que sua mancha diminua para menos que uma grís. Se [espalhou-se por todo o corpo] de quem era puro — fica impuro. Se reapareceram as extremidades dos membros, continua impuro até que a mancha volte a ser como era."
+   ],
+   "explicacao": "Uma regra surpreendente da Torá (Vayikrá 13:13): quando a tsaraat cobre o corpo inteiro, a pessoa fica pura. O 'ficar todo branco' encerra o processo. Já a brit milá vence a proibição de cortar uma mancha de tsaraat, porque é um mandamento positivo que tem hora certa."
+  },
+  {
+   "id": "guemara",
+   "titulo": "Guemará",
+   "tituloHe": "גמרא",
+   "ref": "Arakhin 24a:1-5",
+   "heRef": "ערכין כ״ד א:א׳-ה׳",
+   "he": [
+    "״וְאִם מָךְ הוּא מֵעֶרְכֶּךָ״ — הַחֲיֵיהוּ מֵעֶרְכֶּךָ.",
+    "אֲבָל לֹא לְאִשְׁתּוֹ וּבָנָיו וְכוּ׳. מַאי טַעְמָא? ״הוּא מֵעֶרְכֶּךָ״, וְלֹא אִשְׁתּוֹ וּבָנָיו מֵעֶרְכֶּךָ.",
+    "רַבִּי אֱלִיעֶזֶר אוֹמֵר: אִם הָיָה אִיכָּר, נוֹתֵן לוֹ צִמְדּוֹ. וְרַבָּנַן? הָנְהוּ לָאו כְּלֵי אוּמָּנוּת נִינְהוּ, אֶלָּא נְכָסִים נִינְהוּ.",
+    "הָיָה לוֹ מִין אֶחָד. פְּשִׁיטָא! כִּי הֵיכִי דְּסַגִּי לֵיהּ עַד הַשְׁתָּא, הַשְׁתָּא נָמֵי סַגִּי לֵיהּ.",
+    "מַהוּ דְּתֵימָא: עַד הָאִידָּנָא דַּהֲוָה לֵיהּ לְאוֹשׁוֹלֵי הֲוָה מוֹשְׁלִי לֵיהּ, הַשְׁתָּא דְּלֵיכָּא דְּמֹשֵׁיל לֵיהּ — לָא, קָא מַשְׁמַע לַן."
+   ],
+   "fonte": {
+    "he": "William Davidson Edition - Vocalized Aramaic",
+    "heLicenca": "CC-BY-NC",
+    "en": "William Davidson Edition - English",
+    "enLicenca": "CC-BY-NC"
+   },
+   "daf": "Arakhin 24",
+   "pt": [
+    "'E se ele for pobre demais para a tua avaliação' (Vayikrá 27:8) — 'sustenta-o' a partir da tua avaliação.",
+    "'Mas não à sua esposa e filhos' etc. Por quê? 'Ele' [é sustentado] da tua avaliação — e não sua esposa e filhos.",
+    "Rabi Eliézer diz: se era agricultor, dá-se a ele a sua junta de bois. E os Sábios [por que não]? Esses não são ferramentas de ofício, mas bens.",
+    "'Se tinha [muitas ferramentas de] um só tipo' [não se vende para comprar de outro tipo]. Não é óbvio? Assim como lhe bastou até agora, agora também lhe basta!",
+    "Seria possível dizer: até agora, que ele tinha [ferramentas] para emprestar, os outros lhe emprestavam; agora que não há quem lhe empreste — não [basta]. Por isso a Mishná nos ensina [que não se compra]."
+   ],
+   "explicacao": "Quando alguém promete ao Templo o 'valor' (erech) de uma pessoa e não tem como pagar, o tesoureiro cobra dos seus bens — mas deixa-lhe comida, roupa, cama e as ferramentas do seu ofício, para que possa viver. É uma lição de dignidade: mesmo a dívida com o sagrado não pode destruir o sustento de uma pessoa."
+  },
+  {
+   "id": "halacha",
+   "titulo": "Halachá",
+   "tituloHe": "הלכה",
+   "ref": "Shulchan Arukh, Orach Chayim 302:1-3",
+   "heRef": "שולחן ערוך, אורח חיים ש״ב:א׳-ג׳",
+   "he": [
+    "הַמְנַעֵר טַלִּית חֲדָשָׁה, שְׁחוֹרָה, מִן הַטַּל שֶׁעָלֶיהָ, חַיָּב שֶׁהַנִּעוּר יָפֶה לָהּ כְּמוֹ כִּבּוּס. וְהוּא שֶׁמַּקְפִּיד עָלֶיהָ שֶׁלֹּא לְלָבְשׁוֹ בְּלֹא נִעוּר.  הַגָּה: וְכָל שֶׁכֵּן שֶׁאָסוּר לְנַעֵר בֶּגֶד שֶׁנָּשַׁר בְּמַיִם אוֹ שֶׁיָּרְדוּ עָלָיו גְּשָׁמִים. וְדַוְקָא בְּבֶגֶד   חָדָשׁ שֶׁמַּקְפִּיד עָלָיו,  (כָּל בּוֹ).   יֵשׁ אוֹמְרִים דְּאָסוּר לְנַעֵר בֶּגֶד מִן   הָאָבָק שֶׁעָלָיו, אִם מַקְפִּיד עָלָיו, וְטוֹב לָחוּשׁ לִדְבָרָיו  (רַשִׁ\"י וְאוֹר זָרוּעַ).   אֲבָל מֻתָּר לְהָסִיר   הַנּוֹצוֹת מִן הַבֶּגֶד בְּשַׁבָּת  (אוֹר זָרוּעַ).   וְע\"ל סִימָן של\"ז.",
+    "הַלּוֹקֵט יַבּוֹלוֹת שֶׁעַל גַּבֵּי בְּגָדִים, כְּגוֹן אֵלּוּ הַיַּבּוֹלוֹת שֶׁבִּכְלֵי הַצֶּמֶר הַנִּשְׁאָרִים בָּהֶם מִן הָאֲרִיגָה, חַיָּב מִשּׁוּם מַכֶּה בְּפַטִּישׁ. וְהוּא שֶׁיַּקְפִּיד עֲלֵיהֶם, אֲבָל אִם הֱסִירָם דֶּרֶךְ עֵסֶק, פָּטוּר.",
+    "מְקַפְּלִים כֵּלִים בְּשַׁבָּת לְצֹרֶךְ שַׁבָּת לְלָבְשָׁם בּוֹ בַּיּוֹם. וְדַוְקָא בְּאָדָם  אֶחָד,  וּבַחֲדָשִׁים שֶׁעֲדַיִן לֹא נִתְכַּבְּסוּ, וּלְבָנִים, וְאֵין לוֹ לְהַחֲלִיף; וְאִם חָסֵר אֶחָד מֵאֵלּוּ הַתְּנָאִים, אָסוּר וְיֵשׁ מִי שֶׁאוֹמֵר דִּלְקַפְּלוֹ שֶׁלֹּא כְּסֵדֶר קִפּוּלוֹ הָרִאשׁוֹן מֻתָּר בְּכָל עִנְיָן, וְנִרְאִין דְּבָרָיו."
+   ],
+   "fonte": {
+    "he": "Torat Emet 363",
+    "heLicenca": "CC-BY-NC",
+    "en": "Sefaria Community Translation",
+    "enLicenca": "CC0"
+   },
+   "pt": [
+    "Quem sacode o orvalho de um manto novo e preto é culpado [de lavar], pois o sacudir lhe faz bem como uma lavagem — desde que a pessoa se importe em não vesti-lo sem sacudir. Rema: e com mais razão é proibido sacudir uma roupa que caiu na água ou que pegou chuva; e isso só vale para roupa nova com a qual se importa (Kol Bo). Há quem diga que é proibido sacudir a poeira de uma roupa com a qual se importa, e é bom levar em conta essa opinião (Rashi e Or Zarua). Mas é permitido tirar penas de uma roupa no Shabat (Or Zarua). Veja siman 337.",
+    "Quem tira os nozinhos que ficam nas roupas de lã, restos da tecelagem, é culpado por 'makê bepatish' (dar o acabamento final) — desde que se importe com eles; mas se os tirou distraidamente, está isento.",
+    "Pode-se dobrar roupas no Shabat para vesti-las nesse mesmo dia. Mas só quando é uma pessoa sozinha, as roupas são novas e ainda não lavadas, são brancas, e ela não tem outra para trocar; se faltar uma dessas condições, é proibido. E há quem diga que dobrar fora das dobras originais é permitido em qualquer caso — e suas palavras parecem corretas."
+   ],
+   "explicacao": "Siman 302 continua com o cuidado das roupas no Shabat. Aparece aqui a melachá de 'makê bepatish' — dar o último toque que completa um objeto. Por isso, tirar o acabamento de uma roupa nova, ou passá-la a ferro (dobrar no vinco), é visto como 'terminar' a peça."
+  },
+  {
+   "id": "avot",
+   "titulo": "Pirkei Avot",
+   "tituloHe": "פרקי אבות",
+   "ref": "Pirkei Avot 1:4",
+   "heRef": "משנה אבות א׳:ד׳",
+   "he": [
+    "יוֹסֵי בֶן יוֹעֶזֶר אִישׁ צְרֵדָה וְיוֹסֵי בֶן יוֹחָנָן אִישׁ יְרוּשָׁלַיִם קִבְּלוּ מֵהֶם. יוֹסֵי בֶן יוֹעֶזֶר אִישׁ צְרֵדָה אוֹמֵר, יְהִי בֵיתְךָ בֵית וַעַד לַחֲכָמִים, וֶהֱוֵי מִתְאַבֵּק בַּעֲפַר רַגְלֵיהֶם, וֶהֱוֵי שׁוֹתֶה בְצָמָא אֶת דִּבְרֵיהֶם:"
+   ],
+   "fonte": {
+    "he": "Torat Emet 357",
+    "heLicenca": "CC-BY-NC",
+    "en": "Mishnah Yomit by Dr. Joshua Kulp",
+    "enLicenca": "CC-BY"
+   },
+   "pt": [
+    "Yossi ben Yoézer, de Tseredá, e Yossi ben Yochanan, de Jerusalém, receberam deles. Yossi ben Yoézer, de Tseredá, diz: que tua casa seja um lugar de encontro para os sábios; empoeira-te no pó dos seus pés; e bebe com sede as suas palavras."
+   ],
+   "explicacao": "Ter a casa aberta para o estudo e para os sábios, e aprender com humildade (sentar 'no pó dos pés') e vontade (beber 'com sede'). A sede é a chave: quem estuda com sede guarda o que aprendeu."
+  }
+ ]
+}

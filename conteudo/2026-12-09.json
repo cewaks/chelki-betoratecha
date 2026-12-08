@@ -1,0 +1,100 @@
+{
+ "data": "2026-12-09",
+ "parasha": {
+  "en": "Miketz",
+  "he": "מקץ"
+ },
+ "blocos": [
+  {
+   "id": "mishna",
+   "titulo": "Mishná",
+   "tituloHe": "משנה",
+   "ref": "Mishnah Negaim 7:1-2",
+   "heRef": "משנה נגעים ז׳:א׳-ב׳",
+   "he": [
+    "אֵלּוּ בֶהָרוֹת טְהוֹרוֹת. שֶׁהָיוּ בוֹ קֹדֶם לְמַתַּן תּוֹרָה, בְּנָכְרִי וְנִתְגַּיֵּר, בְּקָטָן וְנוֹלַד, בְּקֶמֶט וְנִגְלָה, בָּרֹאשׁ וּבַזָּקָן, בַּשְּׁחִין וּבַמִּכְוָה וְקֶדַח וּבַמּוֹרְדִין. חָזַר הָרֹאשׁ וְהַזָּקָן וְנִקְרְחוּ, הַשְּׁחִין וְהַמִּכְוָה וְהַקֶּדַח וְנַעֲשׂוּ צָרֶבֶת, טְהוֹרִים. הָרֹאשׁ וְהַזָּקָן עַד שֶׁלֹּא הֶעֱלוּ שֵׂעָר, הֶעֱלוּ שֵׂעָר וְנִקְרְחוּ, הַשְּׁחִין וְהַמִּכְוָה וְהַקֶּדַח עַד שֶׁלֹּא נַעֲשׂוּ צָרֶבֶת, נַעֲשׂוּ צָרֶבֶת וְחָיוּ, רַבִּי אֱלִיעֶזֶר בֶּן יַעֲקֹב מְטַמֵּא, שֶׁתְּחִלָּתָן וְסוֹפָן טָמֵא. וַחֲכָמִים מְטַהֲרִים:",
+    "נִשְׁתַּנּוּ מַרְאֵיהֶן, בֵּין לְהָקֵל בֵּין לְהַחְמִיר. כֵּיצַד לְהָקֵל. הָיְתָה כַשֶּׁלֶג וְנַעֲשָׂה כְסִיד הַהֵיכָל כְּצֶמֶר לָבָן וְכִקְרוּם בֵּיצָה, נַעֲשֵׂית מִסְפַּחַת שְׂאֵת, אוֹ מִסְפַּחַת עַזָּה. כֵּיצַד לְהַחְמִיר. הָיְתָה כִקְרוּם בֵּיצָה וְנַעֲשֵׂית כְּצֶמֶר לָבָן כְּסִיד הַהֵיכָל וּכְשֶׁלֶג, רַבִּי אֶלְעָזָר בֶּן עֲזַרְיָה מְטַהֵר. רַבִּי אֶלְעָזָר חִסְמָא אוֹמֵר, לְהָקֵל, טָהוֹר, וּלְהַחְמִיר, תֵּרָאֶה בַתְּחִלָּה. רַבִּי עֲקִיבָא אוֹמֵר, בֵּין לְהָקֵל בֵּין לְהַחְמִיר, תֵּרָאֶה בַתְּחִלָּה:"
+   ],
+   "fonte": {
+    "he": "Torat Emet 357",
+    "heLicenca": "CC-BY-NC",
+    "en": "Mishnah Yomit by Dr. Joshua Kulp",
+    "enLicenca": "CC-BY"
+   },
+   "pt": [
+    "Estas manchas brancas são puras: as que a pessoa tinha antes da entrega da Torá; as de um não judeu que depois se converteu; as de uma criança quando nasceu; as que estavam numa dobra e depois ficaram expostas; as que estavam na cabeça ou na barba, no furúnculo, na queimadura ou na ferida supurando. Se depois a cabeça ou a barba ficaram calvas, ou o furúnculo, a queimadura ou a ferida viraram cicatriz — são puras. Se estavam na cabeça ou barba antes de crescer pelo, e depois cresceu pelo e ficaram calvas; ou no furúnculo, queimadura ou ferida antes de virarem cicatriz, e depois viraram cicatriz e sararam — Rabi Eliézer ben Yaakov declara impuras, pois no começo e no fim [o lugar] era sujeito à impureza; e os Sábios declaram puras.",
+    "Se a aparência delas mudou, seja para facilitar, seja para agravar. Como é para facilitar? Era branca como a neve e ficou como a cal do Templo, como lã branca ou como a película do ovo; ou virou o tom secundário de se'et ou de baheret. Como é para agravar? Era como a película do ovo e ficou como lã branca, como a cal do Templo ou como a neve. Rabi Elazar ben Azariá declara pura. Rabi Elazar Chismá diz: para facilitar, é pura; para agravar, deve ser examinada como se fosse nova. Rabi Akiva diz: tanto para facilitar como para agravar, deve ser examinada como nova."
+   ],
+   "explicacao": "A tsaraat só se aplica quando a mancha surge num momento e num lugar em que a lei já vale: antes do Sinai, num não judeu ou num recém-nascido a mancha não conta, e precisa 'nascer' de novo para ser avaliada. A segunda mishná fala dos quatro tons de branco (neve, cal, lã, película de ovo) que definem uma mancha e discute o que acontece quando o tom muda."
+  },
+  {
+   "id": "guemara",
+   "titulo": "Guemará",
+   "tituloHe": "גמרא",
+   "ref": "Arakhin 22a:1-3",
+   "heRef": "ערכין כ״ב א:א׳-ג׳",
+   "he": [
+    "תָּנוּ רַבָּנַן: שׁוּם הַיְּתוֹמִים שְׁלֹשִׁים יוֹם, וְשׁוּם הַהֶקְדֵּשׁ שִׁשִּׁים יוֹם, דִּבְרֵי רַבִּי מֵאִיר. רַבִּי יְהוּדָה אוֹמֵר: שׁוּם הַיְּתוֹמִים שִׁשִּׁים יוֹם, וְשׁוּם הַהֶקְדֵּשׁ תִּשְׁעִים יוֹם. וַחֲכָמִים אוֹמְרִים: אֶחָד זֶה וְאֶחָד זֶה שִׁשִּׁים יוֹם. אָמַר רַב חִסְדָּא אָמַר אֲבִימִי: הֲלָכָה שׁוּם הַיְּתוֹמִים שִׁשִּׁים יוֹם.",
+    "יָתֵיב רַבִּי חִיָּיא בַּר אָבִין וְקָאָמַר לְהָא שְׁמַעְתָּא. אֲמַר לֵיהּ רַב נַחְמָן בַּר יִצְחָק לְרַבִּי חִיָּיא בַּר אָבִין: שִׁשִּׁים קָאָמְרַתְּ אוֹ שְׁלֹשִׁים קָאָמְרַתְּ? אֲמַר לֵיהּ: שִׁשִּׁים. דִּיתוֹמִים אוֹ דְּהֶקְדֵּשׁ? אֲמַר לֵיהּ: דִּיתוֹמִים.",
+    "כְּרַבִּי מֵאִיר אוֹ כְּרַבִּי יְהוּדָה? אֲמַר לֵיהּ: כְּרַבִּי מֵאִיר, וְהָא רַבִּי מֵאִיר שְׁלֹשִׁים קָאָמַר!"
+   ],
+   "fonte": {
+    "he": "William Davidson Edition - Vocalized Aramaic",
+    "heLicenca": "CC-BY-NC",
+    "en": "William Davidson Edition - English",
+    "enLicenca": "CC-BY-NC"
+   },
+   "daf": "Arakhin 22",
+   "pt": [
+    "Os Sábios ensinaram: o anúncio da avaliação [dos bens] dos órfãos dura trinta dias, e o anúncio da avaliação de bens consagrados, sessenta dias — palavras de Rabi Meir. Rabi Yehudá diz: o dos órfãos, sessenta dias, e o dos consagrados, noventa dias. E os Sábios dizem: tanto um quanto o outro, sessenta dias. Disse Rav Chisdá em nome de Avimi: a halachá é que o anúncio dos órfãos dura sessenta dias.",
+    "Rabi Chiyá bar Avin estava sentado e dizia este ensinamento. Rav Nachman bar Yitschak lhe perguntou: você disse sessenta ou trinta? Respondeu: sessenta. Dos órfãos ou do hekdesh? Respondeu: dos órfãos.",
+    "Conforme Rabi Meir ou conforme Rabi Yehudá? Respondeu: conforme Rabi Meir. Mas Rabi Meir diz trinta!"
+   ],
+   "explicacao": "Quando um tribunal vende bens de órfãos (para pagar uma dívida do pai) ou bens do Templo, faz-se um anúncio público antes, para conseguir o melhor preço e proteger quem não pode se defender sozinho. A Guemará mostra como os amoraim verificavam com cuidado a transmissão exata de um ensinamento — 'sessenta ou trinta? órfãos ou hekdesh?'."
+  },
+  {
+   "id": "halacha",
+   "titulo": "Halachá",
+   "tituloHe": "הלכה",
+   "ref": "Shulchan Arukh, Orach Chayim 301:46-48",
+   "heRef": "שולחן ערוך, אורח חיים ש״א:מ״ו-מ״ח",
+   "he": [
+    "בְּגָדִים הַשְּׁרוּיִם בְּמַיִם, אָסוּר לְנַגְּבָם סָמוּךְ לְאֵשׁ.  הַגָּה: וְאָסוּר לְטַלְטְלָם שֶׁמָּא יָבֹא לִידֵי סְחִיטָה, וְהוּא שֶׁמַּקְפִּיד עַל מֵימָיו  (מָרְדְּכַי פֶּרֶק חָבִית).   וְאָסוּר לֵילֵךְ בְּשַׁבָּת בְּמָקוֹם שֶׁיּוּכַל לְהַחְלִיק וְלִפֹּל בַּמַּיִם, שֶׁמָּא יִשְׁרוּ כֵּלָיו וְיָבֹא לִידֵי סְחִיטָה.  (רי\"ו חֵלֶק ג')",
+    "לֹא יִשְׁטַח אָדָם אֶת כֵּלָיו בְּשַׁבָּת, אֲפִלּוּ מִן הַזֵּעָה.",
+    "מִסְתַּפֵּג אָדָם בַּאֲלֻנְטִית (פי' בֶּגֶד שֶׁמִּסְתַּפְּגִין בּוֹ לְאַחַר שֶׁרוֹחֲצִין) וּמְבִיאָהּ בְּיָדוֹ, וְלֹא חַיְישִׁינָן שֶׁמָּא יָבֹא לִסְחֹט. וְלֹא יִמְסֹר לְבַלָּנִים שֶׁהֵם חֲשׁוּדִים עַל הַסְחִיטָה."
+   ],
+   "fonte": {
+    "he": "Torat Emet 363",
+    "heLicenca": "CC-BY-NC",
+    "en": "Sefaria Community Translation",
+    "enLicenca": "CC0"
+   },
+   "pt": [
+    "Roupas encharcadas de água — é proibido secá-las perto do fogo. Rema: e é proibido movê-las, para não chegar a torcê-las, quando a pessoa se importa com a água nelas (Mordechai). E é proibido andar no Shabat num lugar onde se pode escorregar e cair na água, para que as roupas não se molhem e chegue a torcê-las (Rabeinu Yerucham).",
+    "Não se deve estender as roupas no Shabat, mesmo [molhadas] de suor.",
+    "Pode-se secar com uma alunttit (toalha de banho) e trazê-la na mão, e não se teme que venha a torcê-la. Mas não a entregue aos banhistas, que são suspeitos de torcer."
+   ],
+   "explicacao": "Torcer roupa molhada (sechitá) é uma forma de 'lavar' ou de extrair líquido, proibida no Shabat. Daí vêm várias cercas: não secar perto do fogo, não estender, evitar lugares onde a roupa vai se encharcar. A toalha é permitida porque normalmente não fica encharcada a ponto de alguém torcê-la."
+  },
+  {
+   "id": "avot",
+   "titulo": "Pirkei Avot",
+   "tituloHe": "פרקי אבות",
+   "ref": "Pirkei Avot 1:2",
+   "heRef": "משנה אבות א׳:ב׳",
+   "he": [
+    "שִׁמְעוֹן הַצַּדִּיק הָיָה מִשְּׁיָרֵי כְנֶסֶת הַגְּדוֹלָה. הוּא הָיָה אוֹמֵר, עַל שְׁלשָׁה דְבָרִים הָעוֹלָם עוֹמֵד, עַל הַתּוֹרָה וְעַל הָעֲבוֹדָה וְעַל גְּמִילוּת חֲסָדִים:"
+   ],
+   "fonte": {
+    "he": "Torat Emet 357",
+    "heLicenca": "CC-BY-NC",
+    "en": "Mishnah Yomit by Dr. Joshua Kulp",
+    "enLicenca": "CC-BY"
+   },
+   "pt": [
+    "Shimon HaTsadik era dos últimos da Grande Assembleia. Ele costumava dizer: o mundo se sustenta sobre três coisas — sobre a Torá, sobre o serviço [a Deus] e sobre os atos de bondade (guemilut chassadim)."
+   ],
+   "explicacao": "Três pilares: Torá (relação com a sabedoria divina), avodá (o serviço do Templo e, hoje, a oração) e guemilut chassadim (bondade com as pessoas). Uma vida completa precisa dos três; faltando um, o 'mundo' de cada um fica instável."
+  }
+ ]
+}

@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>חלקי בתורתך</title>
+<meta name="theme-color" content="#1f2a44">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f3ec; --card:#fffdf8; --ink:#1f2433; --muted:#6b6f7b; --line:#e6e0d3;
+  --brand:#1f2a44; --gold:#b8892f; --ok:#2f7d5b; --okbg:#e5f2ea;
+  --he-size:1.35rem; --pt-size:1rem;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#12151d;--card:#1b1f2a;--ink:#ece8de;--muted:#9a9ea8;--line:#2b3040;--brand:#e9d9b4;--gold:#d7ad5c;--ok:#5fbf8f;--okbg:#1c3229}
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+button{font:inherit;color:inherit;cursor:pointer}
+.wrap{max-width:720px;margin:0 auto;padding:0 14px calc(90px + env(safe-area-inset-bottom))}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);
+  padding:calc(10px + env(safe-area-inset-top)) 14px 10px;border-bottom:1px solid var(--line)}
+.hrow{max-width:720px;margin:0 auto;display:flex;align-items:center;gap:8px}
+.navbtn{border:1px solid var(--line);background:var(--card);border-radius:10px;width:38px;height:38px;font-size:1.1rem}
+.navbtn:disabled{opacity:.3}
+.datebox{flex:1;text-align:center;line-height:1.25}
+.datebox .g{font-weight:600}
+.datebox .h{font-family:"Frank Ruhl Libre",serif;color:var(--muted);font-size:.95rem}
+.streak{font-weight:700;color:var(--gold);min-width:52px;text-align:center}
+.hero{margin:18px 0 10px;display:flex;align-items:center;gap:14px}
+.ring{--p:0;width:64px;height:64px;border-radius:50%;flex:none;display:grid;place-items:center;
+  background:conic-gradient(var(--ok) calc(var(--p)*1%),var(--line) 0)}
+.ring span{width:52px;height:52px;border-radius:50%;background:var(--bg);display:grid;place-items:center;font-weight:700;font-size:.9rem}
+.hero h1{margin:0;font-family:"Frank Ruhl Libre",serif;font-size:1.6rem;color:var(--brand)}
+.hero p{margin:2px 0 0;color:var(--muted);font-size:.9rem}
+.aviso{background:#fff4d6;color:#6b5000;border:1px solid #f0dc9c;border-radius:12px;padding:10px 12px;font-size:.9rem;margin:10px 0}
+@media (prefers-color-scheme:dark){.aviso{background:#2d2614;color:#f0d690;border-color:#4d4120}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;margin:14px 0;overflow:hidden;transition:border-color .2s}
+.card.feito{border-color:var(--ok)}
+.chead{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line)}
+.chead .tit{flex:1}
+.chead .tit b{font-size:1.05rem}
+.chead .tit .he{font-family:"Frank Ruhl Libre",serif;color:var(--gold);margin-inline-start:6px;font-size:1.1rem}
+.chead a{display:block;color:var(--muted);font-size:.82rem;text-decoration:none}
+.chead a:hover{text-decoration:underline}
+.check{border:2px solid var(--line);background:transparent;border-radius:999px;padding:6px 12px;font-weight:600;font-size:.85rem;white-space:nowrap}
+.feito .check{background:var(--ok);border-color:var(--ok);color:#fff}
+.seg{padding:12px 14px;border-bottom:1px dashed var(--line)}
+.seg:last-of-type{border-bottom:0}
+.he-t{font-family:"Frank Ruhl Libre",serif;font-size:var(--he-size);line-height:1.75;direction:rtl;text-align:right}
+.pt-t{font-size:var(--pt-size);line-height:1.6;color:var(--ink);opacity:.88;margin-top:8px}
+.modo-he .pt-t,.modo-pt .he-t{display:none}
+.modo-pt .pt-t{margin-top:0;opacity:1}
+details.exp{margin:0;border-top:1px solid var(--line);background:color-mix(in srgb,var(--gold) 7%,transparent)}
+details.exp summary{padding:10px 14px;font-weight:600;font-size:.9rem;color:var(--gold);list-style:none}
+details.exp summary::-webkit-details-marker{display:none}
+details.exp summary::before{content:"💡 "}
+details.exp div{padding:0 14px 12px;line-height:1.6;font-size:.95rem}
+.fim{text-align:center;padding:24px 10px;display:none}
+.fim.show{display:block;animation:pop .5s ease}
+.fim .big{font-size:2.6rem}
+.fim h2{font-family:"Frank Ruhl Libre",serif;margin:.2em 0;color:var(--ok)}
+@keyframes pop{from{transform:scale(.8);opacity:0}to{transform:none;opacity:1}}
+.tabbar{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);
+  display:flex;justify-content:center;gap:4px;padding:6px 8px calc(6px + env(safe-area-inset-bottom));z-index:6}
+.tabbar button{flex:1;max-width:160px;border:0;background:transparent;padding:6px;border-radius:10px;font-size:.78rem;color:var(--muted)}
+.tabbar button .i{display:block;font-size:1.25rem}
+.tabbar button.on{color:var(--brand);background:color-mix(in srgb,var(--brand) 8%,transparent);font-weight:600}
+.view{display:none}.view.on{display:block}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:10px}
+.cal .dw{font-size:.75rem;color:var(--muted);text-align:center}
+.cal button{aspect-ratio:1;border:1px solid var(--line);background:var(--card);border-radius:10px;font-size:.85rem;position:relative}
+.cal button.parcial{background:color-mix(in srgb,var(--ok) 25%,var(--card))}
+.cal button.completo{background:var(--ok);color:#fff;border-color:var(--ok)}
+.cal button.hoje{outline:2px solid var(--gold);outline-offset:1px}
+.cal button:disabled{opacity:.35}
+.calhead{display:flex;align-items:center;justify-content:space-between;margin-top:18px}
+.calhead b{font-size:1.1rem}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--brand)}
+.stat span{font-size:.8rem;color:var(--muted)}
+.opt{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:12px 0}
+.opt h3{margin:0 0 10px;font-size:1rem}
+.seg3{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.seg3 button{flex:1;border:0;background:transparent;padding:9px 6px;font-size:.9rem}
+.seg3 button.on{background:var(--brand);color:var(--bg);font-weight:600}
+.small{font-size:.85rem;color:var(--muted);line-height:1.5}
+.small a{color:inherit}
+.loading{text-align:center;color:var(--muted);padding:40px 0}
+</style>
+</head>
+<body>
+<header>
+  <div class="hrow">
+    <button class="navbtn" id="ant" aria-label="Dia anterior">‹</button>
+    <div class="datebox"><div class="g" id="dataG"></div><div class="h" id="dataH"></div></div>
+    <button class="navbtn" id="prox" aria-label="Próximo dia">›</button>
+    <div class="streak" id="streak" title="Dias seguidos"></div>
+  </div>
+</header>
+
+<div class="wrap">
+  <section class="view on" id="v-hoje">
+    <div class="hero">
+      <div class="ring" id="ring"><span id="ringTxt">0/4</span></div>
+      <div><h1>חלקי בתורתך</h1><p id="sub"></p></div>
+    </div>
+    <div id="aviso"></div>
+    <div id="blocos"><div class="loading">Carregando…</div></div>
+    <div class="fim" id="fim"><div class="big">🎉</div><h2>יישר כח!</h2><p>Estudo do dia completo. Até amanhã!</p></div>
+  </section>
+
+  <section class="view" id="v-hist">
+    <div class="stats">
+      <div class="stat"><b id="stStreak">0</b><span>dias seguidos</span></div>
+      <div class="stat"><b id="stRec">0</b><span>recorde</span></div>
+      <div class="stat"><b id="stTot">0</b><span>dias completos</span></div>
+    </div>
+    <div class="calhead">
+      <button class="navbtn" id="mAnt">‹</button><b id="mTit"></b><button class="navbtn" id="mProx">›</button>
+    </div>
+    <div class="cal" id="cal"></div>
+    <p class="small" style="margin-top:14px">Toque num dia para abrir o estudo dele. Verde = completo, verde claro = parcial.</p>
+  </section>
+
+  <section class="view" id="v-conf">
+    <div class="opt">
+      <h3>Exibir</h3>
+      <div class="seg3" id="modo">
+        <button data-v="ambos">עב + PT</button><button data-v="he">Só hebraico</button><button data-v="pt">Só português</button>
+      </div>
+    </div>
+    <div class="opt">
+      <h3>Tamanho do texto</h3>
+      <div class="seg3" id="tam">
+        <button data-v="0">A−</button><button data-v="1">A</button><button data-v="2">A+</button><button data-v="3">A++</button>
+      </div>
+    </div>
+    <div class="opt">
+      <h3>Explicações</h3>
+      <div class="seg3" id="expl">
+        <button data-v="fechadas">Fechadas</button><button data-v="abertas">Abertas</button>
+      </div>
+    </div>
+    <div class="opt">
+      <h3>Backup do progresso</h3>
+      <div class="seg3"><button id="exp">Exportar</button><button id="imp">Importar</button></div>
+      <input type="file" id="impFile" accept="application/json" hidden>
+    </div>
+    <div class="opt small">
+      <b>Programa diário</b><br>
+      Mishná: Mishná Yomit · Guemará: início do Daf Yomi · Halachá: Halachá Yomit (Shulchan Aruch O.C.) · Pirkei Avot: uma mishná por dia, em ciclo.<br><br>
+      <b>Fontes</b><br>
+      Textos e calendário: <a href="https://www.sefaria.org" target="_blank" rel="noopener">Sefaria</a>. Hebraico: Torat Emet (CC-BY-NC) e William Davidson Edition (CC-BY-NC).
+      Tradução e explicações em português: geradas com IA a partir do original e de traduções de referência — confira sempre com o texto e com um rav.
+    </div>
+  </section>
+</div>
+
+<nav class="tabbar">
+  <button data-v="hoje" class="on"><span class="i">📖</span>Estudo</button>
+  <button data-v="hist"><span class="i">📅</span>Histórico</button>
+  <button data-v="conf"><span class="i">⚙️</span>Ajustes</button>
+</nav>
+
+<script>
+const IDS = ['mishna','guemara','halacha','avot'];
+const SEF = 'https://www.sefaria.org/api';
+const LS = 'chelki.v1';
+const st = Object.assign({ feitos:{}, modo:'ambos', tam:1, expl:'fechadas' }, JSON.parse(localStorage.getItem(LS) || '{}'));
+const salva = () => localStorage.setItem(LS, JSON.stringify(st));
+const $ = s => document.querySelector(s);
+
+// ---------- datas (fuso local) ----------
+const iso = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const deIso = s => { const [y,m,d] = s.split('-').map(Number); return new Date(y, m-1, d); };
+const soma = (s, n) => { const d = deIso(s); d.setDate(d.getDate()+n); return iso(d); };
+const HOJE = iso(new Date());
+let dia = new URLSearchParams(location.search).get('d') || HOJE;
+if (dia > HOJE) dia = HOJE;
+
+const fmtG = s => deIso(s).toLocaleDateString('pt-BR', { weekday:'long', day:'numeric', month:'long' });
+const fmtH = s => { try { return deIso(s).toLocaleDateString('he-u-ca-hebrew', { day:'numeric', month:'long', year:'numeric' }); } catch { return ''; } };
+
+// ---------- progresso ----------
+const feitos = d => st.feitos[d] || [];
+const completo = d => IDS.every(id => feitos(d).includes(id));
+function sequencia() {
+  let n = 0, d = HOJE;
+  if (!completo(d)) d = soma(d, -1);          // hoje ainda não conta, mas não quebra
+  while (completo(d)) { n++; d = soma(d, -1); }
+  return n;
+}
+function recorde() {
+  const dias = Object.keys(st.feitos).filter(completo).sort();
+  let rec = 0, cur = 0, ant = null;
+  for (const d of dias) { cur = (ant && soma(ant, 1) === d) ? cur + 1 : 1; rec = Math.max(rec, cur); ant = d; }
+  return rec;
+}
+
+// ---------- conteúdo ----------
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const limpa = s => String(s ?? '').replace(/<sup[^>]*>.*?<\/sup>/g,'').replace(/<i class="footnote">.*?<\/i>/g,'').replace(/<br\s*\/?>/g,'\n').replace(/<[^>]+>/g,'').replace(/&nbsp;/g,' ').trim();
+
+async function carrega(d) {
+  try {
+    const r = await fetch(`conteudo/${d}.json`, { cache: 'no-cache' });
+    if (r.ok) return { ...(await r.json()), origem: 'pt' };
+  } catch {}
+  return await aoVivo(d);
+}
+
+// Plano B: se o dia ainda não foi preparado, busca direto na Sefaria (hebraico + inglês)
+let avotRefs = null;
+async function aoVivo(d) {
+  const [y,m,dd] = d.split('-').map(Number);
+  const j = u => fetch(u).then(r => { if (!r.ok) throw 0; return r.json(); });
+  const cal = await j(`${SEF}/calendars?year=${y}&month=${m}&day=${dd}`);
+  const item = t => cal.calendar_items.find(i => i.title.en === t);
+  const V = { m:['Torat Emet 357','Mishnah Yomit by Dr. Joshua Kulp'], g:['William Davidson Edition - Vocalized Aramaic','William Davidson Edition - English'], h:['Torat Emet 363','Sefaria Community Translation'] };
+  const txt = async (ref, [he, en]) => {
+    const t = await j(`${SEF}/v3/texts/${encodeURIComponent(ref)}?version=${encodeURIComponent('hebrew|'+he)}&version=${encodeURIComponent('english|'+en)}`);
+    const H = t.versions.find(v => v.language==='he'), E = t.versions.find(v => v.language==='en');
+    return { ref: t.ref, heRef: t.heRef, he: [H.text].flat(9).map(limpa), pt: E ? [E.text].flat(9).map(limpa) : [] };
+  };
+  if (!avotRefs) avotRefs = await fetch('tools/avot.json').then(r => r.json()).catch(() => ['Pirkei Avot 1:1']);
+  const n = Math.round((deIso(d) - deIso('2026-12-08')) / 864e5);
+  const daf = await txt(item('Daf Yomi').ref + 'a', V.g);
+  let k = 0, pal = 0; while (k < daf.he.length && (k === 0 || pal + daf.he[k].split(/\s+/).length <= 90)) pal += daf.he[k++].split(/\s+/).length;
+  const g = await txt(item('Daf Yomi').ref + 'a:1' + (k > 1 ? '-' + k : ''), V.g);
+  const b = [
+    { id:'mishna', titulo:'Mishná', tituloHe:'משנה', ...(await txt(item('Daily Mishnah').ref, V.m)) },
+    { id:'guemara', titulo:'Guemará', tituloHe:'גמרא', ...g },
+    { id:'halacha', titulo:'Halachá', tituloHe:'הלכה', ...(await txt(item('Halakhah Yomit').ref, V.h)) },
+    { id:'avot', titulo:'Pirkei Avot', tituloHe:'פרקי אבות', ...(await txt(avotRefs[((n % avotRefs.length)+avotRefs.length)%avotRefs.length], V.m)) },
+  ];
+  const p = item('Parashat Hashavua');
+  return { data:d, parasha: p ? { en:p.displayValue.en, he:p.displayValue.he } : null, blocos:b, origem:'en' };
+}
+
+// ---------- render ----------
+const TAM = [[1.15,.92],[1.35,1],[1.6,1.1],[1.9,1.2]];
+function aplicaPrefs() {
+  document.documentElement.style.setProperty('--he-size', TAM[st.tam][0]+'rem');
+  document.documentElement.style.setProperty('--pt-size', TAM[st.tam][1]+'rem');
+  document.body.className = 'modo-' + st.modo;
+  for (const [id, v] of [['#modo', st.modo], ['#tam', String(st.tam)], ['#expl', st.expl]])
+    document.querySelectorAll(id + ' button').forEach(b => b.classList.toggle('on', b.dataset.v === v));
+}
+
+let atual = null;
+async function mostra(d) {
+  dia = d;
+  history.replaceState(null, '', d === HOJE ? location.pathname : `?d=${d}`);
+  $('#dataG').textContent = d === HOJE ? 'Hoje, ' + deIso(d).toLocaleDateString('pt-BR', { day:'numeric', month:'long' }) : fmtG(d);
+  $('#dataH').textContent = fmtH(d);
+  $('#prox').disabled = d >= HOJE;
+  $('#blocos').innerHTML = '<div class="loading">Carregando…</div>';
+  $('#aviso').innerHTML = ''; $('#fim').classList.remove('show');
+  try { atual = await carrega(d); }
+  catch { $('#blocos').innerHTML = '<div class="aviso">Não consegui carregar o estudo deste dia. Verifique a conexão.</div>'; return; }
+  if (dia !== d) return;
+  $('#sub').textContent = atual.parasha ? `Parashat ${atual.parasha.en} · פרשת ${atual.parasha.he}` : '';
+  if (atual.origem === 'en') $('#aviso').innerHTML = '<div class="aviso">A tradução em português deste dia ainda não foi preparada. Mostrando o hebraico com a tradução em inglês da Sefaria.</div>';
+  $('#blocos').innerHTML = atual.blocos.map(b => `
+    <article class="card" data-id="${b.id}">
+      <div class="chead">
+        <div class="tit"><b>${esc(b.titulo)}</b><span class="he">${esc(b.tituloHe)}</span>
+          <a href="https://www.sefaria.org/${encodeURIComponent(b.ref.replace(/ /g,'_'))}?lang=bi" target="_blank" rel="noopener">${esc(b.ref)} · ${esc(b.heRef)} ↗</a></div>
+        <button class="check"></button>
+      </div>
+      ${b.he.map((h, i) => `<div class="seg"><div class="he-t">${esc(h)}</div>${b.pt[i] ? `<div class="pt-t" ${atual.origem==='en'?'lang="en"':''}>${esc(b.pt[i])}</div>` : ''}</div>`).join('')}
+      ${b.explicacao ? `<details class="exp" ${st.expl==='abertas'?'open':''}><summary>Explicação</summary><div>${esc(b.explicacao)}</div></details>` : ''}
+    </article>`).join('');
+  document.querySelectorAll('.card .check').forEach(btn => btn.onclick = () => marca(btn.closest('.card').dataset.id));
+  atualiza();
+}
+
+function marca(id) {
+  const f = new Set(feitos(dia)); const antes = completo(dia);
+  f.has(id) ? f.delete(id) : f.add(id);
+  st.feitos[dia] = [...f]; if (!f.size) delete st.feitos[dia];
+  salva(); atualiza();
+  if (!antes && completo(dia)) { $('#fim').classList.add('show'); $('#fim').scrollIntoView({ behavior:'smooth' }); navigator.vibrate?.(60); }
+  else if (f.has(id)) {
+    const prox = [...document.querySelectorAll('.card')].find(c => !feitos(dia).includes(c.dataset.id));
+    prox?.scrollIntoView({ behavior:'smooth', block:'start' });
+  }
+}
+
+function atualiza() {
+  const f = feitos(dia);
+  document.querySelectorAll('.card').forEach(c => {
+    const ok = f.includes(c.dataset.id);
+    c.classList.toggle('feito', ok);
+    c.querySelector('.check').textContent = ok ? '✓ Estudei' : 'Marcar';
+  });
+  $('#ring').style.setProperty('--p', f.length / IDS.length * 100);
+  $('#ringTxt').textContent = `${f.length}/${IDS.length}`;
+  $('#fim').classList.toggle('show', completo(dia));
+  const s = sequencia();
+  $('#streak').textContent = s ? `🔥 ${s}` : '';
+}
+
+// ---------- histórico ----------
+let mes = HOJE.slice(0, 7);
+function calendario() {
+  const [y, m] = mes.split('-').map(Number);
+  $('#mTit').textContent = new Date(y, m-1, 1).toLocaleDateString('pt-BR', { month:'long', year:'numeric' });
+  $('#mProx').disabled = mes >= HOJE.slice(0, 7);
+  const ini = new Date(y, m-1, 1).getDay(), n = new Date(y, m, 0).getDate();
+  let h = ['D','S','T','Q','Q','S','S'].map(x => `<div class="dw">${x}</div>`).join('') + '<div></div>'.repeat(ini);
+  for (let i = 1; i <= n; i++) {
+    const d = `${mes}-${String(i).padStart(2,'0')}`, f = feitos(d).length;
+    h += `<button data-d="${d}" class="${f===IDS.length?'completo':f?'parcial':''} ${d===HOJE?'hoje':''}" ${d>HOJE?'disabled':''}>${i}</button>`;
+  }
+  $('#cal').innerHTML = h;
+  $('#cal').querySelectorAll('button').forEach(b => b.onclick = () => { aba('hoje'); mostra(b.dataset.d); });
+  $('#stStreak').textContent = sequencia();
+  $('#stRec').textContent = recorde();
+  $('#stTot').textContent = Object.keys(st.feitos).filter(completo).length;
+}
+$('#mAnt').onclick = () => { const d = deIso(mes + '-01'); d.setMonth(d.getMonth()-1); mes = iso(d).slice(0,7); calendario(); };
+$('#mProx').onclick = () => { const d = deIso(mes + '-01'); d.setMonth(d.getMonth()+1); mes = iso(d).slice(0,7); calendario(); };
+
+// ---------- navegação ----------
+function aba(v) {
+  document.querySelectorAll('.tabbar button').forEach(b => b.classList.toggle('on', b.dataset.v === v));
+  document.querySelectorAll('.view').forEach(s => s.classList.toggle('on', s.id === 'v-' + v));
+  if (v === 'hist') calendario();
+  scrollTo(0, 0);
+}
+document.querySelectorAll('.tabbar button').forEach(b => b.onclick = () => aba(b.dataset.v));
+$('#ant').onclick = () => mostra(soma(dia, -1));
+$('#prox').onclick = () => dia < HOJE && mostra(soma(dia, 1));
+
+for (const [id, k, conv] of [['#modo','modo',String], ['#tam','tam',Number], ['#expl','expl',String]])
+  document.querySelectorAll(id + ' button').forEach(b => b.onclick = () => {
+    st[k] = conv(b.dataset.v); salva(); aplicaPrefs();
+    if (k === 'expl') document.querySelectorAll('details.exp').forEach(x => x.open = st.expl === 'abertas');
+  });
+
+$('#exp').onclick = () => {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(st, null, 1)], { type:'application/json' }));
+  a.download = `chelki-backup-${HOJE}.json`; a.click();
+};
+$('#imp').onclick = () => $('#impFile').click();
+$('#impFile').onchange = async e => {
+  try { const o = JSON.parse(await e.target.files[0].text()); if (!o.feitos) throw 0;
+    Object.assign(st, o); salva(); aplicaPrefs(); mostra(dia); alert('Progresso importado.'); }
+  catch { alert('Arquivo inválido.'); }
+};
+
+aplicaPrefs();
+mostra(dia);
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+</script>
+</body>
+</html>

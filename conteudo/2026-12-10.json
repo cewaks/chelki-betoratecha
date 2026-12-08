@@ -1,0 +1,100 @@
+{
+ "data": "2026-12-10",
+ "parasha": {
+  "en": "Miketz",
+  "he": "מקץ"
+ },
+ "blocos": [
+  {
+   "id": "mishna",
+   "titulo": "Mishná",
+   "tituloHe": "משנה",
+   "ref": "Mishnah Negaim 7:3-4",
+   "heRef": "משנה נגעים ז׳:ג׳-ד׳",
+   "he": [
+    "בַּהֶרֶת וְאֵין בָּהּ כְּלוּם, בַּתְּחִלָּה, בְּסוֹף שָׁבוּעַ רִאשׁוֹן, יַסְגִּיר. בְּסוֹף שָׁבוּעַ שֵׁנִי, לְאַחַר הַפְּטוּר, יִפְטֹר. עוֹדֵהוּ מַסְגִּירוֹ וּפוֹטֵר וְנוֹלְדוּ לוֹ סִימָנֵי טֻמְאָה, יַחְלִיט. בַּהֶרֶת וּבָהּ סִימָנֵי טֻמְאָה, יַחְלִיט. עוֹדֵהוּ מַחְלִיטוֹ וְהָלְכוּ לָהֶן סִימָנֵי טֻמְאָה, בַּתְּחִלָּה, בְּסוֹף שָׁבוּעַ רִאשׁוֹן, יַסְגִּיר. בְּסוֹף שָׁבוּעַ שֵׁנִי, לְאַחַר הַפְּטוּר, יִפְטֹר:",
+    "הַתּוֹלֵשׁ סִימָנֵי טֻמְאָה, וְהַכּוֹוֶה אֶת הַמִּחְיָה, עוֹבֵר בְּלֹא תַעֲשֶׂה. וּלְטָהֳרָה, עַד שֶׁלֹּא בָא אֵצֶל הַכֹּהֵן, טָהוֹר. לְאַחַר הֶחְלֵטוֹ, טָמֵא. אָמַר רַבִּי עֲקִיבָא, שָׁאַלְתִּי אֶת רַבָּן גַּמְלִיאֵל וְאֶת רַבִּי יְהוֹשֻׁעַ הוֹלְכִין לְגַדְוָד, בְּתוֹךְ הֶסְגֵּרוֹ, מַה הוּא. אָמְרוּ לִי, לֹא שָׁמַעְנוּ. אֲבָל שָׁמַעְנוּ, עַד שֶׁלֹּא בָא אֵצֶל הַכֹּהֵן, טָהוֹר, לְאַחַר הֶחְלֵטוֹ, טָמֵא. הִתְחַלְתִּי מֵבִיא לָהֶם רְאָיוֹת. אֶחָד עוֹמֵד בִּפְנֵי הַכֹּהֵן וְאֶחָד בְּתוֹךְ הֶסְגֵּרוֹ, טָהוֹר, עַד שֶׁיְּטַמְּאֶנּוּ הַכֹּהֵן. מֵאֵימָתַי הִיא טָהֳרָתוֹ, רַבִּי אֱלִיעֶזֶר אוֹמֵר, לִכְשֶׁיִּוָּלֶד לוֹ נֶגַע אַחֵר וְיִטְהַר מִמֶּנּוּ. וַחֲכָמִים אוֹמְרִים, עַד שֶׁתִּפְרַח בְּכֻלּוֹ, אוֹ עַד שֶׁתִּתְמַעֵט בַּהַרְתּוֹ מִכַּגְּרִיס:"
+   ],
+   "fonte": {
+    "he": "Torat Emet 357",
+    "heLicenca": "CC-BY-NC",
+    "en": "Mishnah Yomit by Dr. Joshua Kulp",
+    "enLicenca": "CC-BY"
+   },
+   "pt": [
+    "Uma mancha branca sem nenhum sinal [de impureza]: no começo ou no fim da primeira semana, [o cohen] a isola; no fim da segunda semana, ou depois de declarada pura, ele a declara pura. Se, enquanto ia isolá-la ou declará-la pura, surgiram sinais de impureza, ele a declara impura definitivamente. Uma mancha com sinais de impureza — declara impura definitivamente. Se, enquanto ia declará-la impura, os sinais de impureza desapareceram: no começo ou no fim da primeira semana, isola; no fim da segunda semana, ou depois de declarada pura, declara pura.",
+    "Quem arranca os sinais de impureza ou queima a carne viva transgride uma proibição da Torá. E quanto à pureza: se fez isso antes de vir ao cohen, é puro; depois de ser declarado impuro, continua impuro. Disse Rabi Akiva: perguntei a Raban Gamliel e a Rabi Yehoshua, quando iam a Gadvad: e se foi durante o isolamento? Disseram-me: não ouvimos; mas ouvimos que antes de vir ao cohen é puro, e depois de declarado impuro é impuro. Comecei a trazer-lhes provas: tanto quem está diante do cohen quanto quem está isolado é puro, até que o cohen o declare impuro. Quando ele [o declarado impuro que arrancou os sinais] se purifica? Rabi Eliézer diz: quando lhe surgir outra mancha e ele se purificar dela. E os Sábios dizem: quando [a mancha] se espalhar por todo o corpo, ou quando diminuir para menos que uma 'grís' (meio feijão)."
+   ],
+   "explicacao": "O processo da tsaraat é gradual: exame, isolamento de uma semana (hesguer), novo exame, e só então pureza ou declaração definitiva (hechlet). A pessoa não pode 'apagar' os sinais por conta própria — isso é proibido. A palavra do cohen é decisiva: sem ela, não há impureza; e depois dela, não basta remover o sintoma."
+  },
+  {
+   "id": "guemara",
+   "titulo": "Guemará",
+   "tituloHe": "גמרא",
+   "ref": "Arakhin 23a:1-3",
+   "heRef": "ערכין כ״ג א:א׳-ג׳",
+   "he": [
+    "מַתְנִי׳ הַמַּקְדִּישׁ נְכָסָיו וְהָיְתָה עָלָיו כְּתוּבַּת אִשָּׁה, רַבִּי אֱלִיעֶזֶר אוֹמֵר: כְּשֶׁיְּגָרְשֶׁנָּה יִדּוֹר הֲנָאָה, רַבִּי יְהוֹשֻׁעַ אוֹמֵר: אֵינוֹ צָרִיךְ. כַּיּוֹצֵא בְּדָבָר אָמַר רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל: אַף הֶעָרֵב לָאִשָּׁה בִּכְתוּבָּתָהּ וְהָיָה בַּעְלָהּ מְגָרְשָׁהּ יַדִּירֶנָּה הֲנָאָה, שֶׁמָּא יַעֲשֶׂה קִינוּנְיָא עַל נְכָסִים שֶׁל זֶה וְיַחְזִיר אֶת אִשְׁתּוֹ.",
+    "גְּמָ׳ בְּמַאי קָמִיפַּלְגִי? רַבִּי אֱלִיעֶזֶר סָבַר: אָדָם עוֹשֶׂה קִינוּנְיָא עַל הַהֶקְדֵּשׁ, וְרַבִּי יְהוֹשֻׁעַ סָבַר: אֵין אָדָם עוֹשֶׂה קִינוּנְיָא עַל הַהֶקְדֵּשׁ.",
+    "וְאֶלָּא הָא דְּאָמַר רַב הוּנָא: שְׁכִיב מְרַע שֶׁהִקְדִּישׁ כׇּל נְכָסָיו, וְאָמַר: ״מָנֶה לִפְלוֹנִי בְּיָדִי״ — נֶאֱמָן, חֲזָקָה אֵין עוֹשֶׂה קִינוּנְיָא עַל הֶקְדֵּשׁ, לֵימָא כְּתַנָּאֵי אַמְרַהּ לִשְׁמַעְתֵּיהּ?"
+   ],
+   "fonte": {
+    "he": "William Davidson Edition - Vocalized Aramaic",
+    "heLicenca": "CC-BY-NC",
+    "en": "William Davidson Edition - English",
+    "enLicenca": "CC-BY-NC"
+   },
+   "daf": "Arakhin 23",
+   "pt": [
+    "MISHNÁ: Quem consagra seus bens e tinha sobre si [a dívida da] ketubá da esposa — Rabi Eliézer diz: quando se divorciar dela, deve fazer voto de não ter proveito dela; Rabi Yehoshua diz: não precisa. Semelhante a isso disse Raban Shimon ben Gamliel: também quando alguém é fiador da mulher pela ketubá e o marido se divorcia dela, [o marido] deve fazer voto de não ter proveito dela — para que não façam um conluio (kinunya) sobre os bens do fiador e depois ele volte a casar com a esposa.",
+    "GUEMARÁ: Em que eles discordam? Rabi Eliézer pensa: uma pessoa faz conluio contra o Templo; e Rabi Yehoshua pensa: uma pessoa não faz conluio contra o Templo.",
+    "Mas então, aquilo que disse Rav Huná — um doente terminal que consagrou todos os seus bens e disse 'tenho cem [zuz] de fulano comigo', é acreditado, pois há presunção de que ninguém faz conluio contra o Templo — vamos dizer que ele disse seu ensinamento conforme [uma opinião numa] discussão entre tanaim?"
+   ],
+   "explicacao": "A ketubá é uma dívida do marido garantida pelos seus bens. Se ele consagrou tudo e depois se divorcia, a mulher cobra do Templo. O medo é de um divórcio 'combinado' só para tirar dinheiro do hekdesh. Rabi Eliézer exige um voto que impede o recasamento; Rabi Yehoshua confia que ninguém tentaria enganar o Templo."
+  },
+  {
+   "id": "halacha",
+   "titulo": "Halachá",
+   "tituloHe": "הלכה",
+   "ref": "Shulchan Arukh, Orach Chayim 301:49-51",
+   "heRef": "שולחן ערוך, אורח חיים ש״א:מ״ט-נ״א",
+   "he": [
+    "מֻתָּר לִרְחֹץ יָדָיו בְּנָהָר בְּשַׁבָּת, וּבִלְבַד שֶׁלֹּא יוֹצִיאֵם עִם הַמַּיִם שֶׁעֲלֵיהֶם חוּץ לַנָּהָר ד' אַמּוֹת.",
+    "יוֹצְאִים בְּפִשְׁתָּן סָרוּק וְצֶמֶר מְנֻפָּץ שֶׁבְּרָאשֵׁי בַּעֲלֵי חֲטָטִין (פי' בַּעֲלֵי נְגָעִים) . אֵימָתַי, בִּזְמַן שֶׁצְּבָעָן וּכְרָכָן אוֹ שֶׁיָּצָא בָּהֶם שָׁעָה אַחַת מִבְּעוֹד יוֹם.",
+    "מֻתָּר לָצֵאת בְּמִצְנֶפֶת שֶׁתּוֹלִים בַּצַּוָּאר לְמִי שֶׁיֵּשׁ לוֹ מַכָּה בְּיָדוֹ אוֹ בִּזְרוֹעוֹ, וְכֵן בִּסְמַרְטוּטִין (פי' חֲתִיכוֹת בֶּגֶד בָּלוּי) הַכְּרוּכִים עַל הַיָּד אוֹ עַל הָאֶצְבַּע שֶׁיֵּשׁ בּוֹ מַכָּה."
+   ],
+   "fonte": {
+    "he": "Torat Emet 363",
+    "heLicenca": "CC-BY-NC",
+    "en": "Sefaria Community Translation",
+    "enLicenca": "CC0"
+   },
+   "pt": [
+    "É permitido lavar as mãos num rio no Shabat, contanto que não as leve com a água que está nelas para fora do rio por quatro amot.",
+    "Pode-se sair [no Shabat] com linho penteado e lã cardada que ficam na cabeça de quem tem feridas. Quando? Quando os tingiu e amarrou, ou quando saiu com eles por um tempo ainda de dia [na sexta-feira].",
+    "É permitido sair com um pano pendurado no pescoço para quem tem um ferimento na mão ou no braço; e também com trapos enrolados na mão ou no dedo que tem um ferimento."
+   ],
+   "explicacao": "A pergunta de fundo é o carregar (hotsaá) no domínio público no Shabat. Coisas que funcionam como roupa ou curativo são consideradas parte do vestuário e podem ser usadas; já carregar a água nas mãos por quatro amot fora do rio seria transporte."
+  },
+  {
+   "id": "avot",
+   "titulo": "Pirkei Avot",
+   "tituloHe": "פרקי אבות",
+   "ref": "Pirkei Avot 1:3",
+   "heRef": "משנה אבות א׳:ג׳",
+   "he": [
+    "אַנְטִיגְנוֹס אִישׁ סוֹכוֹ קִבֵּל מִשִּׁמְעוֹן הַצַּדִּיק. הוּא הָיָה אוֹמֵר, אַל תִּהְיוּ כַעֲבָדִים הַמְשַׁמְּשִׁין אֶת הָרַב עַל מְנָת לְקַבֵּל פְּרָס, אֶלָּא הֱווּ כַעֲבָדִים הַמְשַׁמְּשִׁין אֶת הָרַב שֶׁלֹּא עַל מְנָת לְקַבֵּל פְּרָס, וִיהִי מוֹרָא שָׁמַיִם עֲלֵיכֶם:"
+   ],
+   "fonte": {
+    "he": "Torat Emet 357",
+    "heLicenca": "CC-BY-NC",
+    "en": "Mishnah Yomit by Dr. Joshua Kulp",
+    "enLicenca": "CC-BY"
+   },
+   "pt": [
+    "Antígonos, de Sochó, recebeu de Shimon HaTsadik. Ele costumava dizer: não sejam como servos que servem ao mestre com a intenção de receber recompensa; sejam como servos que servem ao mestre sem a intenção de receber recompensa — e que o temor do Céu esteja sobre vocês."
+   ],
+   "explicacao": "Servir a Deus 'lishmá' — por amor, e não pelo pagamento. Ao mesmo tempo, Antígonos acrescenta o temor do Céu: o amor dá a motivação e o temor dá a seriedade. Os dois juntos formam o serviço completo."
+  }
+ ]
+}

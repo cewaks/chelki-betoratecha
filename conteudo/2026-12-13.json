@@ -1,0 +1,102 @@
+{
+ "data": "2026-12-13",
+ "parasha": {
+  "en": "Vayigash",
+  "he": "ויגש"
+ },
+ "blocos": [
+  {
+   "id": "mishna",
+   "titulo": "Mishná",
+   "tituloHe": "משנה",
+   "ref": "Mishnah Negaim 8:4-5",
+   "heRef": "משנה נגעים ח׳:ד׳-ה׳",
+   "he": [
+    "כָּל פְּרִיחַת רָאשֵׁי אֵבָרִים שֶׁבִּפְרִיחָתָן טִהֲרוּ טָמֵא, כְּשֶׁיַּחְזְרוּ טְמֵאִים. כָּל חֲזִירַת רָאשֵׁי אֵבָרִים שֶׁבַּחֲזִירָתָם טִמְּאוּ טָהוֹר, נִתְכַּסּוּ, טָהוֹר. נִתְגַּלּוּ, טָמֵא, אֲפִלּוּ מֵאָה פְעָמִים:",
+    "כֹּל הָרָאוּי לִטַּמֵּא בְנֶגַע הַבַּהֶרֶת, מְעַכֵּב אֶת הַפְּרִיחָה. כֹּל שֶׁאֵינוֹ רָאוּי לִטַּמֵּא בְנֶגַע הַבַּהֶרֶת, אֵינוֹ מְעַכֵּב אֶת הַפְּרִיחָה. כֵּיצַד. פָּרְחָה בְכֻלּוֹ, אֲבָל לֹא בָרֹאשׁ וּבַזָּקָן, בַּשְּׁחִין, בַּמִּכְוָה וּבַקֶּדַח הַמּוֹרְדִין, חָזַר הָרֹאשׁ וְהַזָּקָן וְנִקְרְחוּ, הַשְּׁחִין וְהַמִּכְוָה וְהַקֶּדַח וְנַעֲשׂוּ צָרֶבֶת, טְהוֹרִים. פָּרְחָה בְכֻלּוֹ, אֲבָל לֹא בְכַחֲצִי עֲדָשָׁה הַסָּמוּךְ לָרֹאשׁ וְלַזָּקָן, לַשְּׁחִין, לַמִּכְוָה, וְלַקֶּדַח, חָזַר הָרֹאשׁ וְהַזָּקָן וְנִקְרְחוּ, הַשְּׁחִין וְהַמִּכְוָה וְהַקֶּדַח וְנַעֲשׂוּ צָרֶבֶת, אַף עַל פִּי שֶׁנַּעֲשָׂה מְקוֹם הַמִּחְיָה בַּהֶרֶת, טָמֵא, עַד שֶׁתִּפְרַח בְּכֻלּוֹ:"
+   ],
+   "fonte": {
+    "he": "Torat Emet 357",
+    "heLicenca": "CC-BY-NC",
+    "en": "Mishnah Yomit by Dr. Joshua Kulp",
+    "enLicenca": "CC-BY"
+   },
+   "pt": [
+    "Em todo caso em que [a mancha] cobriu as extremidades dos membros e por isso o impuro foi declarado puro — quando elas reaparecerem, fica impuro. Em todo caso em que as extremidades reapareceram e por isso o puro foi declarado impuro — se voltarem a ser cobertas, é puro; se reaparecerem, impuro — mesmo cem vezes.",
+    "Toda parte [do corpo] que pode se tornar impura por uma mancha branca impede [que se considere que a mancha] cobriu tudo; toda parte que não pode se tornar impura por uma mancha não impede. Como? Se se espalhou por todo o corpo, mas não pela cabeça e pela barba, nem pelo furúnculo, queimadura ou ferida supurando; e depois a cabeça e a barba ficaram calvas, e o furúnculo, queimadura e ferida viraram cicatriz — é puro. Se se espalhou por todo o corpo, menos um espaço de meia lentilha junto à cabeça, à barba, ao furúnculo, à queimadura ou à ferida; e depois a cabeça e a barba ficaram calvas, e o furúnculo etc. viraram cicatriz — mesmo que o lugar da carne viva tenha virado mancha, é impuro, até que [uma mancha] se espalhe por todo o corpo."
+   ],
+   "explicacao": "O 'todo branco' só conta se cobriu tudo o que é sujeito a exame. Partes isentas (cabeça com cabelo, feridas) não atrapalham. Mas se ficou um pedacinho de pele examinável sem mancha, a pessoa não é 'toda branca' — e uma mudança depois não conserta isso: é preciso uma nova expansão completa."
+  },
+  {
+   "id": "guemara",
+   "titulo": "Guemará",
+   "tituloHe": "גמרא",
+   "ref": "Arakhin 26a:1-4",
+   "heRef": "ערכין כ״ו א:א׳-ד׳",
+   "he": [
+    "מִקׇּדְשֵׁי בֶּדֶק הַבַּיִת, וְאֵין דָּנִין קׇדְשֵׁי בֶּדֶק הַבַּיִת מִקׇּדְשֵׁי מִזְבֵּחַ.",
+    "וְרַבִּי שִׁמְעוֹן נָמֵי, נֵילַף מִמַּקְדִּישׁ בַּיִת! דָּנִין דָּבָר שֶׁמַּתָּנָה לַכֹּהֲנִים, מִדָּבָר שֶׁמַּתָּנָה לַכֹּהֲנִים, וְאֵין דָּנִין דָּבָר שֶׁמַּתָּנָה לַכֹּהֲנִים, מִדָּבָר שֶׁאֵינוֹ מַתָּנָה לַכֹּהֲנִים.",
+    "רַבִּי אֱלִיעֶזֶר אוֹמֵר: לֹא נִכְנָסִין, וְלֹא נוֹתְנִין.",
+    "אָמַר רַבָּה: מַאי טַעְמָא דְּרַבִּי אֱלִיעֶזֶר? אָמַר קְרָא: ״וְאִם לֹא יִגְאַל אֶת הַשָּׂדֶה לֹא יִגָּאֵל עוֹד, וְאִם מָכַר אֶת הַשָּׂדֶה וְהָיָה הַשָּׂדֶה בְּצֵאתוֹ בַיּוֹבֵל״."
+   ],
+   "fonte": {
+    "he": "William Davidson Edition - Vocalized Aramaic",
+    "heLicenca": "CC-BY-NC",
+    "en": "William Davidson Edition - English",
+    "enLicenca": "CC-BY-NC"
+   },
+   "daf": "Arakhin 26",
+   "pt": [
+    "[Aprende-se] de outros bens consagrados para a manutenção do Templo; e não se aprende sobre bens da manutenção do Templo a partir de bens consagrados para o altar.",
+    "E Rabi Shimon também — que aprenda de quem consagra uma casa! [Responde:] aprende-se algo que é presente para os cohanim de algo que é presente para os cohanim; não se aprende algo que é presente para os cohanim de algo que não é presente para os cohanim.",
+    "'Rabi Eliézer diz: [os cohanim] não entram [no campo] e não pagam.'",
+    "Disse Rabá: qual é a razão de Rabi Eliézer? O versículo diz: 'E se não resgatar o campo [...] não será mais resgatado; e se vendeu o campo [...] o campo, quando sair no Jubileu' (Vayikrá 27:20-21)."
+   ],
+   "explicacao": "A Guemará mostra como funciona a guezerá shavá (analogia por palavras iguais): só se compara casos semelhantes em natureza — um presente aos cohanim com outro presente aos cohanim. Depois explica Rabi Eliézer: para ele, um campo herdado consagrado só passa aos cohanim no Jubileu se antes foi vendido a outro."
+  },
+  {
+   "id": "halacha",
+   "titulo": "Halachá",
+   "tituloHe": "הלכה",
+   "ref": "Shulchan Arukh, Orach Chayim 302:7-9",
+   "heRef": "שולחן ערוך, אורח חיים ש״ב:ז׳-ט׳",
+   "he": [
+    "טִיט שֶׁעַל בִּגְדּוֹ, מְשַׁפְשְׁפוֹ מִבִּפְנִים דְּלֹא מוּכָחָא מִלְּתָא לְאִתְחַזּוּיֵי כִּמְלַבֵּן, אֲבָל לֹא בַּחוּץ דְּדָמֵי לִמְלַבֵּן וּמְגָרְדוֹ בְּצִפֹּרֶן. וְיֵשׁ מְפָרְשִׁים דְּהָנֵי מִלֵּי לַח, אֲבָל יָבֵשׁ אָסוּר דְּהָוֵי טוֹחֵן.",
+    "אֵין מְגָרְרִין  בְּסַכִּין אוֹ בְּצִפֹּרֶן  מִנְעָל, בֵּין חָדָשׁ בֵּין יָשָׁן, מִפְּנֵי שֶׁקּוֹלֵף הָעוֹר וְהָוֵי מְמַחֵק.",
+    "מֻתָּר לִתֵּן מַיִם עַל גַּבֵּי מִנְעָל לְשַׁכְשְׁכוֹ; אֲבָל לְכַבְּסוֹ, דְּהַיְנוּ שֶׁמְּשַׁפְשֵׁף צִדּוֹ זֶה עַל צִדּוֹ זֶה, אָסוּר. אֲבָל בֶּגֶד שֶׁיֵּשׁ עָלָיו לִכְלוּךְ, אָסוּר אֲפִלּוּ לְשַׁכְשְׁכוֹ, דְּזֶהוּ כִּבּוּסוֹ, אֶלָּא מְקַנְּחוֹ בִּסְמַרְטוּט בְּקַל וְלֹא בְּדֹחַק, פֶּן יִסְחֹט.  הַגָּה: וּבֶגֶד שֶׁאֵין עָלָיו לִכְלוּךְ, מֻתָּר לָתֵת עָלָיו מַיִם מוּעָטִים וְלֹא מְרֻבִּים, שֶׁמָּא יִסְחֹט  (בֵּית יוֹסֵף בְּשֵׁם סְמַ\"ג וּסְמַ\"ק וְסֵפֶר הַתְּרוּמָה וְהָרֹא\"שׁ פ\"ח דְּיוֹמָא).   וְיֵשׁ אוֹסְרִים בְּכָל עִנְיָן  (בֵּית יוֹסֵף בְּשֵׁם הַטּוּר סי' של\"ד וְסי' שי\"ט וְתוֹסָפוֹת פֶּרֶק כָּל כִּתְבֵי וְהַגָּהוֹת פ' כ\"ב)."
+   ],
+   "fonte": {
+    "he": "Torat Emet 363",
+    "heLicenca": "CC-BY-NC",
+    "en": "Sefaria Community Translation",
+    "enLicenca": "CC0"
+   },
+   "pt": [
+    "Barro na roupa: esfrega-se pelo lado de dentro, onde não fica evidente como se estivesse lavando; mas não pelo lado de fora, que parece lavar. E pode raspá-lo com a unha. Há quem explique que isso vale para barro úmido; mas seco é proibido, pois é 'moer' (tochen).",
+    "Não se raspa um sapato, novo ou velho, com faca ou com a unha, pois tira [lascas do] couro e é 'alisar' (memachek).",
+    "É permitido pôr água sobre um sapato para enxaguá-lo; mas lavá-lo, esfregando um lado contra o outro, é proibido. Já uma roupa suja é proibido até enxaguar, pois isso é lavá-la; apenas limpa-se com um pano, de leve e sem força, para não torcer. Rema: e numa roupa sem sujeira é permitido pôr um pouco de água, mas não muita, para não torcer (Beit Yossef). E há quem proíba em qualquer caso (Beit Yossef em nome do Tur)."
+   ],
+   "explicacao": "Mais uma vez, o cuidado com 'lavar' (melaben) e outras melachot: moer (tochen) o barro seco, alisar (memachek) o couro. Um princípio útil: em tecido, molhar já é considerado o começo da lavagem; em couro, não — por isso o sapato pode ser enxaguado e a roupa não."
+  },
+  {
+   "id": "avot",
+   "titulo": "Pirkei Avot",
+   "tituloHe": "פרקי אבות",
+   "ref": "Pirkei Avot 1:6",
+   "heRef": "משנה אבות א׳:ו׳",
+   "he": [
+    "יְהוֹשֻׁעַ בֶּן פְּרַחְיָה וְנִתַּאי הָאַרְבֵּלִי קִבְּלוּ מֵהֶם. יְהוֹשֻׁעַ בֶּן פְּרַחְיָה אוֹמֵר, עֲשֵׂה לְךָ רַב, וּקְנֵה לְךָ חָבֵר, וֶהֱוֵי דָן אֶת כָּל הָאָדָם לְכַף זְכוּת:"
+   ],
+   "fonte": {
+    "he": "Torat Emet 357",
+    "heLicenca": "CC-BY-NC",
+    "en": "Mishnah Yomit by Dr. Joshua Kulp",
+    "enLicenca": "CC-BY"
+   },
+   "pt": [
+    "Yehoshua ben Perachyá e Nitai, de Arbel, receberam deles. Yehoshua ben Perachyá diz: faze para ti um mestre, adquire para ti um companheiro, e julga toda pessoa pelo lado favorável (lechaf zechut)."
+   ],
+   "explicacao": "Três relações: com quem está acima (um rav, para não decidir tudo sozinho), com quem está ao lado (um chaver de estudo — 'adquire', mesmo que custe) e com todos (julgar favoravelmente). Quem procura o bem nos outros também é julgado assim no Céu."
+  }
+ ]
+}
