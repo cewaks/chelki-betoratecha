@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>חלקי בתורתך</title>
-<meta name="claude:search" content="App pessoal de estudo diário de Torá em hebraico com tradução em português: Mishná, Guemará, Halachá e Pirkei Avot, cerca de dez minutos por dia. Cada bloco tem o texto original, a tradução e uma explicação curta, com botão para marcar como estudado. Tem sequência de dias seguidos, calendário de histórico e ajustes de exibição. Parecido com programas de limud yomi como Daf Yomi e Chitas.">
+<meta name="claude:search" content="App pessoal de estudo diário de Torá em hebraico com tradução em português: Mishná, Guemará, Halachá e Chumash, cerca de dez minutos por dia. Cada bloco tem o texto original, a tradução e uma explicação curta, com botão para marcar como estudado. Tem sequência de dias seguidos, calendário de histórico e ajustes de exibição. Parecido com programas de limud yomi como Daf Yomi e Chitas.">
 <meta name="theme-color" content="#1f2a44">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -48,6 +48,7 @@ header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92
 .chead .tit{flex:1}
 .chead .tit b{font-size:1.05rem}
 .chead .tit .he{font-family:"Frank Ruhl Libre",serif;color:var(--gold);margin-inline-start:6px;font-size:1.1rem}
+.chead .subt{display:block;font-size:.85rem;color:var(--muted);font-weight:500}
 .chead a{display:block;color:var(--muted);font-size:.82rem;text-decoration:none}
 .chead a:hover{text-decoration:underline}
 .check{border:2px solid var(--line);background:transparent;border-radius:999px;padding:6px 12px;font-weight:600;font-size:.85rem;white-space:nowrap}
@@ -63,6 +64,12 @@ details.exp summary{padding:10px 14px;font-weight:600;font-size:.9rem;color:var(
 details.exp summary::-webkit-details-marker{display:none}
 details.exp summary::before{content:"💡 "}
 details.exp div{padding:0 14px 12px;line-height:1.6;font-size:.95rem}
+.pend{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin:10px 0}
+.pend h3{margin:0 0 4px;font-size:1rem}
+.pend p{margin:0 0 8px;color:var(--muted);font-size:.88rem}
+.pend .lst{display:flex;flex-wrap:wrap;gap:8px}
+.pend button{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:8px 12px;font-size:.88rem;min-height:40px}
+.pend button span{color:var(--gold);font-weight:600;margin-inline-start:4px}
 .fim{text-align:center;padding:24px 10px;display:none}
 .fim.show{display:block;animation:pop .5s ease}
 .fim .big{font-size:2.6rem}
@@ -114,6 +121,7 @@ details.exp div{padding:0 14px 12px;line-height:1.6;font-size:.95rem}
       <div><h1>חלקי בתורתך</h1><p id="sub"></p></div>
     </div>
     <div id="aviso"></div>
+    <div id="pend"></div>
     <div id="blocos"><div class="loading">Carregando…</div></div>
     <div class="fim" id="fim"><div class="big">🎉</div><h2>יישר כח!</h2><p>Estudo do dia completo. Até amanhã!</p></div>
   </section>
@@ -158,9 +166,10 @@ details.exp div{padding:0 14px 12px;line-height:1.6;font-size:.95rem}
     </div>
     <div class="opt small">
       <b>Programa diário</b><br>
-      Mishná: Mishná Yomit · Guemará: início do Daf Yomi · Halachá: Halachá Yomit (Shulchan Aruch O.C.) · Pirkei Avot: uma mishná por dia, em ciclo.<br><br>
+      Mishná: Mishná Yomit (2 mishnayot) · Guemará: em sequência desde Berachot 2a (~120 palavras por dia) · Halachá: Peninei Halachá, uma seção por dia, desde Shabat 1:1 · Chumash: a aliyá do dia da parashá.<br>
+      Dias que ficaram para trás aparecem em “Ficou para trás”, na tela de hoje.<br><br>
       <b>Fontes</b><br>
-      Textos e calendário: <a href="https://www.sefaria.org" target="_blank" rel="noopener">Sefaria</a>. Hebraico: Torat Emet (CC-BY-NC) e William Davidson Edition (CC-BY-NC).
+      Textos e calendário: <a href="https://www.sefaria.org" target="_blank" rel="noopener">Sefaria</a>. Hebraico: Torat Emet (CC-BY-NC), William Davidson Edition (CC-BY-NC), Peninei Halachá — Yeshivat Har Brachá (CC-BY-NC) e Tanach with Nikkud (domínio público).
       Tradução e explicações em português: geradas com IA a partir do original e de traduções de referência — confira sempre com o texto e com um rav.
     </div>
   </section>
@@ -173,7 +182,7 @@ details.exp div{padding:0 14px 12px;line-height:1.6;font-size:.95rem}
 </nav>
 
 <script>
-const IDS = ['mishna','guemara','halacha','avot'];
+const N = 4; // blocos por dia
 const SEF = 'https://www.sefaria.org/api';
 const LS = 'chelki.v1';
 let guardado = {}; try { guardado = JSON.parse(localStorage.getItem(LS) || '{}'); } catch {}
@@ -218,7 +227,7 @@ const fmtH = s => { try { return deIso(s).toLocaleDateString('he-u-ca-hebrew', {
 
 // ---------- progresso ----------
 const feitos = d => st.feitos[d] || [];
-const completo = d => IDS.every(id => feitos(d).includes(id));
+const completo = d => feitos(d).length >= N;
 function sequencia() {
   let n = 0, d = HOJE;
   if (!completo(d)) d = soma(d, -1);          // hoje ainda não conta, mas não quebra
@@ -241,35 +250,7 @@ async function carrega(d) {
     const r = await fetch(`conteudo/${d}.json`, { cache: 'no-cache' });
     if (r.ok) return { ...(await r.json()), origem: 'pt' };
   } catch {}
-  return await aoVivo(d);
-}
-
-// Plano B: se o dia ainda não foi preparado, busca direto na Sefaria (hebraico + inglês)
-let avotRefs = null;
-async function aoVivo(d) {
-  const [y,m,dd] = d.split('-').map(Number);
-  const j = u => fetch(u).then(r => { if (!r.ok) throw 0; return r.json(); });
-  const cal = await j(`${SEF}/calendars?year=${y}&month=${m}&day=${dd}`);
-  const item = t => cal.calendar_items.find(i => i.title.en === t);
-  const V = { m:['Torat Emet 357','Mishnah Yomit by Dr. Joshua Kulp'], g:['William Davidson Edition - Vocalized Aramaic','William Davidson Edition - English'], h:['Torat Emet 363','Sefaria Community Translation'] };
-  const txt = async (ref, [he, en]) => {
-    const t = await j(`${SEF}/v3/texts/${encodeURIComponent(ref)}?version=${encodeURIComponent('hebrew|'+he)}&version=${encodeURIComponent('english|'+en)}`);
-    const H = t.versions.find(v => v.language==='he'), E = t.versions.find(v => v.language==='en');
-    return { ref: t.ref, heRef: t.heRef, he: [H.text].flat(9).map(limpa), pt: E ? [E.text].flat(9).map(limpa) : [] };
-  };
-  if (!avotRefs) avotRefs = await fetch('tools/avot.json').then(r => r.json()).catch(() => ['Pirkei Avot 1:1']);
-  const n = Math.round((deIso(d) - deIso('2026-12-08')) / 864e5);
-  const daf = await txt(item('Daf Yomi').ref + 'a', V.g);
-  let k = 0, pal = 0; while (k < daf.he.length && (k === 0 || pal + daf.he[k].split(/\s+/).length <= 90)) pal += daf.he[k++].split(/\s+/).length;
-  const g = await txt(item('Daf Yomi').ref + 'a:1' + (k > 1 ? '-' + k : ''), V.g);
-  const b = [
-    { id:'mishna', titulo:'Mishná', tituloHe:'משנה', ...(await txt(item('Daily Mishnah').ref, V.m)) },
-    { id:'guemara', titulo:'Guemará', tituloHe:'גמרא', ...g },
-    { id:'halacha', titulo:'Halachá', tituloHe:'הלכה', ...(await txt(item('Halakhah Yomit').ref, V.h)) },
-    { id:'avot', titulo:'Pirkei Avot', tituloHe:'פרקי אבות', ...(await txt(avotRefs[((n % avotRefs.length)+avotRefs.length)%avotRefs.length], V.m)) },
-  ];
-  const p = item('Parashat Hashavua');
-  return { data:d, parasha: p ? { en:p.displayValue.en, he:p.displayValue.he } : null, blocos:b, origem:'en' };
+  throw new Error('sem conteúdo');
 }
 
 // ---------- render ----------
@@ -295,11 +276,10 @@ async function mostra(d) {
   catch { $('#blocos').innerHTML = `<div class="aviso">O estudo deste dia ainda não foi preparado. Enquanto isso, as leituras do dia estão na <a href="https://www.sefaria.org/texts" target="_blank" rel="noopener">Sefaria</a>.</div>`; $('#sub').textContent = ''; return; }
   if (dia !== d) return;
   $('#sub').textContent = atual.parasha ? `Parashat ${atual.parasha.en} · פרשת ${atual.parasha.he}` : '';
-  if (atual.origem === 'en') $('#aviso').innerHTML = '<div class="aviso">A tradução em português deste dia ainda não foi preparada. Mostrando o hebraico com a tradução em inglês da Sefaria.</div>';
-  $('#blocos').innerHTML = atual.blocos.map(b => `
+    $('#blocos').innerHTML = atual.blocos.map(b => `
     <article class="card" data-id="${b.id}">
       <div class="chead">
-        <div class="tit"><b>${esc(b.titulo)}</b><span class="he">${esc(b.tituloHe)}</span>
+        <div class="tit"><b>${esc(b.titulo)}</b><span class="he">${esc(b.tituloHe)}</span>${b.subtitulo ? `<span class="subt">${esc(b.subtitulo)}</span>` : ''}
           <a href="https://www.sefaria.org/${encodeURIComponent(b.ref.replace(/ /g,'_'))}?lang=bi" target="_blank" rel="noopener">${esc(b.ref)} · ${esc(b.heRef)} ↗</a></div>
         <button class="check"></button>
       </div>
@@ -322,15 +302,32 @@ function marca(id) {
   }
 }
 
+// Dias anteriores com blocos ainda não estudados (desde o primeiro uso, últimos 30 dias)
+let indice = [];
+fetch('conteudo/indice.json', { cache: 'no-cache' }).then(r => r.json()).then(x => { indice = x; pendentes(); }).catch(() => {});
+function pendentes() {
+  const el = $('#pend');
+  const usados = Object.keys(st.feitos).sort();
+  if (dia !== HOJE || !usados.length) { el.innerHTML = ''; return; }
+  const desde = [usados[0], soma(HOJE, -30)].sort()[1];
+  const lista = indice.filter(d => d >= desde && d < HOJE && feitos(d).length < N);
+  if (!lista.length) { el.innerHTML = ''; return; }
+  const curto = d => deIso(d).toLocaleDateString('pt-BR', { weekday:'short', day:'2-digit', month:'2-digit' }).replace('.', '');
+  el.innerHTML = `<div class="pend"><h3>Ficou para trás</h3><p>Dá para estudar e marcar depois — o dia conta como completo quando todos os blocos forem marcados.</p>
+    <div class="lst">${lista.slice(-10).reverse().map(d => `<button data-d="${d}">${curto(d)}<span>${N - feitos(d).length === 1 ? 'falta 1' : 'faltam ' + (N - feitos(d).length)}</span></button>`).join('')}</div></div>`;
+  el.querySelectorAll('button').forEach(b => b.onclick = () => { mostra(b.dataset.d); scrollTo(0, 0); });
+}
+
 function atualiza() {
+  pendentes();
   const f = feitos(dia);
   document.querySelectorAll('.card').forEach(c => {
     const ok = f.includes(c.dataset.id);
     c.classList.toggle('feito', ok);
     c.querySelector('.check').textContent = ok ? '✓ Estudei' : 'Marcar';
   });
-  $('#ring').style.setProperty('--p', f.length / IDS.length * 100);
-  $('#ringTxt').textContent = `${f.length}/${IDS.length}`;
+  $('#ring').style.setProperty('--p', f.length / N * 100);
+  $('#ringTxt').textContent = `${f.length}/${N}`;
   $('#fim').classList.toggle('show', completo(dia));
   const s = sequencia();
   $('#streak').textContent = s ? `🔥 ${s}` : '';
@@ -346,7 +343,7 @@ function calendario() {
   let h = ['D','S','T','Q','Q','S','S'].map(x => `<div class="dw">${x}</div>`).join('') + '<div></div>'.repeat(ini);
   for (let i = 1; i <= n; i++) {
     const d = `${mes}-${String(i).padStart(2,'0')}`, f = feitos(d).length;
-    h += `<button data-d="${d}" class="${f===IDS.length?'completo':f?'parcial':''} ${d===HOJE?'hoje':''}" ${d>HOJE?'disabled':''}>${i}</button>`;
+    h += `<button data-d="${d}" class="${f>=N?'completo':f?'parcial':''} ${d===HOJE?'hoje':''}" ${d>HOJE?'disabled':''}>${i}</button>`;
   }
   $('#cal').innerHTML = h;
   $('#cal').querySelectorAll('button').forEach(b => b.onclick = () => { aba('hoje'); mostra(b.dataset.d); });

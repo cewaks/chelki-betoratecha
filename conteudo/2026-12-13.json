@@ -31,13 +31,15 @@
    "id": "guemara",
    "titulo": "Guemará",
    "tituloHe": "גמרא",
-   "ref": "Arakhin 26a:1-4",
-   "heRef": "ערכין כ״ו א:א׳-ד׳",
+   "ref": "Berakhot 2b:2-7",
+   "heRef": "ברכות ב׳ ב:ב׳-ז׳",
    "he": [
-    "מִקׇּדְשֵׁי בֶּדֶק הַבַּיִת, וְאֵין דָּנִין קׇדְשֵׁי בֶּדֶק הַבַּיִת מִקׇּדְשֵׁי מִזְבֵּחַ.",
-    "וְרַבִּי שִׁמְעוֹן נָמֵי, נֵילַף מִמַּקְדִּישׁ בַּיִת! דָּנִין דָּבָר שֶׁמַּתָּנָה לַכֹּהֲנִים, מִדָּבָר שֶׁמַּתָּנָה לַכֹּהֲנִים, וְאֵין דָּנִין דָּבָר שֶׁמַּתָּנָה לַכֹּהֲנִים, מִדָּבָר שֶׁאֵינוֹ מַתָּנָה לַכֹּהֲנִים.",
-    "רַבִּי אֱלִיעֶזֶר אוֹמֵר: לֹא נִכְנָסִין, וְלֹא נוֹתְנִין.",
-    "אָמַר רַבָּה: מַאי טַעְמָא דְּרַבִּי אֱלִיעֶזֶר? אָמַר קְרָא: ״וְאִם לֹא יִגְאַל אֶת הַשָּׂדֶה לֹא יִגָּאֵל עוֹד, וְאִם מָכַר אֶת הַשָּׂדֶה וְהָיָה הַשָּׂדֶה בְּצֵאתוֹ בַיּוֹבֵל״."
+    "אָמַר רַבָּהּ בַּר רַב שֵׁילָא: אִם כֵּן, לֵימָא קְרָא: ״וְיִטְהָר״, מַאי ״וְטָהֵר״ — טְהַר יוֹמָא, כִּדְאָמְרִי אִינָשֵׁי: ״אִיעֲרַב שִׁמְשָׁא וְאִדַּכִּי יוֹמָא״.",
+    "בְּמַעֲרָבָא, הָא דְּרַבָּהּ בַּר רַב שֵׁילָא לָא שְׁמִיעַ לְהוּ, וּבְעוֹ לַהּ מִיבַּעְיָא: הַאי ״וּבָא הַשֶּׁמֶשׁ״ בִּיאַת שִׁמְשׁוֹ הוּא, וּמַאי ״וְטָהֵר״ — טְהַר יוֹמָא, אוֹ דִילְמָא בִּיאַת אוֹרוֹ הוּא, וּמַאי ״וְטָהֵר״ — טְהַר גַּבְרָא.",
+    "וַהֲדַר פָּשְׁטוּ לַהּ מִבָּרַיְיתָא. מִדְּקָתָנֵי בְּבָרַיְיתָא, סִימָן לַדָּבָר — צֵאת הַכּוֹכָבִים. שְׁמַע מִינַּהּ — בִּיאַת שִׁמְשׁוֹ הוּא, וּמַאי ״וְטָהֵר״ — טְהַר יוֹמָא.",
+    "אָמַר מָר מִשָּׁעָה שֶׁהַכֹּהֲנִים נִכְנָסִין לֶאֱכוֹל בִּתְרוּמָתָן. וּרְמִינְהוּ: מֵאֵימָתַי קוֹרִין אֶת שְׁמַע בָּעֲרָבִין — מִשֶּׁהֶעָנִי נִכְנָס לֶאֱכוֹל פִּתּוֹ בְּמֶלַח, עַד שָׁעָה שֶׁעוֹמֵד לִיפָּטֵר מִתּוֹךְ סְעוּדָּתוֹ.",
+    "סֵיפָא, וַדַּאי פְּלִיגָא אַמַּתְנִיתִין. רֵישָׁא, מִי לֵימָא פְּלִיגִי אַמַּתְנִיתִין?",
+    "לָא, עָנִי וְכֹהֵן חַד שִׁיעוּרָא הוּא."
    ],
    "fonte": {
     "he": "William Davidson Edition - Vocalized Aramaic",
@@ -45,58 +47,89 @@
     "en": "William Davidson Edition - English",
     "enLicenca": "CC-BY-NC"
    },
-   "daf": "Arakhin 26",
    "pt": [
-    "[Aprende-se] de outros bens consagrados para a manutenção do Templo; e não se aprende sobre bens da manutenção do Templo a partir de bens consagrados para o altar.",
-    "E Rabi Shimon também — que aprenda de quem consagra uma casa! [Responde:] aprende-se algo que é presente para os cohanim de algo que é presente para os cohanim; não se aprende algo que é presente para os cohanim de algo que não é presente para os cohanim.",
-    "'Rabi Eliézer diz: [os cohanim] não entram [no campo] e não pagam.'",
-    "Disse Rabá: qual é a razão de Rabi Eliézer? O versículo diz: 'E se não resgatar o campo [...] não será mais resgatado; e se vendeu o campo [...] o campo, quando sair no Jubileu' (Vayikrá 27:20-21)."
+    "Disse Rabá bar Rav Sheilá: se fosse assim [que se trata do homem], o versículo diria 've'yit'har' (e ele se purificará). O que é 've'taher'? O dia que fica 'limpo', como dizem as pessoas: 'o sol se pôs e o dia ficou limpo'.",
+    "No Ocidente [na Terra de Israel] não ouviram esta [explicação] de Rabá bar Rav Sheilá, e levantaram a dúvida: este 'e o sol se pôs' é o pôr completo do sol, e 've'taher' é o dia que fica limpo; ou talvez seja o pôr da sua luz, e 've'taher' é o homem que fica puro?",
+    "E depois resolveram a dúvida a partir de uma baraita: já que se ensina na baraita 'o sinal para isso é a saída das estrelas', conclui-se que é o pôr completo do sol, e 've'taher' é o dia que fica limpo.",
+    "Disse o Mestre [na Mishná]: 'a partir da hora em que os cohanim entram para comer a sua terumá'. E [a Guemará] contrapõe: a partir de quando se recita o Shemá à noite? A partir de quando o pobre entra para comer o seu pão com sal, até a hora em que se levanta para sair da sua refeição.",
+    "A parte final [da baraita] certamente discorda da nossa Mishná. E a parte inicial — vamos dizer que discorda da Mishná?",
+    "Não: o pobre e o cohen são uma mesma medida [de tempo]."
    ],
-   "explicacao": "A Guemará mostra como funciona a guezerá shavá (analogia por palavras iguais): só se compara casos semelhantes em natureza — um presente aos cohanim com outro presente aos cohanim. Depois explica Rabi Eliézer: para ele, um campo herdado consagrado só passa aos cohanim no Jubileu se antes foi vendido a outro."
+   "explicacao": "A Guemará fecha a dúvida de ontem: 've'taher' (e ficou puro) se refere ao dia — a noite chega de fato na saída das estrelas. Repare no detalhe gramatical que decide a questão, e no fato de que na Terra de Israel chegaram à mesma conclusão por outro caminho. Depois começa uma nova comparação: a Mishná fala do horário dos cohanim, uma baraita fala do horário do pobre que janta pão com sal; seriam a mesma hora?"
   },
   {
    "id": "halacha",
    "titulo": "Halachá",
    "tituloHe": "הלכה",
-   "ref": "Shulchan Arukh, Orach Chayim 302:7-9",
-   "heRef": "שולחן ערוך, אורח חיים ש״ב:ז׳-ט׳",
+   "subtitulo": "Peninei Halachá",
+   "ref": "Peninei Halakhah, Shabbat 1:3",
+   "heRef": "פניני הלכה, שבת א׳:ג׳",
    "he": [
-    "טִיט שֶׁעַל בִּגְדּוֹ, מְשַׁפְשְׁפוֹ מִבִּפְנִים דְּלֹא מוּכָחָא מִלְּתָא לְאִתְחַזּוּיֵי כִּמְלַבֵּן, אֲבָל לֹא בַּחוּץ דְּדָמֵי לִמְלַבֵּן וּמְגָרְדוֹ בְּצִפֹּרֶן. וְיֵשׁ מְפָרְשִׁים דְּהָנֵי מִלֵּי לַח, אֲבָל יָבֵשׁ אָסוּר דְּהָוֵי טוֹחֵן.",
-    "אֵין מְגָרְרִין  בְּסַכִּין אוֹ בְּצִפֹּרֶן  מִנְעָל, בֵּין חָדָשׁ בֵּין יָשָׁן, מִפְּנֵי שֶׁקּוֹלֵף הָעוֹר וְהָוֵי מְמַחֵק.",
-    "מֻתָּר לִתֵּן מַיִם עַל גַּבֵּי מִנְעָל לְשַׁכְשְׁכוֹ; אֲבָל לְכַבְּסוֹ, דְּהַיְנוּ שֶׁמְּשַׁפְשֵׁף צִדּוֹ זֶה עַל צִדּוֹ זֶה, אָסוּר. אֲבָל בֶּגֶד שֶׁיֵּשׁ עָלָיו לִכְלוּךְ, אָסוּר אֲפִלּוּ לְשַׁכְשְׁכוֹ, דְּזֶהוּ כִּבּוּסוֹ, אֶלָּא מְקַנְּחוֹ בִּסְמַרְטוּט בְּקַל וְלֹא בְּדֹחַק, פֶּן יִסְחֹט.  הַגָּה: וּבֶגֶד שֶׁאֵין עָלָיו לִכְלוּךְ, מֻתָּר לָתֵת עָלָיו מַיִם מוּעָטִים וְלֹא מְרֻבִּים, שֶׁמָּא יִסְחֹט  (בֵּית יוֹסֵף בְּשֵׁם סְמַ\"ג וּסְמַ\"ק וְסֵפֶר הַתְּרוּמָה וְהָרֹא\"שׁ פ\"ח דְּיוֹמָא).   וְיֵשׁ אוֹסְרִים בְּכָל עִנְיָן  (בֵּית יוֹסֵף בְּשֵׁם הַטּוּר סי' של\"ד וְסי' שי\"ט וְתוֹסָפוֹת פֶּרֶק כָּל כִּתְבֵי וְהַגָּהוֹת פ' כ\"ב)."
+    "פתיחה / יציאת מצרים לחירות והשבת",
+    "במשך אלפיים שנה למדו בני האדם לקיים את עצמם, לספק לעצמם מזון, לבוש ובית, ולהתארגן בחברה שתוכל להתמודד ביתר הצלחה עם הקשיים שמסביב. אבל מלבד יחידי סגולה שדבקו באמונה ובמוסר, העולם כולו התנהל על פי הצורך והכוח, בלא שום מטרה אידיאלית. עד שהחלו להופיע האבות, אברהם יצחק ויעקב, שקראו בשם ה', והקדישו את חייהם לתיקון העולם בחסד ואמת. הם כפרו בעבודה זרה שקידשה את הכוח הטבעי ושללה את המוסר. מתוך הרגשת ליבם קיימו האבות את המצוות ושמרו את השבת (ברא\"ר עט, ז), אבל עדיין לא ניתנה להם התורה, ולכן לא יכלו לקיים את עמדתם בעולם. ולהיפך, כל הרוע שכנגדו נלחמו קם עליהם, והאומה המצרית שהיתה אז חזקה מכל האומות, שיעבדה את בני ישראל והפכה אותם לעבדים, והכריחה אותם לעבוד בפרך, כדי לקיים את הכלכלה המצרית ולספק למצרים את כל צרכיהם ותאוותיהם. בתוך כך יכלו ישראל להבין עד כמה יכול הטבע האנושי להיות רע, ועד כמה בני האדם זקוקים לאותה אמונה שאבותיהם בישרו לעולם. ומסורת היתה בידם, כתובה על מגילות, שעתיד הקב\"ה לגאול אותם ממצרים, ובכל שבת היו משתעשעים באותן המגילות (עי' שמו\"ר ה, יח). על ידי אותה אמונה שמרו על זהותם, והלכו והתרבו עד שנעשו לעם, ונגלה עליהם ה' אלוהי אבותיהם והוציאם ממצרים וגאלם, ונתן להם את התורה ואת השבת.",
+    "לא משעבוד מצרים בלבד נגאלו ישראל, אלא בזכות התורה והשבת שקבלו לאחר יציאת מצרים, נשתחררו מהשעבוד לטבע ולמלחמת הקיום. מהשעבוד לתפישה שתכלית האדם להשיג כמה שיותר רכוש וממון, ולשם כך עליו להיות מוכן להשתלט על חבריו ולעשותם עבדים.",
+    "ישראל ששומרים שבת, זוכרים תמיד כי ה' הוא שברא את העולם ומקיימו, ותכליתו של האדם להידבק בה' ובמידותיו הטובות, ולהשתחרר מכבלי השעבוד ליצר הרע ולמלחמת הקיום. וגם אם בלית ברירה בכורח הנסיבות עליו לעבוד קשה לפרנסתו, או אולי אף נמכר לעבד, ינוח בשבת, ועל ידי כך יהיה ברור כי אינו משועבד לגמרי, רוחו בת חורין וקשורה לשורשה האלוקי. שנאמר (דברים ה, יא-יד): \"שָׁמוֹר אֶת יוֹם הַשַּׁבָּת לְקַדְּשׁוֹ כַּאֲשֶׁר צִוְּךָ ה' אֱלוֹהֶיךָ. שֵׁשֶׁת יָמִים תַּעֲבֹד וְעָשִׂיתָ כָּל מְלַאכְתֶּךָ. וְיוֹם הַשְּׁבִיעִי שַׁבָּת לַה' אֱלוֹהֶיךָ, לֹא תַעֲשֶׂה כָל מְלָאכָה אַתָּה וּבִנְךָ וּבִתֶּךָ וְעַבְדְּךָ וַאֲמָתֶךָ וְשׁוֹרְךָ וַחֲמֹרְךָ וְכָל בְּהֶמְתֶּךָ וְגֵרְךָ אֲשֶׁר בִּשְׁעָרֶיךָ, לְמַעַן יָנוּחַ עַבְדְּךָ וַאֲמָתְךָ כָּמוֹךָ. וְזָכַרְתָּ כִּי עֶבֶד הָיִיתָ בְּאֶרֶץ מִצְרַיִם וַיֹּצִאֲךָ ה' אֱלוֹהֶיךָ מִשָּׁם בְּיָד חֲזָקָה וּבִזְרֹעַ נְטוּיָה, עַל כֵּן צִוְּךָ ה' אֱלוֹהֶיךָ לַעֲשׂוֹת אֶת יוֹם הַשַּׁבָּת\".",
+    "בכוונה ברא ה' את העולם חסר, כדי שיזכו בני האדם להשתתף בתיקונו ושכלולו. ואי אפשר לתקן את העולם בלא לגלות את מקורו ואת יעודו – ללכת בדרכי ה' כמבואר בתורה. וזו תכליתם של ישראל, לגלות את דבר ה' בעולם, שנאמר (ישעיהו מג, כא): \"עַם זוּ יָצַרְתִּי לִי תְּהִלָּתִי יְסַפֵּרוּ\", ולכן אמרו חכמים (ויק\"ר לו, ד): \"שמים וארץ לא נבראו אלא בזכות ישראל\". על ידי יום השבת, שהוא הזמן המבורך והמקודש, יכולים ישראל למלא את יעודם. לכן ניתנה התורה בשבת (שבת פו, ב), ולכן יום השבת מיוחד יותר מכל הימים ללימוד התורה."
    ],
    "fonte": {
-    "he": "Torat Emet 363",
+    "he": "Peninei Halakhah, Yeshivat Har Bracha",
     "heLicenca": "CC-BY-NC",
-    "en": "Sefaria Community Translation",
-    "enLicenca": "CC0"
+    "en": "Peninei Halakhah, English ed. Yeshivat Har Bracha",
+    "enLicenca": "CC-BY-NC"
    },
    "pt": [
-    "Barro na roupa: esfrega-se pelo lado de dentro, onde não fica evidente como se estivesse lavando; mas não pelo lado de fora, que parece lavar. E pode raspá-lo com a unha. Há quem explique que isso vale para barro úmido; mas seco é proibido, pois é 'moer' (tochen).",
-    "Não se raspa um sapato, novo ou velho, com faca ou com a unha, pois tira [lascas do] couro e é 'alisar' (memachek).",
-    "É permitido pôr água sobre um sapato para enxaguá-lo; mas lavá-lo, esfregando um lado contra o outro, é proibido. Já uma roupa suja é proibido até enxaguar, pois isso é lavá-la; apenas limpa-se com um pano, de leve e sem força, para não torcer. Rema: e numa roupa sem sujeira é permitido pôr um pouco de água, mas não muita, para não torcer (Beit Yossef). E há quem proíba em qualquer caso (Beit Yossef em nome do Tur)."
+    "Introdução / A saída do Egito para a liberdade e o Shabat",
+    "Durante dois mil anos os seres humanos aprenderam a se manter, a obter comida, roupa e casa, e a se organizar numa sociedade capaz de enfrentar com mais sucesso as dificuldades ao redor. Mas, fora alguns indivíduos especiais que se apegaram à fé e à moral, o mundo inteiro se conduzia pela necessidade e pela força, sem nenhum objetivo ideal. Até que começaram a aparecer os patriarcas, Avraham, Yitschak e Yaakov, que proclamaram o nome de Deus e dedicaram a vida a consertar o mundo com bondade e verdade. Eles negaram a idolatria, que santificava a força natural e rejeitava a moral. Pelo sentimento do coração, os patriarcas cumpriram os mandamentos e guardaram o Shabat (Bereshit Rabá 79:7); mas ainda não lhes tinha sido dada a Torá, e por isso não conseguiram sustentar a sua posição no mundo. Pelo contrário: todo o mal contra o qual lutaram se levantou contra eles, e a nação egípcia, então a mais forte de todas, subjugou os filhos de Israel, fez deles escravos e os obrigou a trabalhos forçados, para sustentar a economia egípcia e suprir todas as necessidades e desejos dos egípcios. Com isso Israel pôde entender quão mau pode ser a natureza humana, e quanto as pessoas precisam daquela fé que seus pais anunciaram ao mundo. E eles tinham uma tradição, escrita em rolos, de que o Santo, bendito seja, haveria de redimi-los do Egito, e a cada Shabat se deleitavam com esses rolos (cf. Shemot Rabá 5:18). Por meio dessa fé guardaram a sua identidade, foram se multiplicando até se tornarem um povo, e o Deus dos seus pais se revelou a eles, tirou-os do Egito, redimiu-os e lhes deu a Torá e o Shabat.",
+    "Israel não foi redimido apenas da escravidão do Egito: pelo mérito da Torá e do Shabat que receberam depois da saída do Egito, libertaram-se da escravidão à natureza e à luta pela sobrevivência; da escravidão à ideia de que o objetivo do homem é conseguir o máximo de bens e dinheiro, e que para isso ele deve estar disposto a dominar os outros e fazer deles escravos.",
+    "Israel, que guarda o Shabat, lembra sempre que Deus criou o mundo e o mantém, e que o objetivo do homem é se apegar a Deus e às Suas boas qualidades, e se libertar das correntes da escravidão ao mau instinto e à luta pela sobrevivência. E mesmo que, sem escolha, pelas circunstâncias, ele precise trabalhar duro para o seu sustento — ou até tenha sido vendido como escravo —, no Shabat ele descansa, e assim fica claro que ele não é totalmente escravo: o seu espírito é livre e ligado à sua raiz divina. Como está dito (Devarim 5:12-15): 'Guarda o dia do Shabat para santificá-lo, como te ordenou o Eterno, teu Deus. Seis dias trabalharás e farás toda a tua obra; e o sétimo dia é Shabat para o Eterno, teu Deus: não farás nenhuma melachá, tu, teu filho, tua filha, teu servo, tua serva, teu boi, teu jumento, todo o teu animal e o estrangeiro que está nas tuas portas, para que descansem o teu servo e a tua serva como tu. E lembrarás que foste escravo na terra do Egito, e o Eterno, teu Deus, te tirou de lá com mão forte e braço estendido; por isso o Eterno, teu Deus, te ordenou fazer o dia do Shabat.'",
+    "Deus criou o mundo incompleto de propósito, para que os seres humanos mereçam participar do seu conserto e aperfeiçoamento. E é impossível consertar o mundo sem revelar a sua origem e o seu destino — andar nos caminhos de Deus, como está explicado na Torá. Este é o propósito de Israel: revelar a palavra de Deus no mundo, como está dito (Yeshayá 43:21): 'Este povo formei para Mim; o Meu louvor contarão.' Por isso disseram os Sábios (Vayikrá Rabá 36:4): 'O céu e a terra só foram criados pelo mérito de Israel.' Por meio do dia de Shabat, que é o tempo abençoado e santificado, Israel pode cumprir o seu destino. Por isso a Torá foi dada no Shabat (Shabat 86b), e por isso o dia de Shabat é especial, mais que todos os dias, para o estudo da Torá."
    ],
-   "explicacao": "Mais uma vez, o cuidado com 'lavar' (melaben) e outras melachot: moer (tochen) o barro seco, alisar (memachek) o couro. Um princípio útil: em tecido, molhar já é considerado o começo da lavagem; em couro, não — por isso o sapato pode ser enxaguado e a roupa não."
+   "explicacao": "Duas versões do mandamento do Shabat: em Shemot ele lembra a Criação ('Zachor'), em Devarim lembra a saída do Egito ('Shamor'). O Rav Melamed explica a ligação: o Shabat é uma liberdade que ninguém tira — mesmo quem trabalha como escravo a semana toda é livre um dia por semana. E por ser o dia livre por excelência, é o melhor dia para o estudo de Torá."
   },
   {
-   "id": "avot",
-   "titulo": "Pirkei Avot",
-   "tituloHe": "פרקי אבות",
-   "ref": "Pirkei Avot 1:6",
-   "heRef": "משנה אבות א׳:ו׳",
+   "id": "chumash",
+   "titulo": "Chumash",
+   "tituloHe": "חומש",
+   "subtitulo": "1ª aliyá de Vayigash",
+   "ref": "Genesis 44:18-30",
+   "heRef": "בראשית מ״ד:י״ח-ל׳",
    "he": [
-    "יְהוֹשֻׁעַ בֶּן פְּרַחְיָה וְנִתַּאי הָאַרְבֵּלִי קִבְּלוּ מֵהֶם. יְהוֹשֻׁעַ בֶּן פְּרַחְיָה אוֹמֵר, עֲשֵׂה לְךָ רַב, וּקְנֵה לְךָ חָבֵר, וֶהֱוֵי דָן אֶת כָּל הָאָדָם לְכַף זְכוּת:"
+    "וַיִּגַּשׁ אֵלָיו יְהוּדָה וַיֹּאמֶר בִּי אֲדֹנִי יְדַבֶּר־נָא עַבְדְּךָ דָבָר בְּאָזְנֵי אֲדֹנִי וְאַל־יִחַר אַפְּךָ בְּעַבְדֶּךָ כִּי כָמוֹךָ כְּפַרְעֹה׃",
+    "אֲדֹנִי שָׁאַל אֶת־עֲבָדָיו לֵאמֹר הֲיֵשׁ־לָכֶם אָב אוֹ־אָח׃",
+    "וַנֹּאמֶר אֶל־אֲדֹנִי יֶשׁ־לָנוּ אָב זָקֵן וְיֶלֶד זְקֻנִים קָטָן וְאָחִיו מֵת וַיִּוָּתֵר הוּא לְבַדּוֹ לְאִמּוֹ וְאָבִיו אֲהֵבוֹ׃",
+    "וַתֹּאמֶר אֶל־עֲבָדֶיךָ הוֹרִדֻהוּ אֵלָי וְאָשִׂימָה עֵינִי עָלָיו׃",
+    "וַנֹּאמֶר אֶל־אֲדֹנִי לֹא־יוּכַל הַנַּעַר לַעֲזֹב אֶת־אָבִיו וְעָזַב אֶת־אָבִיו וָמֵת׃",
+    "וַתֹּאמֶר אֶל־עֲבָדֶיךָ אִם־לֹא יֵרֵד אֲחִיכֶם הַקָּטֹן אִתְּכֶם לֹא תֹסִפוּן לִרְאוֹת פָּנָי׃",
+    "וַיְהִי כִּי עָלִינוּ אֶל־עַבְדְּךָ אָבִי וַנַּגֶּד־לוֹ אֵת דִּבְרֵי אֲדֹנִי׃",
+    "וַיֹּאמֶר אָבִינוּ שֻׁבוּ שִׁבְרוּ־לָנוּ מְעַט־אֹכֶל׃",
+    "וַנֹּאמֶר לֹא נוּכַל לָרֶדֶת אִם־יֵשׁ אָחִינוּ הַקָּטֹן אִתָּנוּ וְיָרַדְנוּ כִּי־לֹא נוּכַל לִרְאוֹת פְּנֵי הָאִישׁ וְאָחִינוּ הַקָּטֹן אֵינֶנּוּ אִתָּנוּ׃",
+    "וַיֹּאמֶר עַבְדְּךָ אָבִי אֵלֵינוּ אַתֶּם יְדַעְתֶּם כִּי שְׁנַיִם יָלְדָה־לִּי אִשְׁתִּי׃",
+    "וַיֵּצֵא הָאֶחָד מֵאִתִּי וָאֹמַר אַךְ טָרֹף טֹרָף וְלֹא רְאִיתִיו עַד־הֵנָּה׃",
+    "וּלְקַחְתֶּם גַּם־אֶת־זֶה מֵעִם פָּנַי וְקָרָהוּ אָסוֹן וְהוֹרַדְתֶּם אֶת־שֵׂיבָתִי בְּרָעָה שְׁאֹלָה׃",
+    "וְעַתָּה כְּבֹאִי אֶל־עַבְדְּךָ אָבִי וְהַנַּעַר אֵינֶנּוּ אִתָּנוּ וְנַפְשׁוֹ קְשׁוּרָה בְנַפְשׁוֹ׃"
    ],
    "fonte": {
-    "he": "Torat Emet 357",
-    "heLicenca": "CC-BY-NC",
-    "en": "Mishnah Yomit by Dr. Joshua Kulp",
-    "enLicenca": "CC-BY"
+    "he": "Tanach with Nikkud",
+    "heLicenca": "Public Domain",
+    "en": "The Contemporary Torah, Jewish Publication Society, 2006",
+    "enLicenca": "CC-BY-NC"
    },
    "pt": [
-    "Yehoshua ben Perachyá e Nitai, de Arbel, receberam deles. Yehoshua ben Perachyá diz: faze para ti um mestre, adquire para ti um companheiro, e julga toda pessoa pelo lado favorável (lechaf zechut)."
+    "Yehudá se aproximou dele e disse: por favor, meu senhor, que o teu servo fale uma palavra aos ouvidos do meu senhor, e não se acenda a tua ira contra o teu servo, pois tu és como o Faraó.",
+    "O meu senhor perguntou aos seus servos: tendes pai ou irmão?",
+    "E dissemos ao meu senhor: temos um pai velho e um filho da sua velhice, pequeno; o irmão dele morreu, e só ele restou da sua mãe, e o seu pai o ama.",
+    "E disseste aos teus servos: trazei-o até mim, e porei os meus olhos sobre ele.",
+    "E dissemos ao meu senhor: o rapaz não pode deixar o seu pai; se deixar o seu pai, [o pai] morrerá.",
+    "E disseste aos teus servos: se o vosso irmão menor não descer convosco, não tornareis a ver o meu rosto.",
+    "E aconteceu que, quando subimos ao teu servo, meu pai, contamos a ele as palavras do meu senhor.",
+    "E disse o nosso pai: voltai, comprai-nos um pouco de comida.",
+    "E dissemos: não podemos descer; se o nosso irmão menor estiver conosco, desceremos, pois não poderemos ver o rosto do homem se o nosso irmão menor não estiver conosco.",
+    "E disse o teu servo, meu pai, a nós: vós sabeis que dois [filhos] me deu a minha mulher.",
+    "Um saiu de junto de mim, e eu disse: certamente foi despedaçado; e não o vi até agora.",
+    "Se tomardes também este de diante de mim e lhe acontecer uma desgraça, fareis descer a minha velhice com dor ao Sheol.",
+    "E agora, quando eu chegar ao teu servo, meu pai, e o rapaz não estiver conosco — e a alma dele está ligada à alma do rapaz —"
    ],
-   "explicacao": "Três relações: com quem está acima (um rav, para não decidir tudo sozinho), com quem está ao lado (um chaver de estudo — 'adquire', mesmo que custe) e com todos (julgar favoravelmente). Quem procura o bem nos outros também é julgado assim no Céu."
+   "explicacao": "Domingo: começa Vayiguash, 1ª aliyá. 'Vayiguash' — Yehudá 'se aproximou' — e faz o discurso mais emocionante da Torá, sem saber que fala com o próprio irmão. Ele repete as palavras de Yaakov: 'dois filhos me deu a minha mulher' — Yehudá agora aceita, sem amargura, que Rachel e seus filhos eram os preferidos do pai."
   }
  ]
 }

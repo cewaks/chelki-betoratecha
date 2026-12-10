@@ -31,11 +31,14 @@
    "id": "guemara",
    "titulo": "Guemará",
    "tituloHe": "גמרא",
-   "ref": "Arakhin 27a:1-2",
-   "heRef": "ערכין כ״ז א:א׳-ב׳",
+   "ref": "Berakhot 2b:8-12",
+   "heRef": "ברכות ב׳ ב:ח׳-י״ב",
    "he": [
-    "וְהָכָא קְרָא אַשְׁכֻּחַ וּדְרֻשׁי: לִכְתּוֹב רַחֲמָנָא ״אִם מִשְּׂדֵה מִקְנָתוֹ אֲשֶׁר לֹא שְׂדֵה אֲחוּזָּתוֹ״, אִי נָמֵי: ״אֲשֶׁר לֹא שְׂדֵה אֲחוּזָּה״, מַאי ״מִשְּׂדֵה אֲחֻזָּתוֹ״? שָׂדֶה שֶׁאֵינָהּ רְאוּיָה לִהְיוֹת שְׂדֵה אֲחוּזָּה, יָצְתָה זוֹ שֶׁרְאוּיָה לִהְיוֹת שְׂדֵה אֲחוּזָּה.",
-    "הַכֹּהֲנִים וְהַלְוִיִּם מַקְדִּישִׁין לְעוֹלָם וְכוּ׳. בִּשְׁלָמָא גּוֹאֲלִין אִצְטְרִיךְ, לְאַפּוֹקֵי מִדְּיִשְׂרָאֵל דְּלָא פָּרְקִי אֶלָּא עַד יוֹבֵל, קָא מַשְׁמַע לַן דְּכֹהֲנִים וּלְוִיִּם גּוֹאֲלִין לְעוֹלָם. אֶלָּא מַקְדִּישִׁין, מַאי אִירְיָא כֹּהֲנִים וּלְוִיִּם? אֲפִילּוּ יִשְׂרָאֵל נָמֵי!"
+    "וּרְמִינְהוּ: מֵאֵימָתַי מַתְחִילִין לִקְרוֹת קְרִיאַת שְׁמַע בְּעַרְבִית — מִשָּׁעָה שֶׁבְּנֵי אָדָם נִכְנָסִין לֶאֱכוֹל פִּתָּן בְּעַרְבֵי שַׁבָּתוֹת, דִּבְרֵי רַבִּי מֵאִיר. וַחֲכָמִים אוֹמְרִים: מִשָּׁעָה שֶׁהַכֹּהֲנִים זַכָּאִין לֶאֱכוֹל בִּתְרוּמָתָן. סִימָן לַדָּבָר: צֵאת הַכּוֹכָבִים. וְאַף עַל פִּי שֶׁאֵין רְאָיָה לַדָּבָר, זֵכֶר לַדָּבָר, שֶׁנֶּאֱמַר: ״וַאֲנַחְנוּ עֹשִׂים בַּמְּלָאכָה וְחֶצְיָם מַחֲזִיקִים בָּרְמָחִים מֵעֲלוֹת הַשַּׁחַר עַד צֵאת הַכּוֹכָבִים״, וְאוֹמֵר: ״וְהָיוּ לָנוּ הַלַּיְלָה מִשְׁמָר וְהַיּוֹם מְלָאכָה״.",
+    "מַאי ״וְאוֹמֵר״?",
+    "וְכִי תֵּימָא מִכִּי עָרְבָא שִׁמְשָׁא, לֵילְיָא הוּא, וְאִינְהוּ דְּמַחְשְׁכִי וּמַקְדְּמִי, תָּא שְׁמַע ״וְהָיוּ לָנוּ הַלַּיְלָה מִשְׁמָר וְהַיּוֹם מְלָאכָה״.",
+    "קָא סָלְקָא דַּעְתָּךְ דְּעָנִי וּבְנֵי אָדָם חַד שִׁעוּרָא הוּא. וְאִי אָמְרַתְּ עָנִי וְכֹהֵן חַד שִׁעוּרָא הוּא, חֲכָמִים הַיְינוּ רַבִּי מֵאִיר?",
+    "אֶלָּא, שְׁמַע מִינַּהּ עָנִי שִׁעוּרָא לְחוּד וְכֹהֵן שִׁעוּרָא לְחוּד. לָא, עָנִי וְכֹהֵן חַד שִׁעוּרָא הוּא, וְעָנִי וּבְנֵי אָדָם לָאו חַד שִׁעוּרָא הוּא."
    ],
    "fonte": {
     "he": "William Davidson Edition - Vocalized Aramaic",
@@ -43,56 +46,84 @@
     "en": "William Davidson Edition - English",
     "enLicenca": "CC-BY-NC"
    },
-   "daf": "Arakhin 27",
    "pt": [
-    "E aqui [os Sábios] encontraram um versículo e o interpretaram: a Torá poderia ter escrito 'se [consagrar] um campo comprado, que não é o campo da sua herança', ou 'que não é campo de herança'. Por que [escreveu] 'que não é do campo da sua herança'? [Para ensinar:] um campo que não está destinado a ser campo de herança [é tratado como comprado] — excluindo este, que está destinado a ser campo de herança.",
-    "'Os cohanim e os leviim consagram sempre' etc. Está bem que [a Mishná precisou ensinar que] resgatam [sempre] — para excluir o israelita, que só resgata até o Jubileu; ela nos ensina que cohanim e leviim resgatam sempre. Mas consagrar — por que justamente cohanim e leviim? Até um israelita [pode consagrar sempre]!"
+    "E [a Guemará] contrapõe: a partir de quando se começa a recitar o Shemá à noite? A partir da hora em que as pessoas entram para comer o seu pão na véspera de Shabat — palavras de Rabi Meir. E os Sábios dizem: a partir da hora em que os cohanim podem comer a sua terumá; o sinal para isso é a saída das estrelas. E embora não haja prova para isso, há uma alusão, como está dito: 'E nós fazíamos a obra, e metade deles segurava as lanças, desde o raiar da alva até a saída das estrelas' (Nechemiá 4:15); e diz [também]: 'e a noite nos sirva de guarda, e o dia, de trabalho' (Nechemiá 4:16).",
+    "Para que [serve o] 'e diz [também]'?",
+    "Caso você diga que desde que o sol se põe já é noite, e eles é que trabalhavam até mais tarde e começavam mais cedo — venha e ouça: 'e a noite nos sirva de guarda, e o dia, de trabalho' [isto é, até a saída das estrelas ainda é dia].",
+    "Você pensou que o pobre e as pessoas [na véspera de Shabat] são uma mesma medida. E se você disser que o pobre e o cohen são uma mesma medida, então os Sábios seriam [da mesma opinião que] Rabi Meir?",
+    "Conclua então que o pobre é uma medida e o cohen é outra. [Responde:] não — o pobre e o cohen são uma mesma medida, e o pobre e as pessoas [na véspera de Shabat] não são uma mesma medida."
    ],
-   "explicacao": "O primeiro trecho é sobre um filho que comprou o campo do pai e o consagrou antes de herdá-lo: já conta como 'campo de herança' porque está destinado a sê-lo. O segundo começa a tratar dos cohanim e leviim, cujos campos têm regras próprias, já que eles não receberam porção de terra como as outras tribos."
+   "explicacao": "A Guemará reúne as várias opiniões sobre o começo do horário do Shemá da noite e compara 'relógios' do cotidiano antigo: quando o cohen pode comer terumá, quando o pobre janta, quando as famílias começam a refeição de sexta-feira. A prova de Nechemiá mostra que, para a Torá, o dia vai até a saída das estrelas. Na prática, o costume é recitar o Shemá da noite depois da saída das estrelas."
   },
   {
    "id": "halacha",
    "titulo": "Halachá",
    "tituloHe": "הלכה",
-   "ref": "Shulchan Arukh, Orach Chayim 302:10-12",
-   "heRef": "שולחן ערוך, אורח חיים ש״ב:י׳-י״ב",
+   "subtitulo": "Peninei Halachá",
+   "ref": "Peninei Halakhah, Shabbat 1:4",
+   "heRef": "פניני הלכה, שבת א׳:ד׳",
    "he": [
-    "הָרוֹחֵץ יָדָיו, טוֹב לְנַגְּבָם בְּכֹחַ זוֹ בְּזוֹ וּלְהָסִיר מֵהֶם הַמַּיִם כְּפִי יְכָלְתּוֹ קֹדֶם שֶׁיְּקַנְּחָם בְּמַפָּה.  הַגָּה: וְיֵשׁ שֶׁכָּתְבוּ דְּאֵין לָחוּשׁ לָזֶה, דְּלֹא אָמְרֵי' שְׁרִיַּת בֶּגֶד זֶהוּ כִּבּוּסוֹ בְּכִי הַאי גַּוְנָא, דְּאֵין זֶה רַק דֶּרֶךְ   לִכְלוּךְ, וְכֵן נוֹהֲגִין  (טוּר וּבֵית יוֹסֵף וְאָגוּר).   לָכֵן מֻתָּר   לְנַגֵּב יָדָיו בְּבֶגֶד שֶׁהֵטִיל בּוֹ תִּינוֹק   מֵי רַגְלַיִם,   כְּדֵי לְבַטְּלָם שֶׁאֵין זֶה רַק דֶּרֶךְ לִכְלוּךְ בְּעָלְמָא.  (טוּר)  אֲבָל אָסוּר לִתֵּן   מַיִם מַמָּשׁ עַל הַמֵּי רַגְלַיִם כְּדֵי לְבַטְּלָם  (הַגָּהוֹת מַיְמוֹנִי פכ\"ב וְתו' פ' ח' שְׁרָצִים).",
-    "מִי שֶׁנִּתְלַכְלְכָה יָדוֹ בְּטִיט, מְקַנְּחָהּ בִּזְנַב הַסוּס וּבִזְנַב הַפָּרָה וּבְמַפָּה הַקָּשָׁה הָעֲשׂוּיָה לֶאֱחֹז בָּהּ קוֹצִים; אֲבָל לֹא בְּמַפָּה שֶׁמְּקַנְּחִים בָּהּ יָדַיִם, שֶׁלֹּא יַעֲשֶׂה כַּדֶּרֶךְ שֶׁהוּא עוֹשֶׂה בְּחֹל וְיָבֹא לְכַבֵּס הַמַּפָּה.",
-    "אָסוּר לְנַגֵּב כּוֹס שֶׁהָיָה בּוֹ מַיִם אוֹ יַיִן, בְּמַפָּה, מִשּׁוּם דְּאָתֵי לִידֵי סְחִיטָה."
+    "פתיחה / סגולת ישראל והשבת",
+    "על ידי השבת מתגלה הקשר המיוחד שבין הקב\"ה לישראל, שנאמר (שמות לא, יג-יז): \"אַךְ אֶת שַׁבְּתֹתַי תִּשְׁמֹרוּ, כִּי אוֹת הִוא בֵּינִי וּבֵינֵיכֶם לְדֹרֹתֵיכֶם, לָדַעַת כִּי אֲנִי ה' מְקַדִּשְׁכֶם. וּשְׁמַרְתֶּם אֶת הַשַּׁבָּת, כִּי קֹדֶשׁ הִוא לָכֶם… וְשָׁמְרוּ בְנֵי יִשְׂרָאֵל אֶת הַשַּׁבָּת לַעֲשׂוֹת אֶת הַשַּׁבָּת לְדֹרֹתָם בְּרִית עוֹלָם. בֵּינִי וּבֵין בְּנֵי יִשְׂרָאֵל אוֹת הִוא לְעֹלָם, כִּי שֵׁשֶׁת יָמִים עָשָׂה ה' אֶת הַשָּׁמַיִם וְאֶת הָאָרֶץ וּבַיּוֹם הַשְּׁבִיעִי שָׁבַת וַיִּנָּפַשׁ\".",
+    "אמרו חכמים (ביצה טז, א): \"אמר הקב\"ה למשה: מתנה טובה יש לי בבית גנזי ושבת שמה, ואני מבקש ליתנה לישראל, לך והודיעם\". עוד אמרו (שם): \"כל מצווה שנתן להם הקדוש ברוך הוא לישראל נתן להם בפרהסיא, חוץ משבת שנתן להם בצנעא, שנאמר: בֵּינִי וּבֵין בְּנֵי יִשְׂרָאֵל אוֹת הִוא לְעֹלָם\". ושאלו, הרי מצוות השבת היא מעשרת הדברות שנתנו בפרהסיא. אלא פירשו שעומק עניינה של השבת, שעל ידה מתגלה התוכן הפנימי האלוקי של העולם, הוא דבר שאינו יכול להתגלות בפרהסיא, כי הוא עניין מיוחד שתלוי בקשר שבין הקב\"ה לישראל. וזהו שאמרו חכמים (שם): \"נשמה יתירה נותן הקדוש ברוך הוא באדם ערב שבת, ולמוצאי שבת נוטלין אותה הימנו\". על ידי הנשמה היתירה יכולים ישראל לקלוט את משמעותו האלוקית של העולם ואת היעוד המיוחד שלהם.",
+    "זהו שאמרו חכמים (סנהדרין נח, ב): \"נכרי ששבת – חייב מיתה\". ועוד אמרו (דב\"ר א, כא): \"בנוהג שבעולם, מלך ומטרונה יושבים ומסיחים זה עם זה, מי שבא ומכניס עצמו ביניהם אינו חייב מיתה?! כך השבת הזו בין ישראל ובין הקב\"ה, שנאמר: בֵּינִי וּבֵין בְּנֵי יִשְׂרָאֵל, לפיכך, כל נכרי שבא ומכניס עצמו ביניהם עד שלא קיבל עליו לימול – חייב מיתה\" (ועי' בהרחבות כה, א).",
+    "כדי לבטא את חיבתה הגדולה של השבת אצל ישראל, ככלה מלכותית אצל חתנה, נהגו ישראל לצאת לפני שקיעת החמה לקבלה, כשם שיוצאים לקראת אורח נכבד. ומסופר בתלמוד (שבת קיט, א) על רבי חנינא שהיה מתעטף בבגדיו המכובדים ומקבל את השבת באמירת: \"בואו ונצא לקראת שבת המלכה\". ורבי ינאי היה לובש את בגדיו הנאים ומקבל את השבת באמירת: \"בואי כלה, בואי כלה\". על יסוד זה תיקן רבי שלמה אלקבץ את הפיוט הנפלא: \"לכה דודי (ישראל) לקראת כלה פני שבת נקבלה\"."
    ],
    "fonte": {
-    "he": "Torat Emet 363",
+    "he": "Peninei Halakhah, Yeshivat Har Bracha",
     "heLicenca": "CC-BY-NC",
-    "en": "Sefaria Community Translation",
-    "enLicenca": "CC0"
+    "en": "Peninei Halakhah, English ed. Yeshivat Har Bracha",
+    "enLicenca": "CC-BY-NC"
    },
    "pt": [
-    "Quem lava as mãos, é bom esfregá-las com força uma na outra e tirar delas a água o quanto puder antes de enxugá-las numa toalha. Rema: e há quem escreva que não é preciso se preocupar com isso, pois não se diz que 'molhar o tecido é lavá-lo' nesse caso, já que é um modo de sujar; e assim é o costume (Tur, Beit Yossef e Agur). Por isso é permitido secar as mãos numa roupa em que uma criança urinou, para anular [a urina], pois isso não passa de um modo de sujar (Tur). Mas é proibido pôr água diretamente sobre a urina para anulá-la.",
-    "Quem sujou a mão de barro pode limpá-la no rabo do cavalo, no rabo da vaca ou num pano áspero feito para segurar espinhos; mas não num pano de enxugar as mãos, para que não faça como faz nos dias comuns e venha a lavar o pano.",
-    "É proibido enxugar com um pano um copo que tinha água ou vinho, porque pode chegar a torcer [o pano]."
+    "Introdução / A singularidade de Israel e o Shabat",
+    "Por meio do Shabat se revela a ligação especial entre o Santo, bendito seja, e Israel, como está dito (Shemot 31:13-17): 'Mas os Meus shabatot guardareis, porque é um sinal entre Mim e vós pelas vossas gerações, para saber que Eu sou o Eterno que vos santifica. E guardareis o Shabat, porque é santo para vós… E os filhos de Israel guardarão o Shabat, para fazer o Shabat pelas suas gerações como aliança eterna. Entre Mim e os filhos de Israel é um sinal para sempre, porque em seis dias o Eterno fez os céus e a terra, e no sétimo dia cessou e descansou.'",
+    "Disseram os Sábios (Beitsá 16a): 'Disse o Santo, bendito seja, a Moshé: tenho um presente bom no Meu tesouro, e Shabat é o seu nome, e quero dá-lo a Israel; vai e avisa-os.' Disseram ainda: 'Todo mandamento que o Santo, bendito seja, deu a Israel, deu-lhes em público, exceto o Shabat, que lhes deu em particular, como está dito: entre Mim e os filhos de Israel é um sinal para sempre.' E perguntaram: mas o mandamento do Shabat está nos Dez Mandamentos, que foram dados em público! E explicaram que a profundidade do Shabat — por meio do qual se revela o conteúdo interior divino do mundo — é algo que não pode se revelar em público, pois é um assunto especial que depende da ligação entre o Santo, bendito seja, e Israel. É o que disseram os Sábios: 'Uma alma a mais (neshamá yeterá) o Santo, bendito seja, dá à pessoa na véspera do Shabat, e na saída do Shabat a tiram dela.' Por meio da neshamá yeterá, Israel pode captar o significado divino do mundo e o seu destino especial.",
+    "É o que disseram os Sábios (Sanhedrin 58b): 'Um não judeu que guardou o Shabat é culpado de morte.' E disseram ainda (Devarim Rabá 1:21): 'Como é costume no mundo: um rei e uma rainha estão sentados conversando um com o outro — quem chega e se mete entre eles, não é culpado de morte?! Assim é este Shabat entre Israel e o Santo, bendito seja, como está dito: entre Mim e os filhos de Israel. Por isso, todo não judeu que chega e se mete entre eles, antes de aceitar a circuncisão [isto é, a conversão], é culpado de morte' (veja as Harchavot 25:1).",
+    "Para expressar o grande amor de Israel pelo Shabat, como uma noiva real junto ao seu noivo, Israel tem o costume de sair antes do pôr do sol para recebê-lo, como se sai ao encontro de um hóspede ilustre. O Talmud conta (Shabat 119a) que Rabi Chaniná se envolvia nas suas roupas de honra e recebia o Shabat dizendo: 'Vinde, saiamos ao encontro do Shabat, a rainha.' E Rabi Yanai vestia as suas roupas bonitas e recebia o Shabat dizendo: 'Vem, noiva; vem, noiva.' Com base nisso Rabi Shlomo Alkabets compôs o poema maravilhoso: 'Lechá dodi (Israel) likrat kalá, penê Shabat nekabelá' — 'Vem, meu amado, ao encontro da noiva; recebamos o Shabat.'"
    ],
-   "explicacao": "Molhar um tecido pode contar como lavá-lo — mas não quando o ato é 'de sujar' (derech lichluch), como enxugar as mãos. Daí o costume de usar toalha normalmente no Shabat. Enxugar o copo é diferente: o pano fica bem molhado e a pessoa tende a torcê-lo."
+   "explicacao": "O Shabat como 'segredo' entre Deus e Israel: dado também em particular, com a neshamá yeterá. A frase dura sobre o não judeu que guarda Shabat expressa que esse sinal pertence à aliança; na prática, o Rambam escreve que ele não é executado, apenas se lhe ensina que não deve fazê-lo (Melachim 10:9). O parágrafo termina na origem do Lechá Dodi."
   },
   {
-   "id": "avot",
-   "titulo": "Pirkei Avot",
-   "tituloHe": "פרקי אבות",
-   "ref": "Pirkei Avot 1:7",
-   "heRef": "משנה אבות א׳:ז׳",
+   "id": "chumash",
+   "titulo": "Chumash",
+   "tituloHe": "חומש",
+   "subtitulo": "2ª aliyá de Vayigash",
+   "ref": "Genesis 44:31-45:7",
+   "heRef": "בראשית מ״ד:ל״א-מ״ה:ז׳",
    "he": [
-    "נִתַּאי הָאַרְבֵּלִי אוֹמֵר, הַרְחֵק מִשָּׁכֵן רָע, וְאַל תִּתְחַבֵּר לָרָשָׁע, וְאַל תִּתְיָאֵשׁ מִן הַפֻּרְעָנוּת:"
+    "וְהָיָה כִּרְאוֹתוֹ כִּי־אֵין הַנַּעַר וָמֵת וְהוֹרִידוּ עֲבָדֶיךָ אֶת־שֵׂיבַת עַבְדְּךָ אָבִינוּ בְּיָגוֹן שְׁאֹלָה׃",
+    "כִּי עַבְדְּךָ עָרַב אֶת־הַנַּעַר מֵעִם אָבִי לֵאמֹר אִם־לֹא אֲבִיאֶנּוּ אֵלֶיךָ וְחָטָאתִי לְאָבִי כָּל־הַיָּמִים׃",
+    "וְעַתָּה יֵשֶׁב־נָא עַבְדְּךָ תַּחַת הַנַּעַר עֶבֶד לַאדֹנִי וְהַנַּעַר יַעַל עִם־אֶחָיו׃",
+    "כִּי־אֵיךְ אֶעֱלֶה אֶל־אָבִי וְהַנַּעַר אֵינֶנּוּ אִתִּי פֶּן אֶרְאֶה בָרָע אֲשֶׁר יִמְצָא אֶת־אָבִי׃",
+    "וְלֹא־יָכֹל יוֹסֵף לְהִתְאַפֵּק לְכֹל הַנִּצָּבִים עָלָיו וַיִּקְרָא הוֹצִיאוּ כָל־אִישׁ מֵעָלָי וְלֹא־עָמַד אִישׁ אִתּוֹ בְּהִתְוַדַּע יוֹסֵף אֶל־אֶחָיו׃",
+    "וַיִּתֵּן אֶת־קֹלוֹ בִּבְכִי וַיִּשְׁמְעוּ מִצְרַיִם וַיִּשְׁמַע בֵּית פַּרְעֹה׃",
+    "וַיֹּאמֶר יוֹסֵף אֶל־אֶחָיו אֲנִי יוֹסֵף הַעוֹד אָבִי חָי וְלֹא־יָכְלוּ אֶחָיו לַעֲנוֹת אֹתוֹ כִּי נִבְהֲלוּ מִפָּנָיו׃",
+    "וַיֹּאמֶר יוֹסֵף אֶל־אֶחָיו גְּשׁוּ־נָא אֵלַי וַיִּגָּשׁוּ וַיֹּאמֶר אֲנִי יוֹסֵף אֲחִיכֶם אֲשֶׁר־מְכַרְתֶּם אֹתִי מִצְרָיְמָה׃",
+    "וְעַתָּה אַל־תֵּעָצְבוּ וְאַל־יִחַר בְּעֵינֵיכֶם כִּי־מְכַרְתֶּם אֹתִי הֵנָּה כִּי לְמִחְיָה שְׁלָחַנִי אֱלֹהִים לִפְנֵיכֶם׃",
+    "כִּי־זֶה שְׁנָתַיִם הָרָעָב בְּקֶרֶב הָאָרֶץ וְעוֹד חָמֵשׁ שָׁנִים אֲשֶׁר אֵין־חָרִישׁ וְקָצִּיר׃",
+    "וַיִּשְׁלָחֵנִי אֱלֹהִים לִפְנֵיכֶם לָשׂוּם לָכֶם שְׁאֵרִית בָּאָרֶץ וּלְהַחֲיוֹת לָכֶם לִפְלֵיטָה גְּדֹלָה׃"
    ],
    "fonte": {
-    "he": "Torat Emet 357",
-    "heLicenca": "CC-BY-NC",
-    "en": "Mishnah Yomit by Dr. Joshua Kulp",
-    "enLicenca": "CC-BY"
+    "he": "Tanach with Nikkud",
+    "heLicenca": "Public Domain",
+    "en": "The Contemporary Torah, Jewish Publication Society, 2006",
+    "enLicenca": "CC-BY-NC"
    },
    "pt": [
-    "Nitai, de Arbel, diz: afasta-te de um vizinho mau, não te associes ao ímpio, e não desesperes da punição."
+    "Quando ele vir que o rapaz não está, morrerá; e os teus servos farão descer a velhice do teu servo, nosso pai, com tristeza ao Sheol.",
+    "Pois o teu servo se fez fiador do rapaz diante do meu pai, dizendo: se eu não o trouxer de volta a ti, serei culpado diante do meu pai todos os dias.",
+    "E agora, que fique, por favor, o teu servo no lugar do rapaz como escravo do meu senhor, e o rapaz suba com os seus irmãos.",
+    "Pois como subirei ao meu pai, se o rapaz não estiver comigo? Para que eu não veja o mal que atingirá o meu pai.",
+    "E Yossef não pôde se conter diante de todos os que estavam ao seu redor, e gritou: fazei sair todos de junto de mim! E ninguém ficou com ele quando Yossef se deu a conhecer aos seus irmãos.",
+    "E ele ergueu a voz em choro, e os egípcios ouviram, e a casa do Faraó ouviu.",
+    "E Yossef disse aos seus irmãos: eu sou Yossef! Meu pai ainda vive? E os seus irmãos não puderam lhe responder, porque ficaram atônitos diante dele.",
+    "E Yossef disse aos seus irmãos: aproximai-vos de mim, por favor. E eles se aproximaram. E ele disse: eu sou Yossef, vosso irmão, que vendestes para o Egito.",
+    "E agora, não vos aflijais, e não se acenda [a culpa] aos vossos olhos por me terdes vendido para cá, pois para preservar a vida Deus me enviou adiante de vós.",
+    "Pois já há dois anos que há fome no meio da terra, e ainda [haverá] cinco anos sem lavoura e sem colheita.",
+    "E Deus me enviou adiante de vós para vos garantir um remanescente na terra e para vos manter vivos para uma grande salvação."
    ],
-   "explicacao": "O ambiente forma a pessoa — por isso a escolha de vizinhos e amigos é uma questão espiritual. 'Não desesperes da punição' tem duas leituras: não ache que o mal fica impune, e também, quando vier um sofrimento, não perca a esperança — ele passa."
+   "explicacao": "Segunda-feira: 2ª aliyá de Vayiguash, o clímax da história de Yossef. Yehudá, que propôs vender Yossef, agora se oferece como escravo no lugar de Biniamin — é a teshuvá completa: na mesma situação, ele age diferente. Só então Yossef se revela, e ensina aos irmãos a olhar a história com outros olhos: 'não fostes vós que me enviastes para cá, mas Deus'."
   }
  ]
 }

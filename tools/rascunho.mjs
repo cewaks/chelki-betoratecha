@@ -1,22 +1,27 @@
 // Gera o rascunho do estudo de um dia a partir da Sefaria.
-// Uso: node tools/rascunho.mjs 2026-12-08 [2026-12-09 ...]
+// Uso: node tools/rascunho.mjs 2026-12-11 [2026-12-12 ...]   (datas em ordem)
 // Saída: rascunho/AAAA-MM-DD.json  (hebraico + inglês de referência; o português é preenchido depois)
+//
+// Programa (desde 2026-12-11):
+//   mishna   — Mishná Yomit (calendário da Sefaria, 2 mishnayot)
+//   guemara  — Guemará em sequência própria a partir de Berachot 2a (~PALAVRAS_GUEMARA palavras/dia)
+//   halacha  — Peninei Halachá em sequência, 1 seção por dia, começando em Shabat 1:1
+//   chumash  — aliyá do dia da parashá (domingo = 1ª ... Shabat = 7ª)
+// A posição das leituras em sequência fica em tools/plano.json (uma entrada por data, para ser reprodutível).
 import { writeFile, readFile, mkdir } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 
 const API = 'https://www.sefaria.org/api';
 const RAIZ = new URL('..', import.meta.url).pathname;
+const PLANO = RAIZ + 'tools/plano.json';
+const PALAVRAS_GUEMARA = 120;
+const INICIO = { guemara: { amud: 'Berakhot 2a', seg: 1 }, halacha: { livro: 'Peninei Halakhah, Shabbat', cap: 1, sec: 1 } };
 
-// Data de referência do ciclo de Pirkei Avot (dia 0 = Avot 1:1)
-const INICIO_AVOT = '2026-12-08';
-const MAX_PALAVRAS_GUEMARA = 90;
-
-// Versões fixas, para o português ficar alinhado com o hebraico segmento a segmento
 const VERSOES = {
-  mishna:   { he: 'Torat Emet 357', en: 'Mishnah Yomit by Dr. Joshua Kulp' },
-  guemara:  { he: 'William Davidson Edition - Vocalized Aramaic', en: 'William Davidson Edition - English' },
-  halacha:  { he: 'Torat Emet 363', en: 'Sefaria Community Translation' },
-  avot:     { he: 'Torat Emet 357', en: 'Mishnah Yomit by Dr. Joshua Kulp' },
+  mishna:  { he: 'Torat Emet 357', en: 'Mishnah Yomit by Dr. Joshua Kulp' },
+  guemara: { he: 'William Davidson Edition - Vocalized Aramaic', en: 'William Davidson Edition - English' },
+  halacha: { he: 'Peninei Halakhah, Yeshivat Har Bracha', en: 'Peninei Halakhah, English ed. Yeshivat Har Bracha' },
+  chumash: { he: 'Tanach with Nikkud', en: 'The Contemporary Torah, Jewish Publication Society, 2006' },
 };
 
 async function getJSON(url) {
@@ -37,74 +42,108 @@ const limpa = s => String(s ?? '')
   .replace(/<br\s*\/?>/g, '\n')
   .replace(/<[^>]+>/g, '')
   .replace(/&nbsp;/g, ' ')
+  .replace(/\{[פס]\}/g, '')          // marcas de parashá aberta/fechada
+  .replace(/[֑-֯]/g, '')   // te'amim (cantilação), mantém o nikud
   .replace(/\s+\n/g, '\n')
   .trim();
-
 const achata = t => Array.isArray(t) ? t.flat(Infinity) : [t];
+const palavras = s => s.split(/\s+/).filter(Boolean).length;
 
-async function texto(ref, versoes) {
-  const q = encodeURIComponent(ref);
-  const url = `${API}/v3/texts/${q}?version=${encodeURIComponent('hebrew|' + versoes.he)}&version=${encodeURIComponent('english|' + versoes.en)}`;
+async function texto(ref, v) {
+  const url = `${API}/v3/texts/${encodeURIComponent(ref)}?version=${encodeURIComponent('hebrew|' + v.he)}&version=${encodeURIComponent('english|' + v.en)}`;
   const d = await getJSON(url);
-  const he = d.versions.find(v => v.language === 'he');
-  const en = d.versions.find(v => v.language === 'en');
+  const he = d.versions.find(x => x.language === 'he');
+  const en = d.versions.find(x => x.language === 'en');
   if (!he) throw new Error('Sem hebraico para ' + ref);
   return {
     ref: d.ref, heRef: d.heRef,
-    // sectionRef/sub-refs de cada segmento (para a Guemará, que é recortada)
-    he: achata(he.text).map(limpa),
-    en: en ? achata(en.text).map(limpa) : [],
+    he: achata(he.text).map(limpa).filter(Boolean),
+    en: en ? achata(en.text).map(limpa).filter(Boolean) : [],
     fonte: { he: he.versionTitle, heLicenca: he.license, en: en?.versionTitle, enLicenca: en?.license },
   };
 }
 
-function diasEntre(a, b) {
-  return Math.round((Date.UTC(...b.split('-').map((n, i) => i === 1 ? n - 1 : +n)) -
-                     Date.UTC(...a.split('-').map((n, i) => i === 1 ? n - 1 : +n))) / 864e5);
-}
-
-async function refsAvot() {
-  const cache = RAIZ + 'tools/avot.json';
-  if (existsSync(cache)) return JSON.parse(await readFile(cache, 'utf8'));
-  const d = await getJSON(`${API}/v3/texts/Pirkei%20Avot?version=${encodeURIComponent('hebrew|Torat Emet 357')}`);
-  const caps = d.versions[0].text;
-  const refs = [];
-  caps.forEach((cap, i) => cap.forEach((_, j) => refs.push(`Pirkei Avot ${i + 1}:${j + 1}`)));
-  await writeFile(cache, JSON.stringify(refs));
-  return refs;
-}
-
-async function guemara(daf) {
-  // daf ex.: "Arakhin 21" -> pega o início do amud a, até ~MAX_PALAVRAS palavras
-  const t = await texto(daf + 'a', VERSOES.guemara);
-  let n = 0, palavras = 0;
-  while (n < t.he.length && (n === 0 || palavras + t.he[n].split(/\s+/).length <= MAX_PALAVRAS_GUEMARA)) {
-    palavras += t.he[n].split(/\s+/).length; n++;
+// ---- Guemará em sequência ----
+const cacheAmud = {};
+async function amud(nome) {           // { segs: [contagem de palavras], next }
+  if (!cacheAmud[nome]) {
+    const d = await getJSON(`${API}/texts/${encodeURIComponent(nome)}?context=0&commentary=0`);
+    cacheAmud[nome] = { n: d.he.length, pal: d.he.map(x => palavras(limpa(x))), next: d.next };
   }
-  const ref = `${daf}a:1` + (n > 1 ? `-${n}` : '');
-  const r = await texto(ref, VERSOES.guemara);
-  r.daf = daf;
-  return r;
+  return cacheAmud[nome];
+}
+async function trechoGuemara(pos) {
+  let { amud: a, seg } = pos, total = 0;
+  const inicio = { a, seg };
+  let fim = { a, seg };
+  for (;;) {
+    const info = await amud(a);
+    if (seg > info.n) {                              // passou do fim do amud
+      if (!info.next) break;                         // fim do tratado (ajustar à mão)
+      a = info.next; seg = 1; continue;
+    }
+    if (total > 0 && total + info.pal[seg - 1] > PALAVRAS_GUEMARA * 1.4) break;
+    total += info.pal[seg - 1]; fim = { a, seg }; seg++;
+    if (total >= PALAVRAS_GUEMARA) break;
+  }
+  const ref = inicio.a === fim.a
+    ? `${inicio.a}:${inicio.seg}` + (fim.seg > inicio.seg ? `-${fim.seg}` : '')
+    : `${inicio.a}:${inicio.seg}-${fim.a.split(' ').pop()}:${fim.seg}`;
+  return { ref, proximo: { amud: a, seg } };
 }
 
-async function dia(data) {
-  const [y, m, dd] = data.split('-').map(Number);
-  const cal = await getJSON(`${API}/calendars?year=${y}&month=${m}&day=${dd}&timezone=America/Sao_Paulo`);
-  const item = t => cal.calendar_items.find(i => i.title.en === t);
+// ---- Peninei Halachá em sequência ----
+const cacheCap = {};
+async function secoesNoCapitulo(livro, cap) {
+  const k = livro + ' ' + cap;
+  if (cacheCap[k] === undefined) {
+    const d = await getJSON(`${API}/v3/texts/${encodeURIComponent(k)}?version=${encodeURIComponent('hebrew|' + VERSOES.halacha.he)}`);
+    cacheCap[k] = d.versions?.[0]?.text?.length || 0;
+  }
+  return cacheCap[k];
+}
+async function proximaSecao(pos) {
+  let { livro, cap, sec } = pos;
+  sec++;
+  if (sec > await secoesNoCapitulo(livro, cap)) { cap++; sec = 1; }
+  if (!(await secoesNoCapitulo(livro, cap))) throw new Error(`Fim de ${livro}: escolher o próximo livro em tools/plano.json`);
+  return { livro, cap, sec };
+}
 
+// ---- datas ----
+const diaDaSemana = data => { const [y, m, d] = data.split('-').map(Number); return new Date(Date.UTC(y, m - 1, d)).getUTCDay(); };
+
+async function carregaPlano() {
+  return existsSync(PLANO) ? JSON.parse(await readFile(PLANO, 'utf8')) : { dias: {} };
+}
+
+async function posicoes(plano, data) {
+  if (plano.dias[data]) return plano.dias[data];
+  const anteriores = Object.keys(plano.dias).filter(d => d < data).sort();
+  const ult = anteriores.length ? plano.dias[anteriores.at(-1)] : null;
+  const g = await trechoGuemara(ult ? ult.guemaraProximo : INICIO.guemara);
+  const h = ult ? await proximaSecao(ult.halacha) : INICIO.halacha;
+  return (plano.dias[data] = { guemara: g.ref, guemaraProximo: g.proximo, halacha: h });
+}
+
+async function dia(plano, data) {
+  const [y, m, dd] = data.split('-').map(Number);
+  const cal = await getJSON(`${API}/calendars?year=${y}&month=${m}&day=${dd}&diaspora=1&timezone=America/Sao_Paulo`);
+  const item = t => cal.calendar_items.find(i => i.title.en === t);
   const parasha = item('Parashat Hashavua');
   const mish = item('Daily Mishnah');
-  const daf = item('Daf Yomi');
-  const hal = item('Halakhah Yomit');
-  const avotRefs = await refsAvot();
-  const avotRef = avotRefs[((diasEntre(INICIO_AVOT, data) % avotRefs.length) + avotRefs.length) % avotRefs.length];
+  const pos = await posicoes(plano, data);
+  const alia = diaDaSemana(data);                         // 0 = domingo
+  const aliaRef = parasha?.extraDetails?.aliyot?.[alia];
 
+  const hal = await texto(`${pos.halacha.livro} ${pos.halacha.cap}:${pos.halacha.sec}`, VERSOES.halacha);
   const blocos = [
-    { id: 'mishna',  titulo: 'Mishná',   tituloHe: 'משנה',  ...(await texto(mish.ref, VERSOES.mishna)) },
-    { id: 'guemara', titulo: 'Guemará',  tituloHe: 'גמרא',  ...(await guemara(daf.ref)) },
-    { id: 'halacha', titulo: 'Halachá',  tituloHe: 'הלכה',  ...(await texto(hal.ref, VERSOES.halacha)) },
-    { id: 'avot',    titulo: 'Pirkei Avot', tituloHe: 'פרקי אבות', ...(await texto(avotRef, VERSOES.avot)) },
+    { id: 'mishna',  titulo: 'Mishná',  tituloHe: 'משנה', ...(await texto(mish.ref, VERSOES.mishna)) },
+    { id: 'guemara', titulo: 'Guemará', tituloHe: 'גמרא', ...(await texto(pos.guemara, VERSOES.guemara)) },
+    { id: 'halacha', titulo: 'Halachá', tituloHe: 'הלכה', subtitulo: 'Peninei Halachá', ...hal },
   ];
+  if (aliaRef) blocos.push({ id: 'chumash', titulo: 'Chumash', tituloHe: 'חומש',
+    subtitulo: `${alia + 1}ª aliyá de ${parasha.displayValue.en}`, ...(await texto(aliaRef, VERSOES.chumash)) });
 
   return {
     data,
@@ -114,8 +153,10 @@ async function dia(data) {
 }
 
 await mkdir(RAIZ + 'rascunho', { recursive: true });
-for (const data of process.argv.slice(2)) {
-  const r = await dia(data);
+const plano = await carregaPlano();
+for (const data of process.argv.slice(2).sort()) {
+  const r = await dia(plano, data);
   await writeFile(`${RAIZ}rascunho/${data}.json`, JSON.stringify(r, null, 1));
-  console.log(data, r.blocos.map(b => `${b.ref} (${b.he.length} seg, ${b.he.join(' ').split(/\s+/).length} pal.)`).join(' | '));
+  await writeFile(PLANO, JSON.stringify(plano, null, 1));
+  console.log(data, r.blocos.map(b => `${b.ref} (${b.he.length} seg, ${palavras(b.he.join(' '))} pal.)`).join(' | '));
 }
