@@ -36,3 +36,9 @@ python3 -m http.server 8000   # abrir http://localhost:8000
 Textos e calendário via [Sefaria](https://www.sefaria.org). Hebraico: Torat Emet 357/363 e William Davidson Edition (CC-BY-NC — uso pessoal, não comercial).
 Traduções de referência: Mishnah Yomit (Dr. Joshua Kulp, CC-BY), William Davidson English (CC-BY-NC), Sefaria Community Translation (CC0).
 Tradução e explicações em português geradas com IA — conferir com o original.
+
+## Hospedagem atual: artifact do Claude
+O app está publicado como artifact (slug `445c45fe-bd2a-4f22-bcc6-d5371cad98c4`), com estes mesmos arquivos.
+O progresso fica no db da artifact (`data/users/<id>`, um doc por dia `d-AAAA-MM-DD` e um doc `prefs`).
+Na artifact não há acesso de rede à Sefaria nem service worker: só aparecem os dias que já estão em `conteudo/`.
+Uma tarefa agendada semanal lê `tools/` daqui, gera os próximos 7 dias e publica os novos `conteudo/*.json` (modo patch).

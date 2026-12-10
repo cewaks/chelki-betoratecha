@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>חלקי בתורתך</title>
+<meta name="claude:search" content="App pessoal de estudo diário de Torá em hebraico com tradução em português: Mishná, Guemará, Halachá e Pirkei Avot, cerca de dez minutos por dia. Cada bloco tem o texto original, a tradução e uma explicação curta, com botão para marcar como estudado. Tem sequência de dias seguidos, calendário de histórico e ajustes de exibição. Parecido com programas de limud yomi como Daf Yomi e Chitas.">
 <meta name="theme-color" content="#1f2a44">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -149,8 +150,9 @@ details.exp div{padding:0 14px 12px;line-height:1.6;font-size:.95rem}
         <button data-v="fechadas">Fechadas</button><button data-v="abertas">Abertas</button>
       </div>
     </div>
-    <div class="opt">
+    <div class="opt" id="backup">
       <h3>Backup do progresso</h3>
+      <p class="small" id="impMsg"></p>
       <div class="seg3"><button id="exp">Exportar</button><button id="imp">Importar</button></div>
       <input type="file" id="impFile" accept="application/json" hidden>
     </div>
@@ -174,8 +176,33 @@ details.exp div{padding:0 14px 12px;line-height:1.6;font-size:.95rem}
 const IDS = ['mishna','guemara','halacha','avot'];
 const SEF = 'https://www.sefaria.org/api';
 const LS = 'chelki.v1';
-const st = Object.assign({ feitos:{}, modo:'ambos', tam:1, expl:'fechadas' }, JSON.parse(localStorage.getItem(LS) || '{}'));
-const salva = () => localStorage.setItem(LS, JSON.stringify(st));
+let guardado = {}; try { guardado = JSON.parse(localStorage.getItem(LS) || '{}'); } catch {}
+const st = Object.assign({ feitos:{}, modo:'ambos', tam:1, expl:'fechadas' }, guardado);
+const salva = () => { try { localStorage.setItem(LS, JSON.stringify(st)); } catch {} };
+
+// Progresso na nuvem quando roda como artifact do Claude (db privado por pessoa)
+let nuvem = null;
+const col = () => nuvem.db.collection('data/users/' + nuvem.uid);
+function gravaDia(d) { if (nuvem) col().doc('d-' + d).set({ tipo:'dia', data:d, f:feitos(d) }).catch(() => {}); }
+function gravaPrefs() { if (nuvem) col().doc('prefs').set({ tipo:'prefs', modo:st.modo, tam:st.tam, expl:st.expl }).catch(() => {}); }
+(async () => {
+  if (!window.claude || !window.claude.use) return;
+  document.getElementById('backup').hidden = true;
+  try {
+    const db = await claude.use('db'), user = await claude.use('user');
+    if (!db || !user) return;
+    const uid = await user.id();
+    const snap = await db.collection('data/users/' + uid).get();
+    for (const doc of snap.docs) {
+      const v = doc.data();
+      if (v.tipo === 'prefs') { st.modo = v.modo ?? st.modo; st.tam = v.tam ?? st.tam; st.expl = v.expl ?? st.expl; }
+      else if (v.tipo === 'dia' && v.data) { if (v.f && v.f.length) st.feitos[v.data] = [...v.f]; else delete st.feitos[v.data]; }
+    }
+    nuvem = { db, uid };
+    salva(); aplicaPrefs(); atualiza();
+    if (document.getElementById('v-hist').classList.contains('on')) calendario();
+  } catch {}
+})();
 const $ = s => document.querySelector(s);
 
 // ---------- datas (fuso local) ----------
@@ -265,7 +292,7 @@ async function mostra(d) {
   $('#blocos').innerHTML = '<div class="loading">Carregando…</div>';
   $('#aviso').innerHTML = ''; $('#fim').classList.remove('show');
   try { atual = await carrega(d); }
-  catch { $('#blocos').innerHTML = '<div class="aviso">Não consegui carregar o estudo deste dia. Verifique a conexão.</div>'; return; }
+  catch { $('#blocos').innerHTML = `<div class="aviso">O estudo deste dia ainda não foi preparado. Enquanto isso, as leituras do dia estão na <a href="https://www.sefaria.org/texts" target="_blank" rel="noopener">Sefaria</a>.</div>`; $('#sub').textContent = ''; return; }
   if (dia !== d) return;
   $('#sub').textContent = atual.parasha ? `Parashat ${atual.parasha.en} · פרשת ${atual.parasha.he}` : '';
   if (atual.origem === 'en') $('#aviso').innerHTML = '<div class="aviso">A tradução em português deste dia ainda não foi preparada. Mostrando o hebraico com a tradução em inglês da Sefaria.</div>';
@@ -287,7 +314,7 @@ function marca(id) {
   const f = new Set(feitos(dia)); const antes = completo(dia);
   f.has(id) ? f.delete(id) : f.add(id);
   st.feitos[dia] = [...f]; if (!f.size) delete st.feitos[dia];
-  salva(); atualiza();
+  salva(); gravaDia(dia); atualiza();
   if (!antes && completo(dia)) { $('#fim').classList.add('show'); $('#fim').scrollIntoView({ behavior:'smooth' }); navigator.vibrate?.(60); }
   else if (f.has(id)) {
     const prox = [...document.querySelectorAll('.card')].find(c => !feitos(dia).includes(c.dataset.id));
@@ -343,7 +370,7 @@ $('#prox').onclick = () => dia < HOJE && mostra(soma(dia, 1));
 
 for (const [id, k, conv] of [['#modo','modo',String], ['#tam','tam',Number], ['#expl','expl',String]])
   document.querySelectorAll(id + ' button').forEach(b => b.onclick = () => {
-    st[k] = conv(b.dataset.v); salva(); aplicaPrefs();
+    st[k] = conv(b.dataset.v); salva(); gravaPrefs(); aplicaPrefs();
     if (k === 'expl') document.querySelectorAll('details.exp').forEach(x => x.open = st.expl === 'abertas');
   });
 
@@ -355,13 +382,13 @@ $('#exp').onclick = () => {
 $('#imp').onclick = () => $('#impFile').click();
 $('#impFile').onchange = async e => {
   try { const o = JSON.parse(await e.target.files[0].text()); if (!o.feitos) throw 0;
-    Object.assign(st, o); salva(); aplicaPrefs(); mostra(dia); alert('Progresso importado.'); }
-  catch { alert('Arquivo inválido.'); }
+    Object.assign(st, o); salva(); aplicaPrefs(); mostra(dia); $('#impMsg').textContent = 'Progresso importado.'; }
+  catch { $('#impMsg').textContent = 'Arquivo inválido.'; }
 };
 
 aplicaPrefs();
 mostra(dia);
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+if ('serviceWorker' in navigator && !window.claude) navigator.serviceWorker.register('sw.js').catch(() => {});
 </script>
 </body>
 </html>
