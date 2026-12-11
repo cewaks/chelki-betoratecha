@@ -1,0 +1,139 @@
+{
+ "data": "2026-12-19",
+ "parasha": {
+  "en": "Vayigash",
+  "he": "ויגש"
+ },
+ "blocos": [
+  {
+   "id": "mishna",
+   "titulo": "Mishná",
+   "tituloHe": "משנה",
+   "ref": "Mishnah Negaim 10:3-4",
+   "heRef": "משנה נגעים י׳:ג׳-ד׳",
+   "he": [
+    "הַצּוֹמֵחַ מַצִּיל מִיַּד הַשֵּׂעָר צָהֹב וּמִיַּד הַפִּשְׂיוֹן, מְכֻנָּס, וּמְפֻזָּר, מְבֻצָּר, וְשֶׁלֹּא מְבֻצָּר. וְהַמְשֹׁאָר מַצִּיל מִיַּד שֵׂעָר צָהֹב וּמִיַּד הַפִּשְׂיוֹן, מְכֻנָּס, וּמְפֻזָּר, וּמְבֻצָּר. וְאֵינוֹ מַצִּיל מִן הַצַּד, עַד שֶׁיְּהֵא רָחוֹק מִן הַקָּמָה מְקוֹם שְׁתֵּי שְׂעָרוֹת. אַחַת צְהֻבָּה וְאַחַת שְׁחֹרָה, אַחַת צְהֻבָּה וְאַחַת לְבָנָה, אֵינָן מַצִּילוֹת:",
+    "שֵׂעָר צָהֹב שֶׁקָּדַם אֶת הַנֶּתֶק, טָהוֹר. רַבִּי יְהוּדָה מְטַמֵּא. רַבִּי אֱלִיעֶזֶר בֶּן יַעֲקֹב אוֹמֵר, לֹא מְטַמֵּא וְלֹא מַצִּיל. רַבִּי שִׁמְעוֹן אוֹמֵר, כֹּל שֶׁאֵינוֹ סִימַן טֻמְאָה בַנֶּתֶק, הֲרֵי הוּא סִימַן טָהֳרָה בַנָּתֶק:"
+   ],
+   "fonte": {
+    "he": "Torat Emet 357",
+    "heLicenca": "CC-BY-NC",
+    "en": "Mishnah Yomit by Dr. Joshua Kulp",
+    "enLicenca": "CC-BY"
+   },
+   "pt": [
+    "O [pelo preto] que brota salva [da impureza] contra o pelo amarelo e contra a expansão, esteja junto ou espalhado, cercado ou não cercado. E o [pelo] remanescente [de antes da lesão] salva contra o pelo amarelo e contra a expansão, esteja junto, espalhado ou cercado; mas não salva [se estiver] na beirada, a não ser que esteja distante do cabelo em pé [ao redor] o espaço de dois fios. Um [fio] amarelo e um preto, ou um amarelo e um branco, não salvam.",
+    "Pelo amarelo que veio antes da netek — é puro; Rabi Yehudá declara impuro. Rabi Eliézer ben Yaakov diz: nem torna impuro nem salva. Rabi Shimon diz: tudo o que não é sinal de impureza na netek é sinal de pureza na netek."
+   ],
+   "explicacao": "Na netek o pelo preto tem papel oposto ao amarelo: ele 'salva' (matsil) a lesão da impureza, pois indica que a pele ainda está sadia. A mishná distingue entre pelo que nasceu dentro da lesão e pelo que sobrou de antes, e conclui com a discussão sobre o pelo amarelo que já estava lá antes da lesão aparecer."
+  },
+  {
+   "id": "guemara",
+   "titulo": "Guemará",
+   "tituloHe": "גמרא",
+   "ref": "Berakhot 3a:7-11",
+   "heRef": "ברכות ג׳ א:ז׳-י״א",
+   "he": [
+    "וְסִימָן לַדָּבָר: מִשְׁמָרָה רִאשׁוֹנָה חֲמוֹר נוֹעֵר, שְׁנִיָּה כְּלָבִים צוֹעֲקִים, שְׁלִישִׁית, תִּינוֹק יוֹנֵק מִשְּׁדֵי אִמּוֹ, וְאִשָּׁה מְסַפֶּרֶת עִם בַּעֲלָהּ.",
+    "מַאי קָא חָשֵׁיב רַבִּי אֱלִיעֶזֶר, אִי תְּחִלַּת מִשְׁמָרוֹת קָא חָשֵׁיב — תְּחִלַּת מִשְׁמָרָה רִאשׁוֹנָה סִימָנָא לְמָה לִי? אוּרְתָּא הוּא! אִי סוֹף מִשְׁמָרוֹת קָא חָשֵׁיב, סוֹף מִשְׁמָרָה אַחֲרוֹנָה לְמָה לִי סִימָנָא? יְמָמָא הוּא!",
+    "אֶלָּא: חָשֵׁיב סוֹף מִשְׁמָרָה רִאשׁוֹנָה, וּתְחִלַּת מִשְׁמָרָה אַחֲרוֹנָה, וְאֶמְצָעִית דְּאֶמְצָעִיתָא. וְאִיבָּעֵית אֵימָא: כּוּלְּהוּ סוֹף מִשְׁמָרוֹת קָא חָשֵׁיב, וְכִי תֵּימָא אַחֲרוֹנָה לָא צְרִיךְ.",
+    "לְמַאי נָפְקָא מִינַּהּ — לְמִיקְרֵי קְרִיאַת שְׁמַע לְמַאן דְּגָנֵי בְּבַיִת אָפֵל וְלָא יָדַע זְמַן קְרִיאַת שְׁמַע אֵימַת. כֵּיוָן דְּאִשָּׁה מְסַפֶּרֶת עִם בַּעֲלָהּ וְתִינוֹק יוֹנֵק מִשְּׁדֵי אִמּוֹ, לִיקוּם וְלִיקְרֵי.",
+    "אָמַר רַב יִצְחָק בַּר שְׁמוּאֵל מִשְּׁמֵיהּ דְּרַב: שָׁלֹשׁ מִשְׁמָרוֹת הָוֵי הַלַּיְלָה, וְעַל כָּל מִשְׁמָר וּמִשְׁמָר יוֹשֵׁב הַקָּדוֹשׁ בָּרוּךְ הוּא וְשׁוֹאֵג כַּאֲרִי, וְאוֹמֵר: ״אוֹי שֶׁהֶחֱרַבְתִּי אֶת בֵּיתִי וְשָׂרַפְתִּי אֶת הֵיכָלִי וְהִגְלֵיתִי אֶת בָּנַי לְבֵין אוּמּוֹת הָעוֹלָם״."
+   ],
+   "fonte": {
+    "he": "William Davidson Edition - Vocalized Aramaic",
+    "heLicenca": "CC-BY-NC",
+    "en": "William Davidson Edition - English",
+    "enLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "E o sinal para isso: na primeira vigília, o jumento zurra; na segunda, os cães latem; na terceira, o bebê mama no seio da mãe e a mulher conversa com o marido.",
+    "O que Rabi Eliézer está contando? Se conta o começo das vigílias — para que preciso de sinal para o começo da primeira vigília? É o anoitecer! Se conta o fim das vigílias — para que preciso de sinal para o fim da última vigília? É o dia!",
+    "Na verdade, ele conta o fim da primeira vigília, o começo da última vigília e o meio da do meio. E se quiser, diga: ele conta o fim de todas as vigílias; e se você disser que a última não é necessária —",
+    "— a diferença prática é para recitar o Shemá, para quem dorme num quarto escuro e não sabe quando é o horário do Shemá: quando a mulher conversa com o marido e o bebê mama no seio da mãe, que se levante e recite.",
+    "Disse Rav Yitschak bar Shmuel em nome de Rav: a noite tem três vigílias, e em cada vigília o Santo, bendito seja, está sentado e ruge como um leão, e diz: 'Ai de Mim, que destruí a Minha casa, queimei o Meu santuário e exilei os Meus filhos entre as nações do mundo.'"
+   ],
+   "explicacao": "Continuando as 'vigílias' de Rabi Eliézer: cada uma tem um sinal no mundo — o jumento, os cães, o bebê mamando. A Guemará pergunta para que servem os sinais e responde com um caso prático: quem está num quarto escuro sabe por eles que chegou o fim da noite e a hora do Shemá da manhã. Depois volta ao lado espiritual: o 'rugido' de Deus em cada vigília é um lamento pela destruição do Templo e pelo exílio — tema que a Guemará desenvolve com a história de Rabi Yossé nas ruínas de Jerusalém."
+  },
+  {
+   "id": "halacha",
+   "titulo": "Halachá",
+   "tituloHe": "הלכה",
+   "subtitulo": "Peninei Halachá",
+   "ref": "Peninei Halakhah, Shabbat 1:7",
+   "heRef": "פניני הלכה, שבת א׳:ז׳",
+   "he": [
+    "פתיחה / המן בשבת",
+    "במשך ארבעים שנה שהלכו אבותינו במדבר, היה ה' מוריד להם לחם מן השמים, ונקרא שמו 'מן', ודרכו לימד הקב\"ה את ישראל כיצד להתייחס למזון ולפרנסה, וכמו שנאמר (שמות טז, ד): \"הִנְנִי מַמְטִיר לָכֶם לֶחֶם מִן הַשָּׁמָיִם, וְיָצָא הָעָם וְלָקְטוּ דְּבַר יוֹם בְּיוֹמוֹ, לְמַעַן אֲנַסֶּנּוּ הֲיֵלֵךְ בְּתוֹרָתִי אִם לֹא\". הניסיון היה, שנצטוו ללקוט בכל יום מן כפי הצורך ליום אחד, ונצטוו שלא להותיר ממנו למחרת. והיה זה ניסיון גדול, כי עיקר דאגתו של האדם בעולם היא על פרנסתו ועל מזונו, ועל גבי הדאגה הקיומית, שמא לא יהיה לו מה לאכול וימות מרעב, או שמא לא יהיה לו בית ובגדים ויסבול מקור או חום, מתפתח באדם יצר עצום לאכול כמה שיותר, לצבור ממון ורכוש בלא גבול. כך האדם נעשה עבד לעבודתו ותאוותיו. ורצה הקב\"ה ללמד את ישראל במדבר להתייחס כראוי לפרנסה, שידעו שתכלית האדם לדבוק בה' ותורתו, והמזון והפרנסה הם רק כלי לכך, וכפי שנאמר (דברים ח, ג): \"וַיְעַנְּךָ וַיַּרְעִבֶךָ וַיַּאֲכִלְךָ אֶת הַמָּן אֲשֶׁר לֹא יָדַעְתָּ וְלֹא יָדְעוּן אֲבֹתֶיךָ, לְמַעַן הוֹדִעֲךָ כִּי לֹא עַל הַלֶּחֶם לְבַדּוֹ יִחְיֶה הָאָדָם, כִּי עַל כָּל מוֹצָא פִי ה' יִחְיֶה הָאָדָם\". ולכן נצטוו ללקוט מן כדי שיעור מזון ליום אחד, ולסמוך על ה' שיוריד מן מחר. ומי שלא עמד בניסיון וליקט הרבה מן, כשהיה בא לאוהלו היה מוצא שמה שנשאר בידו היה בדיוק כפי צורך אכילתו – 'עומר לגולגולת'. והיו אנשים שלא התגברו על דאגתם וחסכו מפיהם מן כדי להותיר ממנו ליום המחרת, והמן שלהם הבאיש ועלו בו תולעים.",
+    "והנה כשהגיע היום השישי אירעה הפתעה (שמות טז, כב-כט): \"וַיְהִי בַּיּוֹם הַשִּׁשִּׁי לָקְטוּ לֶחֶם מִשְׁנֶה שְׁנֵי הָעֹמֶר לָאֶחָד, וַיָּבֹאוּ כָּל נְשִׂיאֵי הָעֵדָה וַיַּגִּידוּ לְמֹשֶׁה. וַיֹּאמֶר אֲלֵהֶם: הוּא אֲשֶׁר דִּבֶּר ה': שַׁבָּתוֹן שַׁבַּת קֹדֶשׁ לַה' מָחָר, אֵת אֲשֶׁר תֹּאפוּ אֵפוּ וְאֵת אֲשֶׁר תְּבַשְּׁלוּ בַּשֵּׁלוּ, וְאֵת כָּל הָעֹדֵף הַנִּיחוּ לָכֶם לְמִשְׁמֶרֶת עַד הַבֹּקֶר. וַיַּנִּיחוּ אֹתוֹ עַד הַבֹּקֶר כַּאֲשֶׁר צִוָּה מֹשֶׁה וְלֹא הִבְאִישׁ וְרִמָּה לֹא הָיְתָה בּוֹ. וַיֹּאמֶר מֹשֶׁה: אִכְלֻהוּ הַיּוֹם, כִּי שַׁבָּת הַיּוֹם לַה', הַיּוֹם לֹא תִמְצָאֻהוּ בַּשָּׂדֶה. שֵׁשֶׁת יָמִים תִּלְקְטֻהוּ וּבַיּוֹם הַשְּׁבִיעִי שַׁבָּת לֹא יִהְיֶה בּוֹ. וַיְהִי בַּיּוֹם הַשְּׁבִיעִי יָצְאוּ מִן הָעָם לִלְקֹט וְלֹא מָצָאוּ. וַיֹּאמֶר ה' אֶל מֹשֶׁה: עַד אָנָה מֵאַנְתֶּם לִשְׁמֹר מִצְוֹתַי וְתוֹרֹתָי. רְאוּ כִּי ה' נָתַן לָכֶם הַשַּׁבָּת, עַל כֵּן הוּא נֹתֵן לָכֶם בַּיּוֹם הַשִּׁשִּׁי לֶחֶם יוֹמָיִם, שְׁבוּ אִישׁ תַּחְתָּיו אַל יֵצֵא אִישׁ מִמְּקֹמוֹ בַּיּוֹם הַשְּׁבִיעִי\".",
+    "אמרו חכמים (ברא\"ר יא, ב) שזו היתה ברכתה של השבת, שירד לקראתה מן כפול. ולכאורה יש לשאול, מה ברכה יש בזה, הרי בפועל שיעור המן של יום השבת היה כשיעור שאר הימים, רק שהמן של יום השבת ירד ביום שישי. והתשובה היא, שביום השביעי הוסרה מהם הדאגה, שכן מזון השבת כבר הוכן מערב שבת. משל לאדם שצריך לטרוח בכל יום על עבודתו, והנה ביום אחד הספיק עבודה כפולה, ולמחרת הוא חש הקלה גדולה שאינו צריך לעבוד, והוא יכול להתפנות לחשוב על מה שמעבר לצרכי השעה. ולפעמים דווקא בזכות אותן מחשבות יוכל להתקדם אח\"כ יותר בעבודתו. וזוהי ברכת השבת, שנצטווינו לשבות מכל מלאכה, ולהסיר בזה את דאגת הפרנסה מלבנו, ומתוך חופש וחירות להידבק בה' ובתורתו, ועל ידי כך תימשך ברכה ממקור החיים לפרנסה טובה בששת ימי המעשה."
+   ],
+   "fonte": {
+    "he": "Peninei Halakhah, Yeshivat Har Bracha",
+    "heLicenca": "CC-BY-NC",
+    "en": "Peninei Halakhah, English ed. Yeshivat Har Bracha",
+    "enLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "Introdução / O maná no Shabat",
+    "Durante os quarenta anos em que os nossos pais andaram no deserto, o Eterno lhes fazia descer pão do céu, chamado 'maná' (man), e por meio dele o Santo, bendito seja, ensinou a Israel como se relacionar com o alimento e o sustento, como está dito (Shemot 16:4): 'Eis que farei chover para vós pão do céu, e o povo sairá e colherá a porção de cada dia no seu dia, para que Eu o prove, se andará na Minha Torá ou não.' A prova era que lhes foi ordenado colher a cada dia o maná necessário para um só dia, e não deixar sobras para o dia seguinte. Era uma grande prova, pois a principal preocupação do ser humano no mundo é com o seu sustento e o seu alimento; e sobre essa preocupação existencial — talvez não tenha o que comer e morra de fome, ou talvez não tenha casa e roupas e sofra com o frio ou o calor — desenvolve-se no ser humano um impulso enorme de comer o máximo possível e de acumular dinheiro e bens sem limite. Assim a pessoa se torna escrava do seu trabalho e dos seus desejos. E o Santo, bendito seja, quis ensinar a Israel no deserto a se relacionar corretamente com o sustento: que soubessem que o propósito do ser humano é apegar-se ao Eterno e à Sua Torá, e o alimento e o sustento são só um instrumento para isso, como está dito (Devarim 8:3): 'E Ele te afligiu, e te fez ter fome, e te deu a comer o maná, que não conhecias nem conheceram os teus pais, para te fazer saber que não só de pão vive o homem, mas de tudo o que sai da boca do Eterno vive o homem.' Por isso lhes foi ordenado colher maná na medida do alimento de um dia, e confiar no Eterno que faria descer maná amanhã. E quem não resistiu à prova e colheu muito maná, ao chegar à sua tenda descobria que o que lhe restava na mão era exatamente o necessário para comer — 'um ômer por cabeça'. E houve pessoas que não venceram a sua preocupação e economizaram maná da própria boca para deixar para o dia seguinte — e o maná delas apodreceu e criou vermes.",
+    "E eis que, quando chegou o sexto dia, aconteceu uma surpresa (Shemot 16:22-29): 'E no sexto dia colheram pão em dobro, dois ômer para cada um; e vieram todos os príncipes da congregação e contaram a Moshé. E ele lhes disse: isto é o que o Eterno falou: amanhã é descanso, Shabat santo para o Eterno; o que tiverdes de assar, assai, e o que tiverdes de cozinhar, cozinhai, e tudo o que sobrar guardai para vós até a manhã. E guardaram-no até a manhã, como Moshé ordenara, e não apodreceu nem houve verme nele. E Moshé disse: comei-o hoje, porque hoje é Shabat para o Eterno; hoje não o achareis no campo. Seis dias o colhereis, e no sétimo dia é Shabat, não haverá nele. E no sétimo dia saíram alguns do povo para colher, e não acharam. E o Eterno disse a Moshé: até quando recusareis guardar os Meus mandamentos e as Minhas leis? Vede que o Eterno vos deu o Shabat; por isso Ele vos dá no sexto dia pão para dois dias. Fique cada um no seu lugar; ninguém saia do seu lugar no sétimo dia.'",
+    "Disseram os Sábios (Bereshit Rabá 11:2) que essa foi a bênção do Shabat: que desceu em sua honra maná em dobro. E à primeira vista cabe perguntar: que bênção há nisso? Na prática, a quantidade de maná do dia de Shabat era como a dos outros dias, só que o maná do Shabat desceu na sexta-feira. A resposta é que no sétimo dia foi tirada deles a preocupação, pois o alimento do Shabat já estava preparado desde a véspera. É como uma pessoa que precisa se esforçar todo dia no seu trabalho, e eis que num dia conseguiu fazer trabalho em dobro; no dia seguinte sente um grande alívio por não precisar trabalhar, e pode se dedicar a pensar no que está além das necessidades do momento. E às vezes, justamente graças a esses pensamentos, ela consegue depois avançar mais no seu trabalho. Essa é a bênção do Shabat: fomos ordenados a cessar de toda melachá e, assim, tirar do coração a preocupação com o sustento, e a partir da liberdade nos apegar ao Eterno e à Sua Torá; e por meio disso a bênção flui da Fonte da vida para um bom sustento nos seis dias de trabalho."
+   ],
+   "explicacao": "O maná foi a 'escola' do deserto: colher só o necessário para cada dia e confiar no amanhã. A porção dupla da sexta-feira mostra a bênção do Shabat: não mais comida, mas um dia inteiro livre da preocupação com o sustento. Dessa passagem vem o costume de ter duas chalot (lechem mishné) nas refeições de Shabat."
+  },
+  {
+   "id": "chumash",
+   "titulo": "Chumash",
+   "tituloHe": "חומש",
+   "subtitulo": "7ª aliyá de Vayigash",
+   "ref": "Genesis 47:11-27",
+   "heRef": "בראשית מ״ז:י״א-כ״ז",
+   "he": [
+    "וַיּוֹשֵׁב יוֹסֵף אֶת־אָבִיו וְאֶת־אֶחָיו וַיִּתֵּן לָהֶם אֲחֻזָּה בְּאֶרֶץ מִצְרַיִם בְּמֵיטַב הָאָרֶץ בְּאֶרֶץ רַעְמְסֵס כַּאֲשֶׁר צִוָּה פַרְעֹה׃",
+    "וַיְכַלְכֵּל יוֹסֵף אֶת־אָבִיו וְאֶת־אֶחָיו וְאֵת כָּל־בֵּית אָבִיו לֶחֶם לְפִי הַטָּף׃",
+    "וְלֶחֶם אֵין בְּכָל־הָאָרֶץ כִּי־כָבֵד הָרָעָב מְאֹד וַתֵּלַהּ אֶרֶץ מִצְרַיִם וְאֶרֶץ כְּנַעַן מִפְּנֵי הָרָעָב׃",
+    "וַיְלַקֵּט יוֹסֵף אֶת־כָּל־הַכֶּסֶף הַנִּמְצָא בְאֶרֶץ־מִצְרַיִם וּבְאֶרֶץ כְּנַעַן בַּשֶּׁבֶר אֲשֶׁר־הֵם שֹׁבְרִים וַיָּבֵא יוֹסֵף אֶת־הַכֶּסֶף בֵּיתָה פַרְעֹה׃",
+    "וַיִּתֹּם הַכֶּסֶף מֵאֶרֶץ מִצְרַיִם וּמֵאֶרֶץ כְּנַעַן וַיָּבֹאוּ כָל־מִצְרַיִם אֶל־יוֹסֵף לֵאמֹר הָבָה־לָּנוּ לֶחֶם וְלָמָּה נָמוּת נֶגְדֶּךָ כִּי אָפֵס כָּסֶף׃",
+    "וַיֹּאמֶר יוֹסֵף הָבוּ מִקְנֵיכֶם וְאֶתְּנָה לָכֶם בְּמִקְנֵיכֶם אִם־אָפֵס כָּסֶף׃",
+    "וַיָּבִיאוּ אֶת־מִקְנֵיהֶם אֶל־יוֹסֵף וַיִּתֵּן לָהֶם יוֹסֵף לֶחֶם בַּסּוּסִים וּבְמִקְנֵה הַצֹּאן וּבְמִקְנֵה הַבָּקָר וּבַחֲמֹרִים וַיְנַהֲלֵם בַּלֶּחֶם בְּכָל־מִקְנֵהֶם בַּשָּׁנָה הַהִוא׃",
+    "וַתִּתֹּם הַשָּׁנָה הַהִוא וַיָּבֹאוּ אֵלָיו בַּשָּׁנָה הַשֵּׁנִית וַיֹּאמְרוּ לוֹ לֹא־נְכַחֵד מֵאֲדֹנִי כִּי אִם־תַּם הַכֶּסֶף וּמִקְנֵה הַבְּהֵמָה אֶל־אֲדֹנִי לֹא נִשְׁאַר לִפְנֵי אֲדֹנִי בִּלְתִּי אִם־גְּוִיָּתֵנוּ וְאַדְמָתֵנוּ׃",
+    "לָמָּה נָמוּת לְעֵינֶיךָ גַּם־אֲנַחְנוּ גַּם אַדְמָתֵנוּ קְנֵה־אֹתָנוּ וְאֶת־אַדְמָתֵנוּ בַּלָּחֶם וְנִהְיֶה אֲנַחְנוּ וְאַדְמָתֵנוּ עֲבָדִים לְפַרְעֹה וְתֶן־זֶרַע וְנִחְיֶה וְלֹא נָמוּת וְהָאֲדָמָה לֹא תֵשָׁם׃",
+    "וַיִּקֶן יוֹסֵף אֶת־כָּל־אַדְמַת מִצְרַיִם לְפַרְעֹה כִּי־מָכְרוּ מִצְרַיִם אִישׁ שָׂדֵהוּ כִּי־חָזַק עֲלֵהֶם הָרָעָב וַתְּהִי הָאָרֶץ לְפַרְעֹה׃",
+    "וְאֶת־הָעָם הֶעֱבִיר אֹתוֹ לֶעָרִים מִקְצֵה גְבוּל־מִצְרַיִם וְעַד־קָצֵהוּ׃",
+    "רַק אַדְמַת הַכֹּהֲנִים לֹא קָנָה כִּי חֹק לַכֹּהֲנִים מֵאֵת פַּרְעֹה וְאָכְלוּ אֶת־חֻקָּם אֲשֶׁר נָתַן לָהֶם פַּרְעֹה עַל־כֵּן לֹא מָכְרוּ אֶת־אַדְמָתָם׃",
+    "וַיֹּאמֶר יוֹסֵף אֶל־הָעָם הֵן קָנִיתִי אֶתְכֶם הַיּוֹם וְאֶת־אַדְמַתְכֶם לְפַרְעֹה הֵא־לָכֶם זֶרַע וּזְרַעְתֶּם אֶת־הָאֲדָמָה׃",
+    "וְהָיָה בַּתְּבוּאֹת וּנְתַתֶּם חֲמִישִׁית לְפַרְעֹה וְאַרְבַּע הַיָּדֹת יִהְיֶה לָכֶם לְזֶרַע הַשָּׂדֶה וּלְאָכְלְכֶם וְלַאֲשֶׁר בְּבָתֵּיכֶם וְלֶאֱכֹל לְטַפְּכֶם׃",
+    "וַיֹּאמְרוּ הֶחֱיִתָנוּ נִמְצָא־חֵן בְּעֵינֵי אֲדֹנִי וְהָיִינוּ עֲבָדִים לְפַרְעֹה׃",
+    "וַיָּשֶׂם אֹתָהּ יוֹסֵף לְחֹק עַד־הַיּוֹם הַזֶּה עַל־אַדְמַת מִצְרַיִם לְפַרְעֹה לַחֹמֶשׁ רַק אַדְמַת הַכֹּהֲנִים לְבַדָּם לֹא הָיְתָה לְפַרְעֹה׃",
+    "וַיֵּשֶׁב יִשְׂרָאֵל בְּאֶרֶץ מִצְרַיִם בְּאֶרֶץ גֹּשֶׁן וַיֵּאָחֲזוּ בָהּ וַיִּפְרוּ וַיִּרְבּוּ מְאֹד׃"
+   ],
+   "fonte": {
+    "he": "Tanach with Nikkud",
+    "heLicenca": "Public Domain",
+    "en": "The Contemporary Torah, Jewish Publication Society, 2006",
+    "enLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "E Yossef estabeleceu o seu pai e os seus irmãos, e lhes deu propriedade na terra do Egito, no melhor da terra, na terra de Ramsés, como o Faraó ordenara.",
+    "E Yossef sustentou o seu pai, os seus irmãos e toda a casa de seu pai com pão, conforme [o número] das crianças.",
+    "E não havia pão em toda a terra, pois a fome era muito pesada; e a terra do Egito e a terra de Canaã desfaleciam por causa da fome.",
+    "E Yossef recolheu todo o dinheiro que se achava na terra do Egito e na terra de Canaã, pelo cereal que eles compravam; e Yossef trouxe o dinheiro à casa do Faraó.",
+    "E acabou o dinheiro da terra do Egito e da terra de Canaã, e todo o Egito veio a Yossef, dizendo: dá-nos pão! Por que haveríamos de morrer diante de ti? Pois o dinheiro acabou.",
+    "E Yossef disse: trazei o vosso gado, e eu vos darei [pão] pelo vosso gado, se o dinheiro acabou.",
+    "E trouxeram o seu gado a Yossef, e Yossef lhes deu pão pelos cavalos, pelos rebanhos de ovelhas, pelos rebanhos de bois e pelos jumentos; e os sustentou com pão por todo o seu gado naquele ano.",
+    "E aquele ano terminou, e vieram a ele no segundo ano e lhe disseram: não esconderemos do meu senhor que, acabado o dinheiro e passado o gado ao meu senhor, nada restou diante do meu senhor senão os nossos corpos e a nossa terra.",
+    "Por que haveríamos de morrer diante dos teus olhos, tanto nós como a nossa terra? Compra-nos, a nós e à nossa terra, por pão, e seremos nós e a nossa terra servos do Faraó; e dá semente, para que vivamos e não morramos, e a terra não fique desolada.",
+    "E Yossef comprou toda a terra do Egito para o Faraó, pois os egípcios venderam cada um o seu campo, porque a fome se agravou sobre eles; e a terra passou a ser do Faraó.",
+    "E quanto ao povo, ele o transferiu de cidade em cidade, de uma ponta à outra da fronteira do Egito.",
+    "Só a terra dos sacerdotes ele não comprou, pois os sacerdotes tinham uma porção fixa do Faraó, e comiam a porção que o Faraó lhes dava; por isso não venderam a sua terra.",
+    "E Yossef disse ao povo: eis que hoje vos comprei, a vós e à vossa terra, para o Faraó; aqui tendes semente, e semeai a terra.",
+    "E nas colheitas dareis um quinto ao Faraó, e quatro partes serão vossas, para semente do campo e para o vosso sustento, e para os que estão nas vossas casas, e para o sustento das vossas crianças.",
+    "E disseram: tu nos salvaste a vida! Achemos graça aos olhos do meu senhor, e seremos servos do Faraó.",
+    "E Yossef fez disso uma lei, até o dia de hoje, sobre a terra do Egito: [dar] ao Faraó o quinto; só a terra dos sacerdotes, somente ela, não passou a ser do Faraó.",
+    "E Israel habitou na terra do Egito, na terra de Goshen; e nela se estabeleceram, e frutificaram e se multiplicaram muito."
+   ],
+   "explicacao": "Shabat: 7ª aliyá de Vayiguash. Enquanto a família de Yaakov é sustentada em Goshen, os egípcios entregam dinheiro, gado e terras em troca de pão, e Yossef institui o imposto de um quinto para o Faraó. A parashá termina com Israel 'se estabelecendo' (vayeachazu) no Egito e se multiplicando — bênção, mas também o começo de uma raiz no exílio."
+  }
+ ]
+}

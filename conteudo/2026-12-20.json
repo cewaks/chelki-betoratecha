@@ -1,0 +1,129 @@
+{
+ "data": "2026-12-20",
+ "parasha": {
+  "en": "Vayechi",
+  "he": "ויחי"
+ },
+ "blocos": [
+  {
+   "id": "mishna",
+   "titulo": "Mishná",
+   "tituloHe": "משנה",
+   "ref": "Mishnah Negaim 10:5-6",
+   "heRef": "משנה נגעים י׳:ה׳-ו׳",
+   "he": [
+    "כֵּיצַד מְגַלְּחִין אֶת הַנֶּתֶק. מְגַלֵּחַ חוּצָה לוֹ וּמַנִּיחַ שְׁתֵּי שְׂעָרוֹת סָמוּךְ לוֹ, כְּדֵי שֶׁיְּהֵא נִכָּר אִם פָּשָׂה. הֶחְלִיטוֹ בְשֵׂעָר צָהֹב, הָלַךְ שֵׂעָר צָהֹב וְחָזַר שֵׂעָר צָהֹב, וְכֵן בְּפִשְׂיוֹן, בַּתְּחִלָּה, בְּסוֹף שָׁבוּעַ רִאשׁוֹן, בְּסוֹף שָׁבוּעַ שֵׁנִי, לְאַחַר הַפְּטוּר, הֲרֵי הוּא כְמוֹת שֶׁהָיָה. הֶחְלִיטוֹ בְּפִשְׂיוֹן, וְהָלַךְ הַפִּשְׂיוֹן וְחָזַר הַפִּשְׂיוֹן. וְכֵן בְּשֵׂעָר צָהֹב, בְּסוֹף שָׁבוּעַ רִאשׁוֹן, בְּסוֹף שָׁבוּעַ שֵׁנִי, לְאַחַר הַפְּטוּר, הֲרֵי הוּא כְמוֹ שֶׁהָיָה:",
+    "שְׁנֵי נְתָקִים, זֶה בְצַד זֶה, וְשִׁיטָה שֶׁל שֵׂעָר מַפְסֶקֶת בֵּינֵיהֶם, נִפְרַץ מִמָּקוֹם אֶחָד, טָמֵא. מִשְּׁנֵי מְקוֹמוֹת, טָהוֹר. כַּמָּה תְהֵא הַפִּרְצָה, מְקוֹם שְׁתֵּי שְׂעָרוֹת. נִפְרַץ מִמָּקוֹם אֶחָד כַּגְּרִיס, טָמֵא:"
+   ],
+   "fonte": {
+    "he": "Torat Emet 357",
+    "heLicenca": "CC-BY-NC",
+    "en": "Mishnah Yomit by Dr. Joshua Kulp",
+    "enLicenca": "CC-BY"
+   },
+   "pt": [
+    "Como se raspa [quem tem] a netek? Raspa-se em volta dela e deixam-se dois fios junto a ela, para que se perceba se se espalhou. Se foi declarado impuro em definitivo pelo pelo amarelo, e o pelo amarelo foi embora e voltou pelo amarelo — e o mesmo com a expansão —, [seja isso] no começo, no fim da primeira semana, no fim da segunda semana ou depois de liberado, ele fica como estava. Se foi declarado impuro em definitivo pela expansão, e a expansão foi embora e voltou a expansão — e o mesmo com o pelo amarelo —, no fim da primeira semana, no fim da segunda semana ou depois de liberado, ele fica como estava.",
+    "Duas netakim, uma ao lado da outra, e uma faixa de cabelo as separa: se se abriu uma passagem num só lugar, é impuro; em dois lugares, é puro. De que tamanho deve ser a passagem? O espaço de dois fios. Se se abriu num só lugar do tamanho de uma grís, é impuro."
+   ],
+   "explicacao": "Detalhes práticos da netek: a raspagem em volta da lesão deixa dois fios como 'marco' para medir a expansão, e um sinal de impureza que some e volta mantém o mesmo status. Na segunda mishná, quando duas lesões vizinhas se unem por uma passagem, isso conta como expansão — mas só se for por um lugar; dois lugares tornam a situação diferente."
+  },
+  {
+   "id": "guemara",
+   "titulo": "Guemará",
+   "tituloHe": "גמרא",
+   "ref": "Berakhot 3a:12-13",
+   "heRef": "ברכות ג׳ א:י״ב-י״ג",
+   "he": [
+    "תַּנְיָא, אָמַר רַבִּי יוֹסֵי: פַּעַם אַחַת הָיִיתִי מְהַלֵּךְ בַּדֶּרֶךְ וְנִכְנַסְתִּי לְחוּרְבָּה אַחַת מֵחוּרְבוֹת יְרוּשָׁלַיִם לְהִתְפַּלֵּל. בָּא אֵלִיָּהוּ זָכוּר לַטּוֹב וְשָׁמַר לִי עַל הַפֶּתַח, (וְהִמְתִּין לִי) עַד שֶׁסִּייַּמְתִּי תְּפִלָּתִי. לְאַחַר שֶׁסִּייַּמְתִּי תְּפִלָּתִי אָמַר לִי: ״שָׁלוֹם עָלֶיךָ, רַבִּי״. וְאָמַרְתִּי לוֹ: ״שָׁלוֹם עָלֶיךָ, רַבִּי וּמוֹרִי״. וְאָמַר לִי: בְּנִי, מִפְּנֵי מָה נִכְנַסְתָּ לְחוּרְבָּה זוֹ? אָמַרְתִּי לוֹ: לְהִתְפַּלֵּל. וְאָמַר לִי: הָיָה לְךָ לְהִתְפַּלֵּל בַּדֶּרֶךְ. וְאָמַרְתִּי לוֹ: מִתְיָרֵא הָיִיתִי שֶׁמָּא יַפְסִיקוּ בִּי עוֹבְרֵי דְּרָכִים, וְאָמַר לִי הָיָה לְךָ לְהִתְפַּלֵּל תְּפִלָּה קְצָרָה.",
+    "בְּאוֹתָהּ שָׁעָה לָמַדְתִּי מִמֶּנּוּ שְׁלֹשָׁה דְּבָרִים: לָמַדְתִּי שֶׁאֵין נִכְנָסִין לְחוּרְבָּה, וְלָמַדְתִּי שֶׁמִּתְפַּלְּלִין בַּדֶּרֶךְ, וְלָמַדְתִּי שֶׁהַמִּתְפַּלֵּל בְּדֶרֶךְ מִתְפַּלֵּל תְּפִלָּה קְצָרָה."
+   ],
+   "fonte": {
+    "he": "William Davidson Edition - Vocalized Aramaic",
+    "heLicenca": "CC-BY-NC",
+    "en": "William Davidson Edition - English",
+    "enLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "Foi ensinado [numa baraita]: disse Rabi Yossé: certa vez eu andava pelo caminho e entrei numa das ruínas de Jerusalém para rezar. Veio Eliyáhu, de abençoada memória, e me guardou na entrada até que terminei a minha oração. Depois que terminei a minha oração, ele me disse: 'Shalom sobre ti, meu mestre.' E eu lhe disse: 'Shalom sobre ti, meu mestre e professor.' E ele me disse: 'Meu filho, por que entraste nesta ruína?' Eu lhe disse: 'Para rezar.' E ele me disse: 'Devias ter rezado no caminho.' E eu lhe disse: 'Tive medo de que os passantes me interrompessem.' E ele me disse: 'Devias ter rezado uma oração curta.'",
+    "Naquele momento aprendi dele três coisas: aprendi que não se entra numa ruína; aprendi que se reza no caminho; e aprendi que quem reza no caminho reza uma oração curta."
+   ],
+   "explicacao": "Ontem a Guemará trouxe a imagem de Deus lamentando o Templo destruído em cada vigília da noite. Hoje começa a história de Rabi Yossé, que entra numa ruína de Jerusalém para rezar e encontra o profeta Eliyáhu, que lhe ensina três regras práticas: não entrar em ruínas (por perigo e suspeita), rezar no caminho se preciso e, nesse caso, fazer uma oração abreviada. A conversa continua: Eliyáhu pergunta o que ele ouviu na ruína — e Rabi Yossé conta que ouviu a voz divina lamentando a destruição."
+  },
+  {
+   "id": "halacha",
+   "titulo": "Halachá",
+   "tituloHe": "הלכה",
+   "subtitulo": "Peninei Halachá",
+   "ref": "Peninei Halakhah, Shabbat 1:8",
+   "heRef": "פניני הלכה, שבת א׳:ח׳",
+   "he": [
+    "פתיחה / זכור ושמור",
+    "שתי מצוות יסודיות מעמידות את השבת: 'זכור' ו'שמור'. מצוות עשה ומצוות לא תעשה. מצוות 'שמור' עניינה להימנע מכל מלאכה, שבכל ששת ימי המעשה מוטל על האדם לדאוג לצרכיו וליישובו של עולם, וביום השבת נצטווינו לשבות מכל מלאכה. ועל ידי כך נוצר חלל פנוי בנפש, ואותו נצטווינו למלא בתוכן החיובי של מצוות 'זכור', שעניינה לזכור את קדושת השבת ולהתקשר אל יסודות האמונה (עי' ספרא בחוקתי א, ג).",
+    "שתי מצוות אלו קשורות זו בזו עד שבשורשן הן מתאחדות, ורק בירידתן לעולם נתפצלו לשתי מצוות שמשלימות זו את זו. זהו שאמרו חכמים (שבועות כ, ב): \"זכור ושמור בדיבור אחד נאמרו, מה שאין הפה יכול לדבר ומה שאין האוזן יכולה לשמוע\". וכך למדנו בתורה, שבעשרת הדברות שבפרשת יתרו, נאמר (שמות כ, ז): \"זָכוֹר אֶת יוֹם הַשַּׁבָּת לְקַדְּשׁוֹ\", ובעשרת הדברות שבפרשת ואתחנן נאמר (דברים ה, יא): \"שָׁמוֹר אֶת יוֹם הַשַּׁבָּת לְקַדְּשׁוֹ\".",
+    "מצוות 'זכור' היא מצוות 'עשה', ושורשה במידת החסד והאהבה. לעומת זאת מצוות 'שמור' היא מצוות 'לא תעשה' ששורשה במידת הדין, המציבה לאדם גבולות כדי שיסור מן הרע. מעלתן של מצוות 'עשה' גבוהה יותר, כי על ידן מתקשרים יותר אל ה'. אולם מנגד עונשו של העובר על מצוות 'לא תעשה' חמור יותר, מפני שהוא גורם נזק חמור יותר לעצמו ולעולם (רמב\"ן על שמות כ, ז).",
+    "מצוות 'זכור' קשורה יותר לבריאת העולם ושבת בראשית, שנאמר (שמות כ, ז-י): \"זָכוֹר אֶת יוֹם הַשַּׁבָּת לְקַדְּשׁוֹ… כִּי שֵׁשֶׁת יָמִים עָשָׂה ה' אֶת הַשָּׁמַיִם וְאֶת הָאָרֶץ אֶת הַיָּם וְאֶת כָּל אֲשֶׁר בָּם וַיָּנַח בַּיּוֹם הַשְּׁבִיעִי, עַל כֵּן בֵּרַךְ ה' אֶת יוֹם הַשַּׁבָּת וַיְקַדְּשֵׁהוּ\". ומצוות 'שמור' קשורה יותר ליציאת מצרים, שנאמר (דברים ה, יד): \"שָׁמוֹר אֶת יוֹם הַשַּׁבָּת לְקַדְּשׁוֹ… כִּי עֶבֶד הָיִיתָ בְּאֶרֶץ מִצְרַיִם, וַיֹּצִאֲךָ ה' אֱלוֹהֶיךָ מִשָּׁם בְּיָד חֲזָקָה וּבִזְרֹעַ נְטוּיָה, עַל כֵּן צִוְּךָ ה' אֱלוֹהֶיךָ לַעֲשׂוֹת אֶת יוֹם הַשַּׁבָּת\". העיקרון הרוחני העליון כבר היה מונח בתחילה, מבריאת העולם, אולם רק לאחר שעם ישראל עבר את כור הברזל של שעבוד מצרים, יכול היה להבין עד כמה נורא השעבוד לחומר, ועד כמה נחוץ לחדול מכל מלאכה כדי לקלוט את הרעיון הרוחני.",
+    "שתי המצוות 'זכור' ו'שמור' רמוזות במילה 'שבת'. המשמעות הפשוטה – שביתה ממלאכה – 'שמור'. והמשמעות הפנימית – לשון תשובה, שבשבת אנו שבים אל יסודות האמונה, וזה עניין 'זכור'."
+   ],
+   "fonte": {
+    "he": "Peninei Halakhah, Yeshivat Har Bracha",
+    "heLicenca": "CC-BY-NC",
+    "en": "Peninei Halakhah, English ed. Yeshivat Har Bracha",
+    "enLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "Introdução / Zachor e Shamor",
+    "Dois mandamentos fundamentais sustentam o Shabat: 'Zachor' (lembra) e 'Shamor' (guarda) — um mandamento positivo e um mandamento negativo. O sentido do mandamento 'Shamor' é abster-se de toda melachá: em todos os seis dias de trabalho cabe à pessoa cuidar das suas necessidades e da construção do mundo, e no dia de Shabat fomos ordenados a cessar de toda melachá. Por meio disso se cria um espaço livre na alma, que fomos ordenados a preencher com o conteúdo positivo do mandamento 'Zachor', cujo sentido é lembrar a santidade do Shabat e ligar-se aos fundamentos da fé (veja Sifrá, Bechukotai 1:3).",
+    "Esses dois mandamentos estão tão ligados que na raiz se unem, e só ao descer ao mundo se dividiram em dois mandamentos que se completam. É o que disseram os Sábios (Shevuot 20b): 'Zachor e Shamor foram ditos numa só fala — o que a boca não pode dizer e o ouvido não pode ouvir.' E assim aprendemos na Torá: nos Dez Mandamentos da parashá Yitró está dito (Shemot 20:8): 'Lembra (zachor) o dia do Shabat para santificá-lo'; e nos Dez Mandamentos da parashá Vaetchanan está dito (Devarim 5:12): 'Guarda (shamor) o dia do Shabat para santificá-lo.'",
+    "O mandamento 'Zachor' é um mandamento positivo, e sua raiz está no atributo da bondade (chessed) e do amor. Já o mandamento 'Shamor' é um mandamento negativo, cuja raiz está no atributo do rigor (din), que põe limites à pessoa para que se afaste do mal. O nível dos mandamentos positivos é mais alto, pois por meio deles a pessoa se liga mais ao Eterno; mas, por outro lado, a punição de quem transgride um mandamento negativo é mais grave, pois ele causa um dano mais grave a si mesmo e ao mundo (Ramban sobre Shemot 20:8).",
+    "O mandamento 'Zachor' está mais ligado à criação do mundo e ao Shabat da Criação, como está dito (Shemot 20:8-11): 'Lembra o dia do Shabat para santificá-lo… porque em seis dias o Eterno fez os céus e a terra, o mar e tudo o que há neles, e descansou no sétimo dia; por isso o Eterno abençoou o dia do Shabat e o santificou.' E o mandamento 'Shamor' está mais ligado à saída do Egito, como está dito (Devarim 5:12-15): 'Guarda o dia do Shabat para santificá-lo… e lembra que foste escravo na terra do Egito, e o Eterno, teu Deus, te tirou de lá com mão forte e braço estendido; por isso o Eterno, teu Deus, te ordenou fazer o dia do Shabat.' O princípio espiritual elevado já estava estabelecido desde o começo, desde a criação do mundo; mas só depois que o povo de Israel passou pela fornalha de ferro da escravidão do Egito pôde compreender quão terrível é a escravidão à matéria, e quão necessário é parar toda melachá para captar a ideia espiritual.",
+    "Os dois mandamentos, 'Zachor' e 'Shamor', estão aludidos na palavra 'Shabat'. O sentido simples — cessar (shevitá) do trabalho — é 'Shamor'. E o sentido interior — da raiz de teshuvá (retorno), pois no Shabat retornamos aos fundamentos da fé — é 'Zachor'."
+   ],
+   "explicacao": "Os dois lados do Shabat: Shamor, parar (as 39 melachot que o livro vai detalhar), e Zachor, preencher o espaço aberto com santidade — na prática, o Kidush, que é o cumprimento central do Zachor. Um vem da Criação, o outro da saída do Egito, e por isso o Kidush da noite menciona os dois. A cantiga Lechá Dodi, vista há alguns dias, começa justamente com 'Shamor vezachor bedibur echad'."
+  },
+  {
+   "id": "chumash",
+   "titulo": "Chumash",
+   "tituloHe": "חומש",
+   "subtitulo": "1ª aliyá de Vayechi",
+   "ref": "Genesis 47:28-48:9",
+   "heRef": "בראשית מ״ז:כ״ח-מ״ח:ט׳",
+   "he": [
+    "וַיְחִי יַעֲקֹב בְּאֶרֶץ מִצְרַיִם שְׁבַע עֶשְׂרֵה שָׁנָה וַיְהִי יְמֵי־יַעֲקֹב שְׁנֵי חַיָּיו שֶׁבַע שָׁנִים וְאַרְבָּעִים וּמְאַת שָׁנָה׃",
+    "וַיִּקְרְבוּ יְמֵי־יִשְׂרָאֵל לָמוּת וַיִּקְרָא לִבְנוֹ לְיוֹסֵף וַיֹּאמֶר לוֹ אִם־נָא מָצָאתִי חֵן בְּעֵינֶיךָ שִׂים־נָא יָדְךָ תַּחַת יְרֵכִי וְעָשִׂיתָ עִמָּדִי חֶסֶד וֶאֱמֶת אַל־נָא תִקְבְּרֵנִי בְּמִצְרָיִם׃",
+    "וְשָׁכַבְתִּי עִם־אֲבֹתַי וּנְשָׂאתַנִי מִמִּצְרַיִם וּקְבַרְתַּנִי בִּקְבֻרָתָם וַיֹּאמַר אָנֹכִי אֶעֱשֶׂה כִדְבָרֶךָ׃",
+    "וַיֹּאמֶר הִשָּׁבְעָה לִי וַיִּשָּׁבַע לוֹ וַיִּשְׁתַּחוּ יִשְׂרָאֵל עַל־רֹאשׁ הַמִּטָּה׃",
+    "וַיְהִי אַחֲרֵי הַדְּבָרִים הָאֵלֶּה וַיֹּאמֶר לְיוֹסֵף הִנֵּה אָבִיךָ חֹלֶה וַיִּקַּח אֶת־שְׁנֵי בָנָיו עִמּוֹ אֶת־מְנַשֶּׁה וְאֶת־אֶפְרָיִם׃",
+    "וַיַּגֵּד לְיַעֲקֹב וַיֹּאמֶר הִנֵּה בִּנְךָ יוֹסֵף בָּא אֵלֶיךָ וַיִּתְחַזֵּק יִשְׂרָאֵל וַיֵּשֶׁב עַל־הַמִּטָּה׃",
+    "וַיֹּאמֶר יַעֲקֹב אֶל־יוֹסֵף אֵל שַׁדַּי נִרְאָה־אֵלַי בְּלוּז בְּאֶרֶץ כְּנָעַן וַיְבָרֶךְ אֹתִי׃",
+    "וַיֹּאמֶר אֵלַי הִנְנִי מַפְרְךָ וְהִרְבִּיתִךָ וּנְתַתִּיךָ לִקְהַל עַמִּים וְנָתַתִּי אֶת־הָאָרֶץ הַזֹּאת לְזַרְעֲךָ אַחֲרֶיךָ אֲחֻזַּת עוֹלָם׃",
+    "וְעַתָּה שְׁנֵי־בָנֶיךָ הַנּוֹלָדִים לְךָ בְּאֶרֶץ מִצְרַיִם עַד־בֹּאִי אֵלֶיךָ מִצְרַיְמָה לִי־הֵם אֶפְרַיִם וּמְנַשֶּׁה כִּרְאוּבֵן וְשִׁמְעוֹן יִהְיוּ־לִי׃",
+    "וּמוֹלַדְתְּךָ אֲשֶׁר־הוֹלַדְתָּ אַחֲרֵיהֶם לְךָ יִהְיוּ עַל שֵׁם אֲחֵיהֶם יִקָּרְאוּ בְּנַחֲלָתָם׃",
+    "וַאֲנִי בְּבֹאִי מִפַּדָּן מֵתָה עָלַי רָחֵל בְּאֶרֶץ כְּנַעַן בַּדֶּרֶךְ בְּעוֹד כִּבְרַת־אֶרֶץ לָבֹא אֶפְרָתָה וָאֶקְבְּרֶהָ שָּׁם בְּדֶרֶךְ אֶפְרָת הִוא בֵּית לָחֶם׃",
+    "וַיַּרְא יִשְׂרָאֵל אֶת־בְּנֵי יוֹסֵף וַיֹּאמֶר מִי־אֵלֶּה׃",
+    "וַיֹּאמֶר יוֹסֵף אֶל־אָבִיו בָּנַי הֵם אֲשֶׁר־נָתַן־לִי אֱלֹהִים בָּזֶה וַיֹּאמַר קָחֶם־נָא אֵלַי וַאֲבָרֲכֵם׃"
+   ],
+   "fonte": {
+    "he": "Tanach with Nikkud",
+    "heLicenca": "Public Domain",
+    "en": "The Contemporary Torah, Jewish Publication Society, 2006",
+    "enLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "E Yaakov viveu na terra do Egito dezessete anos; e os dias de Yaakov, os anos da sua vida, foram cento e quarenta e sete anos.",
+    "E aproximaram-se os dias de Israel de morrer, e ele chamou o seu filho Yossef e lhe disse: se, por favor, achei graça aos teus olhos, põe, por favor, a tua mão debaixo da minha coxa e faze comigo bondade e verdade: não me enterres, por favor, no Egito.",
+    "Quando eu me deitar com os meus pais, leva-me do Egito e enterra-me no sepulcro deles. E ele disse: eu farei conforme a tua palavra.",
+    "E disse: jura-me. E ele lhe jurou. E Israel se prostrou sobre a cabeceira da cama.",
+    "E foi depois destas coisas que disseram a Yossef: eis que o teu pai está doente. E ele tomou consigo os seus dois filhos, Menashé e Efraim.",
+    "E contaram a Yaakov, e disseram: eis que o teu filho Yossef vem a ti. E Israel reuniu forças e sentou-se na cama.",
+    "E Yaakov disse a Yossef: El Shadai me apareceu em Luz, na terra de Canaã, e me abençoou.",
+    "E me disse: eis que te farei frutificar e te multiplicarei, e farei de ti uma assembleia de povos; e darei esta terra à tua descendência depois de ti, como propriedade eterna.",
+    "E agora, os teus dois filhos que te nasceram na terra do Egito, antes que eu viesse a ti ao Egito, são meus: Efraim e Menashé serão meus como Reuven e Shimon.",
+    "E os filhos que gerares depois deles serão teus; pelo nome dos seus irmãos serão chamados na sua herança.",
+    "E eu, quando vinha de Padan, morreu-me Rachel na terra de Canaã, no caminho, quando ainda faltava um trecho de terra para chegar a Efrat; e enterrei-a ali, no caminho de Efrat, que é Beit Lechem.",
+    "E Israel viu os filhos de Yossef e disse: quem são estes?",
+    "E Yossef disse a seu pai: são os meus filhos, que Deus me deu aqui. E ele disse: traze-os, por favor, a mim, e eu os abençoarei."
+   ],
+   "explicacao": "Domingo: 1ª aliyá de Vayechi, a última parashá de Bereshit. Yaakov viveu 17 anos no Egito — tantos quantos Yossef viveu com ele antes de ser vendido — e faz Yossef jurar que o enterrará com os patriarcas. Depois adota Efraim e Menashé como filhos próprios, cada um uma tribo, e lembra Rachel, enterrada no caminho de Beit Lechem."
+  }
+ ]
+}

@@ -31,14 +31,16 @@
    "id": "guemara",
    "titulo": "Guemará",
    "tituloHe": "גמרא",
-   "ref": "Berakhot 2b:8-12",
-   "heRef": "ברכות ב׳ ב:ח׳-י״ב",
+   "ref": "Berakhot 2a:9-2b:1",
+   "heRef": "ברכות ב׳ א:ט׳-ב׳ ב:א׳",
    "he": [
-    "וּרְמִינְהוּ: מֵאֵימָתַי מַתְחִילִין לִקְרוֹת קְרִיאַת שְׁמַע בְּעַרְבִית — מִשָּׁעָה שֶׁבְּנֵי אָדָם נִכְנָסִין לֶאֱכוֹל פִּתָּן בְּעַרְבֵי שַׁבָּתוֹת, דִּבְרֵי רַבִּי מֵאִיר. וַחֲכָמִים אוֹמְרִים: מִשָּׁעָה שֶׁהַכֹּהֲנִים זַכָּאִין לֶאֱכוֹל בִּתְרוּמָתָן. סִימָן לַדָּבָר: צֵאת הַכּוֹכָבִים. וְאַף עַל פִּי שֶׁאֵין רְאָיָה לַדָּבָר, זֵכֶר לַדָּבָר, שֶׁנֶּאֱמַר: ״וַאֲנַחְנוּ עֹשִׂים בַּמְּלָאכָה וְחֶצְיָם מַחֲזִיקִים בָּרְמָחִים מֵעֲלוֹת הַשַּׁחַר עַד צֵאת הַכּוֹכָבִים״, וְאוֹמֵר: ״וְהָיוּ לָנוּ הַלַּיְלָה מִשְׁמָר וְהַיּוֹם מְלָאכָה״.",
-    "מַאי ״וְאוֹמֵר״?",
-    "וְכִי תֵּימָא מִכִּי עָרְבָא שִׁמְשָׁא, לֵילְיָא הוּא, וְאִינְהוּ דְּמַחְשְׁכִי וּמַקְדְּמִי, תָּא שְׁמַע ״וְהָיוּ לָנוּ הַלַּיְלָה מִשְׁמָר וְהַיּוֹם מְלָאכָה״.",
-    "קָא סָלְקָא דַּעְתָּךְ דְּעָנִי וּבְנֵי אָדָם חַד שִׁעוּרָא הוּא. וְאִי אָמְרַתְּ עָנִי וְכֹהֵן חַד שִׁעוּרָא הוּא, חֲכָמִים הַיְינוּ רַבִּי מֵאִיר?",
-    "אֶלָּא, שְׁמַע מִינַּהּ עָנִי שִׁעוּרָא לְחוּד וְכֹהֵן שִׁעוּרָא לְחוּד. לָא, עָנִי וְכֹהֵן חַד שִׁעוּרָא הוּא, וְעָנִי וּבְנֵי אָדָם לָאו חַד שִׁעוּרָא הוּא."
+    "וְאִי בָּעֵית אֵימָא: יָלֵיף מִבְּרִיָּיתוֹ שֶׁל עוֹלָם, דִּכְתִיב: ״וַיְהִי עֶרֶב וַיְהִי בֹקֶר יוֹם אֶחָד״.",
+    "אִי הָכִי, סֵיפָא דְּקָתָנֵי ״בַּשַּׁחַר מְבָרֵךְ שְׁתַּיִם לְפָנֶיהָ וְאַחַת לְאַחֲרֶיהָ, בָּעֶרֶב מְבָרֵךְ שְׁתַּיִם לְפָנֶיהָ וּשְׁתַּיִם לְאַחֲרֶיהָ״, לִתְנֵי דְּעַרְבִית בְּרֵישָׁא!",
+    "תַּנָּא פָּתַח בְּעַרְבִית, וַהֲדַר תָּנֵי בְּשַׁחֲרִית, עַד דְּקָאֵי בְּשַׁחֲרִית, פָּרֵישׁ מִילֵּי דְשַׁחֲרִית, וַהֲדַר פָּרֵישׁ מִילֵּי דְעַרְבִית.",
+    "אָמַר מָר מִשָּׁעָה שֶׁהַכֹּהֲנִים נִכְנָסִים לֶאֱכוֹל בִּתְרוּמָתָן. מִכְּדִי כֹּהֲנִים אֵימַת קָא אָכְלִי תְּרוּמָה? — מִשְּׁעַת צֵאת הַכּוֹכָבִים, לִתְנֵי: ״מִשְּׁעַת צֵאת הַכּוֹכָבִים״!",
+    "מִלְּתָא אַגַּב אוֹרְחֵיהּ קָמַשְׁמַע לַן — כֹּהֲנִים אֵימַת קָא אָכְלִי בִּתְרוּמָה — מִשְּׁעַת צֵאת הַכּוֹכָבִים. וְהָא קָמַשְׁמַע לַן דְּכַפָּרָה לָא מְעַכְּבָא. כִּדְתַנְיָא: ״וּבָא הַשֶּׁמֶשׁ וְטָהֵר״ — בִּיאַת שִׁמְשׁוֹ מְעַכַּבְתּוֹ מִלֶּאֱכוֹל בִּתְרוּמָה, וְאֵין כַּפָּרָתוֹ מְעַכַּבְתּוֹ מִלֶּאֱכוֹל בִּתְרוּמָה.",
+    "וּמִמַּאי דְּהַאי ״וּבָא הַשֶּׁמֶשׁ״ בִּיאַת הַשֶּׁמֶשׁ, וְהַאי ״וְטָהֵר״ — טְהַר יוֹמָא.",
+    "דִּילְמָא בִּיאַת אוֹרוֹ הוּא, וּמַאי ״וְטָהֵר״ — טְהַר גַּבְרָא?!"
    ],
    "fonte": {
     "he": "William Davidson Edition - Vocalized Aramaic",
@@ -47,27 +49,28 @@
     "enLicenca": "CC-BY-NC"
    },
    "pt": [
-    "E [a Guemará] contrapõe: a partir de quando se começa a recitar o Shemá à noite? A partir da hora em que as pessoas entram para comer o seu pão na véspera de Shabat — palavras de Rabi Meir. E os Sábios dizem: a partir da hora em que os cohanim podem comer a sua terumá; o sinal para isso é a saída das estrelas. E embora não haja prova para isso, há uma alusão, como está dito: 'E nós fazíamos a obra, e metade deles segurava as lanças, desde o raiar da alva até a saída das estrelas' (Nechemiá 4:15); e diz [também]: 'e a noite nos sirva de guarda, e o dia, de trabalho' (Nechemiá 4:16).",
-    "Para que [serve o] 'e diz [também]'?",
-    "Caso você diga que desde que o sol se põe já é noite, e eles é que trabalhavam até mais tarde e começavam mais cedo — venha e ouça: 'e a noite nos sirva de guarda, e o dia, de trabalho' [isto é, até a saída das estrelas ainda é dia].",
-    "Você pensou que o pobre e as pessoas [na véspera de Shabat] são uma mesma medida. E se você disser que o pobre e o cohen são uma mesma medida, então os Sábios seriam [da mesma opinião que] Rabi Meir?",
-    "Conclua então que o pobre é uma medida e o cohen é outra. [Responde:] não — o pobre e o cohen são uma mesma medida, e o pobre e as pessoas [na véspera de Shabat] não são uma mesma medida."
+    "E se quiser, diga: [o tanná] aprende da criação do mundo, como está escrito: 'E foi tarde e foi manhã, um dia' (Bereshit 1:5).",
+    "Se é assim, o final [da Mishná], que ensina 'de manhã recita duas bênçãos antes [do Shemá] e uma depois; à noite recita duas antes e duas depois' — que ensinasse primeiro a da noite!",
+    "O tanná começou com a noite e depois ensinou a manhã; já que estava tratando da manhã, explicou as coisas da manhã, e depois explicou as coisas da noite.",
+    "Disse o Mestre [na Mishná]: 'a partir da hora em que os cohanim entram para comer a sua terumá'. Ora, quando os cohanim comem terumá? A partir da saída das estrelas. Que ensinasse: 'a partir da saída das estrelas'!",
+    "[Responde:] ele nos ensina algo de passagem — quando os cohanim comem terumá? A partir da saída das estrelas. E nos ensina que [a falta da oferenda de] expiação não impede. Como foi ensinado: 'E o sol se pôs e ficou puro' (Vayikrá 22:7) — o pôr do sol o impede de comer terumá, mas [a falta da] sua expiação não o impede de comer terumá.",
+    "E de onde [sabemos] que este 'e o sol se pôs' é o pôr completo do sol, e este 'e ficou puro' é o dia que fica 'limpo' [a noite que chega]?",
+    "Talvez seja o pôr da sua luz [o começo do pôr do sol], e o que é 'e ficou puro'? Que o homem ficou puro!"
    ],
-   "explicacao": "A Guemará reúne as várias opiniões sobre o começo do horário do Shemá da noite e compara 'relógios' do cotidiano antigo: quando o cohen pode comer terumá, quando o pobre janta, quando as famílias começam a refeição de sexta-feira. A prova de Nechemiá mostra que, para a Torá, o dia vai até a saída das estrelas. Na prática, o costume é recitar o Shemá da noite depois da saída das estrelas."
+   "explicacao": "Segunda explicação para a Mishná começar pela noite: na criação, 'foi tarde e foi manhã' — o dia judaico começa ao anoitecer. Depois a Guemará entende por que a Mishná fala dos 'cohanim comendo terumá' em vez de 'saída das estrelas': para ensinar de passagem uma lei sobre o cohen impuro. A dúvida que fica aberta (o 'pôr do sol' do versículo é o começo ou o fim?) é resolvida logo a seguir, com uma baraita."
   },
   {
    "id": "halacha",
    "titulo": "Halachá",
    "tituloHe": "הלכה",
    "subtitulo": "Peninei Halachá",
-   "ref": "Peninei Halakhah, Shabbat 1:4",
-   "heRef": "פניני הלכה, שבת א׳:ד׳",
+   "ref": "Peninei Halakhah, Shabbat 1:2",
+   "heRef": "פניני הלכה, שבת א׳:ב׳",
    "he": [
-    "פתיחה / סגולת ישראל והשבת",
-    "על ידי השבת מתגלה הקשר המיוחד שבין הקב\"ה לישראל, שנאמר (שמות לא, יג-יז): \"אַךְ אֶת שַׁבְּתֹתַי תִּשְׁמֹרוּ, כִּי אוֹת הִוא בֵּינִי וּבֵינֵיכֶם לְדֹרֹתֵיכֶם, לָדַעַת כִּי אֲנִי ה' מְקַדִּשְׁכֶם. וּשְׁמַרְתֶּם אֶת הַשַּׁבָּת, כִּי קֹדֶשׁ הִוא לָכֶם… וְשָׁמְרוּ בְנֵי יִשְׂרָאֵל אֶת הַשַּׁבָּת לַעֲשׂוֹת אֶת הַשַּׁבָּת לְדֹרֹתָם בְּרִית עוֹלָם. בֵּינִי וּבֵין בְּנֵי יִשְׂרָאֵל אוֹת הִוא לְעֹלָם, כִּי שֵׁשֶׁת יָמִים עָשָׂה ה' אֶת הַשָּׁמַיִם וְאֶת הָאָרֶץ וּבַיּוֹם הַשְּׁבִיעִי שָׁבַת וַיִּנָּפַשׁ\".",
-    "אמרו חכמים (ביצה טז, א): \"אמר הקב\"ה למשה: מתנה טובה יש לי בבית גנזי ושבת שמה, ואני מבקש ליתנה לישראל, לך והודיעם\". עוד אמרו (שם): \"כל מצווה שנתן להם הקדוש ברוך הוא לישראל נתן להם בפרהסיא, חוץ משבת שנתן להם בצנעא, שנאמר: בֵּינִי וּבֵין בְּנֵי יִשְׂרָאֵל אוֹת הִוא לְעֹלָם\". ושאלו, הרי מצוות השבת היא מעשרת הדברות שנתנו בפרהסיא. אלא פירשו שעומק עניינה של השבת, שעל ידה מתגלה התוכן הפנימי האלוקי של העולם, הוא דבר שאינו יכול להתגלות בפרהסיא, כי הוא עניין מיוחד שתלוי בקשר שבין הקב\"ה לישראל. וזהו שאמרו חכמים (שם): \"נשמה יתירה נותן הקדוש ברוך הוא באדם ערב שבת, ולמוצאי שבת נוטלין אותה הימנו\". על ידי הנשמה היתירה יכולים ישראל לקלוט את משמעותו האלוקית של העולם ואת היעוד המיוחד שלהם.",
-    "זהו שאמרו חכמים (סנהדרין נח, ב): \"נכרי ששבת – חייב מיתה\". ועוד אמרו (דב\"ר א, כא): \"בנוהג שבעולם, מלך ומטרונה יושבים ומסיחים זה עם זה, מי שבא ומכניס עצמו ביניהם אינו חייב מיתה?! כך השבת הזו בין ישראל ובין הקב\"ה, שנאמר: בֵּינִי וּבֵין בְּנֵי יִשְׂרָאֵל, לפיכך, כל נכרי שבא ומכניס עצמו ביניהם עד שלא קיבל עליו לימול – חייב מיתה\" (ועי' בהרחבות כה, א).",
-    "כדי לבטא את חיבתה הגדולה של השבת אצל ישראל, ככלה מלכותית אצל חתנה, נהגו ישראל לצאת לפני שקיעת החמה לקבלה, כשם שיוצאים לקראת אורח נכבד. ומסופר בתלמוד (שבת קיט, א) על רבי חנינא שהיה מתעטף בבגדיו המכובדים ומקבל את השבת באמירת: \"בואו ונצא לקראת שבת המלכה\". ורבי ינאי היה לובש את בגדיו הנאים ומקבל את השבת באמירת: \"בואי כלה, בואי כלה\". על יסוד זה תיקן רבי שלמה אלקבץ את הפיוט הנפלא: \"לכה דודי (ישראל) לקראת כלה פני שבת נקבלה\"."
+    "פתיחה / שבת וישראל",
+    "שאלו חכמים (שבת פח, א): למה נאמר בסיום מלאכת היום השישי (בראשית א, לא): \"וַיְהִי עֶרֶב וַיְהִי בֹקֶר יוֹם הַשִּׁשִּׁי\" בתוספת 'ה' הידיעה. וביארו שכוונת התורה לרמוז ליום השישי בסיוון שבו ניתנה תורה לישראל, \"שהתנה הקדוש ברוך הוא עם מעשה בראשית ואמר להם: אם ישראל מקבלים התורה – אתם מתקיימים, ואם לאו – אני מחזיר אתכם לתוהו ובוהו\". ומיד לאחר סיום היום 'השישי' נברא יום השבת, שבו מתגלה מלכותו יתברך, ובו עתיד הקב\"ה לתת תורה לישראל (שבת פו, ב).",
+    "עד שהופיעו ישראל בעולם, היתה השבת בודדה, באין מי שיגלה את קדושתה וברכתה. וכפי שאמרו חכמים (ברא\"ר יא, ח): \"אמרה שבת לפני הקב\"ה, רבונו של עולם, לכולם יש בן זוג, ולי אין בן זוג, שכל ששת ימי המעשה מתחלקים לזוגות, ורק לי אין בן זוג. אמר לה הקב\"ה: כנסת ישראל היא בן זוגך, וכיוון שעמדו ישראל לפני הר סיני, אמר להם הקב\"ה: זכרו הדבר שאמרתי לשבת, כנסת ישראל היא בן זוגך, היינו דיבור (שמות כ, ז): זָכוֹר אֶת יוֹם הַשַּׁבָּת לְקַדְּשׁוֹ\".",
+    "אמנם עוד לפני שקבלו ישראל את התורה, היתה השבת מקודשת ומבורכת, שבה שבת אלוהים מכל מלאכתו, והיא פנימיותו ונשמתו של העולם. אלא שהברכה שנמשכה אז מהשבת היתה מצומצמת, לקיום העולם בלבד. וכל החסרונות שהיו טבועים בעולם נותרו במקומם, בלא יכולת לתקנם. ולכן התנה הקב\"ה עם מעשה בראשית, שאם לא יקבלו ישראל את התורה, יחזור העולם לתוהו ובוהו, כי מה טעם לקיומו אם ימשיך להתבוסס בכל מכאוביו בלא יכולת להתקדם ולהתעלות אל התיקון השלם."
    ],
    "fonte": {
     "he": "Peninei Halakhah, Yeshivat Har Bracha",
@@ -76,13 +79,12 @@
     "enLicenca": "CC-BY-NC"
    },
    "pt": [
-    "Introdução / A singularidade de Israel e o Shabat",
-    "Por meio do Shabat se revela a ligação especial entre o Santo, bendito seja, e Israel, como está dito (Shemot 31:13-17): 'Mas os Meus shabatot guardareis, porque é um sinal entre Mim e vós pelas vossas gerações, para saber que Eu sou o Eterno que vos santifica. E guardareis o Shabat, porque é santo para vós… E os filhos de Israel guardarão o Shabat, para fazer o Shabat pelas suas gerações como aliança eterna. Entre Mim e os filhos de Israel é um sinal para sempre, porque em seis dias o Eterno fez os céus e a terra, e no sétimo dia cessou e descansou.'",
-    "Disseram os Sábios (Beitsá 16a): 'Disse o Santo, bendito seja, a Moshé: tenho um presente bom no Meu tesouro, e Shabat é o seu nome, e quero dá-lo a Israel; vai e avisa-os.' Disseram ainda: 'Todo mandamento que o Santo, bendito seja, deu a Israel, deu-lhes em público, exceto o Shabat, que lhes deu em particular, como está dito: entre Mim e os filhos de Israel é um sinal para sempre.' E perguntaram: mas o mandamento do Shabat está nos Dez Mandamentos, que foram dados em público! E explicaram que a profundidade do Shabat — por meio do qual se revela o conteúdo interior divino do mundo — é algo que não pode se revelar em público, pois é um assunto especial que depende da ligação entre o Santo, bendito seja, e Israel. É o que disseram os Sábios: 'Uma alma a mais (neshamá yeterá) o Santo, bendito seja, dá à pessoa na véspera do Shabat, e na saída do Shabat a tiram dela.' Por meio da neshamá yeterá, Israel pode captar o significado divino do mundo e o seu destino especial.",
-    "É o que disseram os Sábios (Sanhedrin 58b): 'Um não judeu que guardou o Shabat é culpado de morte.' E disseram ainda (Devarim Rabá 1:21): 'Como é costume no mundo: um rei e uma rainha estão sentados conversando um com o outro — quem chega e se mete entre eles, não é culpado de morte?! Assim é este Shabat entre Israel e o Santo, bendito seja, como está dito: entre Mim e os filhos de Israel. Por isso, todo não judeu que chega e se mete entre eles, antes de aceitar a circuncisão [isto é, a conversão], é culpado de morte' (veja as Harchavot 25:1).",
-    "Para expressar o grande amor de Israel pelo Shabat, como uma noiva real junto ao seu noivo, Israel tem o costume de sair antes do pôr do sol para recebê-lo, como se sai ao encontro de um hóspede ilustre. O Talmud conta (Shabat 119a) que Rabi Chaniná se envolvia nas suas roupas de honra e recebia o Shabat dizendo: 'Vinde, saiamos ao encontro do Shabat, a rainha.' E Rabi Yanai vestia as suas roupas bonitas e recebia o Shabat dizendo: 'Vem, noiva; vem, noiva.' Com base nisso Rabi Shlomo Alkabets compôs o poema maravilhoso: 'Lechá dodi (Israel) likrat kalá, penê Shabat nekabelá' — 'Vem, meu amado, ao encontro da noiva; recebamos o Shabat.'"
+    "Introdução / O Shabat e Israel",
+    "Perguntaram os Sábios (Shabat 88a): por que está dito no fim da obra do sexto dia (Bereshit 1:31) 'e foi tarde e foi manhã, o dia sexto', com o artigo 'o'? E explicaram que a Torá quis aludir ao dia seis de Sivan, em que a Torá foi dada a Israel: 'o Santo, bendito seja, fez uma condição com a obra da Criação e lhe disse: se Israel receber a Torá, vocês continuarão existindo; e se não, Eu os devolvo ao caos (tohu vavohu)'. E logo depois do fim do dia 'sexto' foi criado o dia de Shabat, em que se revela o Seu reinado, e no qual o Santo, bendito seja, haveria de dar a Torá a Israel (Shabat 86b).",
+    "Até Israel aparecer no mundo, o Shabat estava sozinho, sem ninguém que revelasse a sua santidade e a sua bênção. Como disseram os Sábios (Bereshit Rabá 11:8): 'Disse o Shabat diante do Santo, bendito seja: Senhor do mundo, todos têm um par, e eu não tenho par — pois os seis dias da semana se dividem em pares, e só eu não tenho par. Disse-lhe o Santo, bendito seja: a Congregação de Israel é o teu par. E quando Israel esteve diante do Monte Sinai, disse-lhes o Santo, bendito seja: lembrai-vos do que Eu disse ao Shabat — a Congregação de Israel é o teu par. É isso o mandamento (Shemot 20:8): Lembra o dia do Shabat para santificá-lo.'",
+    "É verdade que, mesmo antes de Israel receber a Torá, o Shabat já era santificado e abençoado, pois nele Deus cessou de toda a Sua obra, e ele é a interioridade e a alma do mundo. Mas a bênção que vinha então do Shabat era limitada, apenas para a existência do mundo. E todas as faltas que estavam gravadas no mundo permaneciam no seu lugar, sem possibilidade de consertá-las. Por isso o Santo, bendito seja, fez a condição com a obra da Criação: se Israel não recebesse a Torá, o mundo voltaria ao caos — pois que sentido teria a sua existência, se continuasse a se debater em todas as suas dores, sem poder avançar e se elevar até o conserto completo?"
    ],
-   "explicacao": "O Shabat como 'segredo' entre Deus e Israel: dado também em particular, com a neshamá yeterá. A frase dura sobre o não judeu que guarda Shabat expressa que esse sinal pertence à aliança; na prática, o Rambam escreve que ele não é executado, apenas se lhe ensina que não deve fazê-lo (Melachim 10:9). O parágrafo termina na origem do Lechá Dodi."
+   "explicacao": "O Shabat 'esperava' por Israel: antes do Sinai ele sustentava o mundo, mas só com a Torá a sua bênção pode consertar e elevar o mundo. Daí o midrash do Shabat que pede um par e recebe a Congregação de Israel — o 'Zachor' (lembra) dos Dez Mandamentos é a lembrança desse casamento."
   },
   {
    "id": "chumash",

@@ -183,11 +183,15 @@ details.exp div{padding:0 14px 12px;line-height:1.6;font-size:.95rem}
 
 <script>
 const N = 4; // blocos por dia
+const INICIO = '2026-12-13'; // primeiro dia do programa
 const SEF = 'https://www.sefaria.org/api';
 const LS = 'chelki.v1';
 let guardado = {}; try { guardado = JSON.parse(localStorage.getItem(LS) || '{}'); } catch {}
 const st = Object.assign({ feitos:{}, modo:'ambos', tam:1, expl:'fechadas' }, guardado);
 const salva = () => { try { localStorage.setItem(LS, JSON.stringify(st)); } catch {} };
+// o programa recomeçou em INICIO: marcações de antes não contam
+for (const d of Object.keys(st.feitos)) if (d < INICIO) delete st.feitos[d];
+salva();
 
 // Progresso na nuvem quando roda como artifact do Claude (db privado por pessoa)
 let nuvem = null;
@@ -270,8 +274,15 @@ async function mostra(d) {
   $('#dataG').textContent = d === HOJE ? 'Hoje, ' + deIso(d).toLocaleDateString('pt-BR', { day:'numeric', month:'long' }) : fmtG(d);
   $('#dataH').textContent = fmtH(d);
   $('#prox').disabled = d >= HOJE;
+  $('#ant').disabled = d <= INICIO;
   $('#blocos').innerHTML = '<div class="loading">Carregando…</div>';
   $('#aviso').innerHTML = ''; $('#fim').classList.remove('show');
+  if (d < INICIO) {
+    const ini = deIso(INICIO).toLocaleDateString('pt-BR', { weekday:'long', day:'numeric', month:'long' });
+    $('#blocos').innerHTML = `<div class="aviso">O programa de estudo começa no ${ini}. Até lá, שבת שלום!</div>`;
+    $('#sub').textContent = ''; $('#ring').style.setProperty('--p', 0); $('#ringTxt').textContent = `0/${N}`;
+    return;
+  }
   try { atual = await carrega(d); }
   catch { $('#blocos').innerHTML = `<div class="aviso">O estudo deste dia ainda não foi preparado. Enquanto isso, as leituras do dia estão na <a href="https://www.sefaria.org/texts" target="_blank" rel="noopener">Sefaria</a>.</div>`; $('#sub').textContent = ''; return; }
   if (dia !== d) return;
@@ -362,7 +373,7 @@ function aba(v) {
   scrollTo(0, 0);
 }
 document.querySelectorAll('.tabbar button').forEach(b => b.onclick = () => aba(b.dataset.v));
-$('#ant').onclick = () => mostra(soma(dia, -1));
+$('#ant').onclick = () => dia > INICIO && mostra(soma(dia, -1));
 $('#prox').onclick = () => dia < HOJE && mostra(soma(dia, 1));
 
 for (const [id, k, conv] of [['#modo','modo',String], ['#tam','tam',Number], ['#expl','expl',String]])

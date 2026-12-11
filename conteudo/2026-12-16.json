@@ -1,0 +1,125 @@
+{
+ "data": "2026-12-16",
+ "parasha": {
+  "en": "Vayigash",
+  "he": "ויגש"
+ },
+ "blocos": [
+  {
+   "id": "mishna",
+   "titulo": "Mishná",
+   "tituloHe": "משנה",
+   "ref": "Mishnah Negaim 8:10-9:1",
+   "heRef": "משנה נגעים ח׳:י׳-ט׳:א׳",
+   "he": [
+    "יֵשׁ מַרְאֶה נִגְעוֹ לַכֹּהֵן וְנִשְׂכָּר, וְיֵשׁ מַרְאֶה וּמַפְסִיד. כֵּיצַד. מִי שֶׁהָיָה מֻחְלָט, וְהָלְכוּ לָהֶן סִימָנֵי טֻמְאָה, לֹא הִסְפִּיק לְהַרְאוֹתָהּ לַכֹּהֵן עַד שֶׁפָּרְחָה בְכֻלּוֹ, טָהוֹר. שֶׁאִלּוּ הֶרְאָה לַכֹּהֵן, הָיָה טָמֵא. בַּהֶרֶת וְאֵין בָּהּ כְּלוּם, לֹא הִסְפִּיק לְהַרְאוֹתָהּ לַכֹּהֵן עַד שֶׁפָּרְחָה בְכֻלּוֹ, טָמֵא. שֶׁאִלּוּ הֶרְאָה לַכֹּהֵן, הָיָה טָהוֹר:",
+    "הַשְּׁחִין וְהַמִּכְוָה מִטַּמְּאִין בְּשָׁבוּעַ אֶחָד, בִּשְׁנֵי סִימָנִים, בְּשֵׂעָר לָבָן וּבְפִשְׂיוֹן. אֵיזֶה הוּא הַשְּׁחִין. לָקָה בְעֵץ אוֹ בְאֶבֶן אוֹ בְגֶפֶת אוֹ בְמֵי טְבֶרְיָא, כֹּל שֶׁאֵינוֹ מֵחֲמַת הָאֵשׁ, זֶה הוּא שְׁחִין. אֵיזוֹ הִיא מִכְוָה. נִכְוָה בְגַחֶלֶת אוֹ בְרֶמֶץ, כֹּל שֶׁהוּא מֵחֲמַת הָאֵשׁ, זוֹ הִיא מִכְוָה:"
+   ],
+   "fonte": {
+    "he": "Torat Emet 357",
+    "heLicenca": "CC-BY-NC",
+    "en": "Mishnah Yomit by Dr. Joshua Kulp",
+    "enLicenca": "CC-BY"
+   },
+   "pt": [
+    "Há quem mostra a sua lesão ao cohen e ganha, e há quem mostra e perde. Como assim? Quem estava declarado impuro em definitivo, e os sinais de impureza desapareceram, e não chegou a mostrá-la ao cohen antes que [a mancha] se espalhasse por todo o corpo — é puro; pois, se tivesse mostrado ao cohen [antes], seria [declarado puro e depois] impuro. Uma mancha sem nada [de sinal de impureza], e não chegou a mostrá-la ao cohen antes que se espalhasse por todo o corpo — é impuro; pois, se tivesse mostrado ao cohen, seria [declarado] puro.",
+    "O furúnculo e a queimadura tornam-se impuros em uma semana [de isolamento], por dois sinais: pelo branco e pela expansão. O que é furúnculo? Quem foi ferido por madeira, por pedra, por bagaço [de azeitona] ou pelas águas [termais] de Tiberíades — tudo o que não vem do fogo, isso é furúnculo. O que é queimadura? Quem se queimou com uma brasa ou com cinza quente — tudo o que vem do fogo, isso é queimadura."
+   ],
+   "explicacao": "Fecha o capítulo 8 com uma consequência prática da regra de ontem: o mesmo quadro pode resultar em pureza ou impureza dependendo de quando a pessoa foi ao cohen — o status só muda pela palavra do cohen. O capítulo 9 abre um novo tema: lesões sobre um furúnculo (shechin) ou uma queimadura (michvá), que têm regras próprias: só uma semana de isolamento e sem o sinal da carne viva."
+  },
+  {
+   "id": "guemara",
+   "titulo": "Guemará",
+   "tituloHe": "גמרא",
+   "ref": "Berakhot 2b:8-12",
+   "heRef": "ברכות ב׳ ב:ח׳-י״ב",
+   "he": [
+    "וּרְמִינְהוּ: מֵאֵימָתַי מַתְחִילִין לִקְרוֹת קְרִיאַת שְׁמַע בְּעַרְבִית — מִשָּׁעָה שֶׁבְּנֵי אָדָם נִכְנָסִין לֶאֱכוֹל פִּתָּן בְּעַרְבֵי שַׁבָּתוֹת, דִּבְרֵי רַבִּי מֵאִיר. וַחֲכָמִים אוֹמְרִים: מִשָּׁעָה שֶׁהַכֹּהֲנִים זַכָּאִין לֶאֱכוֹל בִּתְרוּמָתָן. סִימָן לַדָּבָר: צֵאת הַכּוֹכָבִים. וְאַף עַל פִּי שֶׁאֵין רְאָיָה לַדָּבָר, זֵכֶר לַדָּבָר, שֶׁנֶּאֱמַר: ״וַאֲנַחְנוּ עֹשִׂים בַּמְּלָאכָה וְחֶצְיָם מַחֲזִיקִים בָּרְמָחִים מֵעֲלוֹת הַשַּׁחַר עַד צֵאת הַכּוֹכָבִים״, וְאוֹמֵר: ״וְהָיוּ לָנוּ הַלַּיְלָה מִשְׁמָר וְהַיּוֹם מְלָאכָה״.",
+    "מַאי ״וְאוֹמֵר״?",
+    "וְכִי תֵּימָא מִכִּי עָרְבָא שִׁמְשָׁא, לֵילְיָא הוּא, וְאִינְהוּ דְּמַחְשְׁכִי וּמַקְדְּמִי, תָּא שְׁמַע ״וְהָיוּ לָנוּ הַלַּיְלָה מִשְׁמָר וְהַיּוֹם מְלָאכָה״.",
+    "קָא סָלְקָא דַּעְתָּךְ דְּעָנִי וּבְנֵי אָדָם חַד שִׁעוּרָא הוּא. וְאִי אָמְרַתְּ עָנִי וְכֹהֵן חַד שִׁעוּרָא הוּא, חֲכָמִים הַיְינוּ רַבִּי מֵאִיר?",
+    "אֶלָּא, שְׁמַע מִינַּהּ עָנִי שִׁעוּרָא לְחוּד וְכֹהֵן שִׁעוּרָא לְחוּד. לָא, עָנִי וְכֹהֵן חַד שִׁעוּרָא הוּא, וְעָנִי וּבְנֵי אָדָם לָאו חַד שִׁעוּרָא הוּא."
+   ],
+   "fonte": {
+    "he": "William Davidson Edition - Vocalized Aramaic",
+    "heLicenca": "CC-BY-NC",
+    "en": "William Davidson Edition - English",
+    "enLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "E [a Guemará] contrapõe: a partir de quando se começa a recitar o Shemá à noite? A partir da hora em que as pessoas entram para comer o seu pão na véspera de Shabat — palavras de Rabi Meir. E os Sábios dizem: a partir da hora em que os cohanim podem comer a sua terumá; o sinal para isso é a saída das estrelas. E embora não haja prova para isso, há uma alusão, como está dito: 'E nós fazíamos a obra, e metade deles segurava as lanças, desde o raiar da alva até a saída das estrelas' (Nechemiá 4:15); e diz [também]: 'e a noite nos sirva de guarda, e o dia, de trabalho' (Nechemiá 4:16).",
+    "Para que [serve o] 'e diz [também]'?",
+    "Caso você diga que desde que o sol se põe já é noite, e eles é que trabalhavam até mais tarde e começavam mais cedo — venha e ouça: 'e a noite nos sirva de guarda, e o dia, de trabalho' [isto é, até a saída das estrelas ainda é dia].",
+    "Você pensou que o pobre e as pessoas [na véspera de Shabat] são uma mesma medida. E se você disser que o pobre e o cohen são uma mesma medida, então os Sábios seriam [da mesma opinião que] Rabi Meir?",
+    "Conclua então que o pobre é uma medida e o cohen é outra. [Responde:] não — o pobre e o cohen são uma mesma medida, e o pobre e as pessoas [na véspera de Shabat] não são uma mesma medida."
+   ],
+   "explicacao": "A Guemará reúne as várias opiniões sobre o começo do horário do Shemá da noite e compara 'relógios' do cotidiano antigo: quando o cohen pode comer terumá, quando o pobre janta, quando as famílias começam a refeição de sexta-feira. A prova de Nechemiá mostra que, para a Torá, o dia vai até a saída das estrelas. Na prática, o costume é recitar o Shemá da noite depois da saída das estrelas."
+  },
+  {
+   "id": "halacha",
+   "titulo": "Halachá",
+   "tituloHe": "הלכה",
+   "subtitulo": "Peninei Halachá",
+   "ref": "Peninei Halakhah, Shabbat 1:4",
+   "heRef": "פניני הלכה, שבת א׳:ד׳",
+   "he": [
+    "פתיחה / סגולת ישראל והשבת",
+    "על ידי השבת מתגלה הקשר המיוחד שבין הקב\"ה לישראל, שנאמר (שמות לא, יג-יז): \"אַךְ אֶת שַׁבְּתֹתַי תִּשְׁמֹרוּ, כִּי אוֹת הִוא בֵּינִי וּבֵינֵיכֶם לְדֹרֹתֵיכֶם, לָדַעַת כִּי אֲנִי ה' מְקַדִּשְׁכֶם. וּשְׁמַרְתֶּם אֶת הַשַּׁבָּת, כִּי קֹדֶשׁ הִוא לָכֶם… וְשָׁמְרוּ בְנֵי יִשְׂרָאֵל אֶת הַשַּׁבָּת לַעֲשׂוֹת אֶת הַשַּׁבָּת לְדֹרֹתָם בְּרִית עוֹלָם. בֵּינִי וּבֵין בְּנֵי יִשְׂרָאֵל אוֹת הִוא לְעֹלָם, כִּי שֵׁשֶׁת יָמִים עָשָׂה ה' אֶת הַשָּׁמַיִם וְאֶת הָאָרֶץ וּבַיּוֹם הַשְּׁבִיעִי שָׁבַת וַיִּנָּפַשׁ\".",
+    "אמרו חכמים (ביצה טז, א): \"אמר הקב\"ה למשה: מתנה טובה יש לי בבית גנזי ושבת שמה, ואני מבקש ליתנה לישראל, לך והודיעם\". עוד אמרו (שם): \"כל מצווה שנתן להם הקדוש ברוך הוא לישראל נתן להם בפרהסיא, חוץ משבת שנתן להם בצנעא, שנאמר: בֵּינִי וּבֵין בְּנֵי יִשְׂרָאֵל אוֹת הִוא לְעֹלָם\". ושאלו, הרי מצוות השבת היא מעשרת הדברות שנתנו בפרהסיא. אלא פירשו שעומק עניינה של השבת, שעל ידה מתגלה התוכן הפנימי האלוקי של העולם, הוא דבר שאינו יכול להתגלות בפרהסיא, כי הוא עניין מיוחד שתלוי בקשר שבין הקב\"ה לישראל. וזהו שאמרו חכמים (שם): \"נשמה יתירה נותן הקדוש ברוך הוא באדם ערב שבת, ולמוצאי שבת נוטלין אותה הימנו\". על ידי הנשמה היתירה יכולים ישראל לקלוט את משמעותו האלוקית של העולם ואת היעוד המיוחד שלהם.",
+    "זהו שאמרו חכמים (סנהדרין נח, ב): \"נכרי ששבת – חייב מיתה\". ועוד אמרו (דב\"ר א, כא): \"בנוהג שבעולם, מלך ומטרונה יושבים ומסיחים זה עם זה, מי שבא ומכניס עצמו ביניהם אינו חייב מיתה?! כך השבת הזו בין ישראל ובין הקב\"ה, שנאמר: בֵּינִי וּבֵין בְּנֵי יִשְׂרָאֵל, לפיכך, כל נכרי שבא ומכניס עצמו ביניהם עד שלא קיבל עליו לימול – חייב מיתה\" (ועי' בהרחבות כה, א).",
+    "כדי לבטא את חיבתה הגדולה של השבת אצל ישראל, ככלה מלכותית אצל חתנה, נהגו ישראל לצאת לפני שקיעת החמה לקבלה, כשם שיוצאים לקראת אורח נכבד. ומסופר בתלמוד (שבת קיט, א) על רבי חנינא שהיה מתעטף בבגדיו המכובדים ומקבל את השבת באמירת: \"בואו ונצא לקראת שבת המלכה\". ורבי ינאי היה לובש את בגדיו הנאים ומקבל את השבת באמירת: \"בואי כלה, בואי כלה\". על יסוד זה תיקן רבי שלמה אלקבץ את הפיוט הנפלא: \"לכה דודי (ישראל) לקראת כלה פני שבת נקבלה\"."
+   ],
+   "fonte": {
+    "he": "Peninei Halakhah, Yeshivat Har Bracha",
+    "heLicenca": "CC-BY-NC",
+    "en": "Peninei Halakhah, English ed. Yeshivat Har Bracha",
+    "enLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "Introdução / A singularidade de Israel e o Shabat",
+    "Por meio do Shabat se revela a ligação especial entre o Santo, bendito seja, e Israel, como está dito (Shemot 31:13-17): 'Mas os Meus shabatot guardareis, porque é um sinal entre Mim e vós pelas vossas gerações, para saber que Eu sou o Eterno que vos santifica. E guardareis o Shabat, porque é santo para vós… E os filhos de Israel guardarão o Shabat, para fazer o Shabat pelas suas gerações como aliança eterna. Entre Mim e os filhos de Israel é um sinal para sempre, porque em seis dias o Eterno fez os céus e a terra, e no sétimo dia cessou e descansou.'",
+    "Disseram os Sábios (Beitsá 16a): 'Disse o Santo, bendito seja, a Moshé: tenho um presente bom no Meu tesouro, e Shabat é o seu nome, e quero dá-lo a Israel; vai e avisa-os.' Disseram ainda: 'Todo mandamento que o Santo, bendito seja, deu a Israel, deu-lhes em público, exceto o Shabat, que lhes deu em particular, como está dito: entre Mim e os filhos de Israel é um sinal para sempre.' E perguntaram: mas o mandamento do Shabat está nos Dez Mandamentos, que foram dados em público! E explicaram que a profundidade do Shabat — por meio do qual se revela o conteúdo interior divino do mundo — é algo que não pode se revelar em público, pois é um assunto especial que depende da ligação entre o Santo, bendito seja, e Israel. É o que disseram os Sábios: 'Uma alma a mais (neshamá yeterá) o Santo, bendito seja, dá à pessoa na véspera do Shabat, e na saída do Shabat a tiram dela.' Por meio da neshamá yeterá, Israel pode captar o significado divino do mundo e o seu destino especial.",
+    "É o que disseram os Sábios (Sanhedrin 58b): 'Um não judeu que guardou o Shabat é culpado de morte.' E disseram ainda (Devarim Rabá 1:21): 'Como é costume no mundo: um rei e uma rainha estão sentados conversando um com o outro — quem chega e se mete entre eles, não é culpado de morte?! Assim é este Shabat entre Israel e o Santo, bendito seja, como está dito: entre Mim e os filhos de Israel. Por isso, todo não judeu que chega e se mete entre eles, antes de aceitar a circuncisão [isto é, a conversão], é culpado de morte' (veja as Harchavot 25:1).",
+    "Para expressar o grande amor de Israel pelo Shabat, como uma noiva real junto ao seu noivo, Israel tem o costume de sair antes do pôr do sol para recebê-lo, como se sai ao encontro de um hóspede ilustre. O Talmud conta (Shabat 119a) que Rabi Chaniná se envolvia nas suas roupas de honra e recebia o Shabat dizendo: 'Vinde, saiamos ao encontro do Shabat, a rainha.' E Rabi Yanai vestia as suas roupas bonitas e recebia o Shabat dizendo: 'Vem, noiva; vem, noiva.' Com base nisso Rabi Shlomo Alkabets compôs o poema maravilhoso: 'Lechá dodi (Israel) likrat kalá, penê Shabat nekabelá' — 'Vem, meu amado, ao encontro da noiva; recebamos o Shabat.'"
+   ],
+   "explicacao": "O Shabat como 'segredo' entre Deus e Israel: dado também em particular, com a neshamá yeterá. A frase dura sobre o não judeu que guarda Shabat expressa que esse sinal pertence à aliança; na prática, o Rambam escreve que ele não é executado, apenas se lhe ensina que não deve fazê-lo (Melachim 10:9). O parágrafo termina na origem do Lechá Dodi."
+  },
+  {
+   "id": "chumash",
+   "titulo": "Chumash",
+   "tituloHe": "חומש",
+   "subtitulo": "4ª aliyá de Vayigash",
+   "ref": "Genesis 45:19-27",
+   "heRef": "בראשית מ״ה:י״ט-כ״ז",
+   "he": [
+    "וְאַתָּה צֻוֵּיתָה זֹאת עֲשׂוּ קְחוּ־לָכֶם מֵאֶרֶץ מִצְרַיִם עֲגָלוֹת לְטַפְּכֶם וְלִנְשֵׁיכֶם וּנְשָׂאתֶם אֶת־אֲבִיכֶם וּבָאתֶם׃",
+    "וְעֵינְכֶם אַל־תָּחֹס עַל־כְּלֵיכֶם כִּי־טוּב כָּל־אֶרֶץ מִצְרַיִם לָכֶם הוּא׃",
+    "וַיַּעֲשׂוּ־כֵן בְּנֵי יִשְׂרָאֵל וַיִּתֵּן לָהֶם יוֹסֵף עֲגָלוֹת עַל־פִּי פַרְעֹה וַיִּתֵּן לָהֶם צֵדָה לַדָּרֶךְ׃",
+    "לְכֻלָּם נָתַן לָאִישׁ חֲלִפוֹת שְׂמָלֹת וּלְבִנְיָמִן נָתַן שְׁלֹשׁ מֵאוֹת כֶּסֶף וְחָמֵשׁ חֲלִפֹת שְׂמָלֹת׃",
+    "וּלְאָבִיו שָׁלַח כְּזֹאת עֲשָׂרָה חֲמֹרִים נֹשְׂאִים מִטּוּב מִצְרָיִם וְעֶשֶׂר אֲתֹנֹת נֹשְׂאֹת בָּר וָלֶחֶם וּמָזוֹן לְאָבִיו לַדָּרֶךְ׃",
+    "וַיְשַׁלַּח אֶת־אֶחָיו וַיֵּלֵכוּ וַיֹּאמֶר אֲלֵהֶם אַל־תִּרְגְּזוּ בַּדָּרֶךְ׃",
+    "וַיַּעֲלוּ מִמִּצְרָיִם וַיָּבֹאוּ אֶרֶץ כְּנַעַן אֶל־יַעֲקֹב אֲבִיהֶם׃",
+    "וַיַּגִּדוּ לוֹ לֵאמֹר עוֹד יוֹסֵף חַי וְכִי־הוּא מֹשֵׁל בְּכָל־אֶרֶץ מִצְרָיִם וַיָּפָג לִבּוֹ כִּי לֹא־הֶאֱמִין לָהֶם׃",
+    "וַיְדַבְּרוּ אֵלָיו אֵת כָּל־דִּבְרֵי יוֹסֵף אֲשֶׁר דִּבֶּר אֲלֵהֶם וַיַּרְא אֶת־הָעֲגָלוֹת אֲשֶׁר־שָׁלַח יוֹסֵף לָשֵׂאת אֹתוֹ וַתְּחִי רוּחַ יַעֲקֹב אֲבִיהֶם׃"
+   ],
+   "fonte": {
+    "he": "Tanach with Nikkud",
+    "heLicenca": "Public Domain",
+    "en": "The Contemporary Torah, Jewish Publication Society, 2006",
+    "enLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "E tu recebeste ordem [de dizer]: fazei isto: tomai da terra do Egito carroças para as vossas crianças e para as vossas mulheres, e trazei o vosso pai e vinde.",
+    "E não tenhais pena dos vossos pertences, pois o melhor de toda a terra do Egito será vosso.",
+    "E os filhos de Israel assim fizeram; e Yossef lhes deu carroças por ordem do Faraó, e deu-lhes provisões para o caminho.",
+    "A todos eles deu, a cada um, mudas de roupa; e a Biniamin deu trezentas [moedas] de prata e cinco mudas de roupa.",
+    "E ao seu pai enviou o seguinte: dez jumentos carregados do melhor do Egito, e dez jumentas carregadas de grão, pão e alimento para o seu pai, para o caminho.",
+    "E despediu os seus irmãos, e eles foram; e disse-lhes: não vos irriteis no caminho.",
+    "E subiram do Egito e chegaram à terra de Canaã, a Yaakov, seu pai.",
+    "E contaram-lhe, dizendo: Yossef ainda vive, e ele governa toda a terra do Egito! E o seu coração esmoreceu, pois não acreditou neles.",
+    "E falaram-lhe todas as palavras de Yossef que ele lhes dissera; e ele viu as carroças que Yossef enviara para carregá-lo, e o espírito de Yaakov, seu pai, reviveu."
+   ],
+   "explicacao": "Quarta-feira: 4ª aliyá de Vayiguash. Os irmãos voltam carregados de presentes, com o aviso de Yossef: 'não vos irriteis no caminho' — nada de acusações mútuas pela venda. Yaakov não acredita na notícia até ver as carroças; então 'o espírito de Yaakov reviveu'."
+  }
+ ]
+}

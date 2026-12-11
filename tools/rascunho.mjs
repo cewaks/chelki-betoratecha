@@ -2,7 +2,7 @@
 // Uso: node tools/rascunho.mjs 2026-12-11 [2026-12-12 ...]   (datas em ordem)
 // Saída: rascunho/AAAA-MM-DD.json  (hebraico + inglês de referência; o português é preenchido depois)
 //
-// Programa (desde 2026-12-11):
+// Programa (desde 2026-12-13):
 //   mishna   — Mishná Yomit (calendário da Sefaria, 2 mishnayot)
 //   guemara  — Guemará em sequência própria a partir de Berachot 2a (~PALAVRAS_GUEMARA palavras/dia)
 //   halacha  — Peninei Halachá em sequência, 1 seção por dia, começando em Shabat 1:1

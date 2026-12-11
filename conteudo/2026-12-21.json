@@ -1,0 +1,123 @@
+{
+ "data": "2026-12-21",
+ "parasha": {
+  "en": "Vayechi",
+  "he": "ויחי"
+ },
+ "blocos": [
+  {
+   "id": "mishna",
+   "titulo": "Mishná",
+   "tituloHe": "משנה",
+   "ref": "Mishnah Negaim 10:7-8",
+   "heRef": "משנה נגעים י׳:ז׳-ח׳",
+   "he": [
+    "שְׁנֵי נְתָקִין, זֶה לִפְנִים מִזֶּה, וְשִׁיטָה שֶׁל שֵׂעָר מַפְסֶקֶת בֵּינֵיהֶן, נִפְרַץ מִמָּקוֹם אֶחָד, טָמֵא. מִשְּׁנֵי מְקוֹמוֹת, טָהוֹר. כַּמָּה תְהֵא הַפִּרְצָה, מְקוֹם שְׁתֵּי שְׂעָרוֹת. נִפְרַץ מִמָּקוֹם אֶחָד כַּגְּרִיס, טָהוֹר:",
+    "מִי שֶׁהָיָה בוֹ נֶתֶק וּבוֹ שֵׂעָר צָהֹב, טָמֵא. נוֹלַד לוֹ שֵׂעָר שָׁחֹר, טָהוֹר. אַף עַל פִּי שֶׁהָלַךְ לוֹ שֵׂעָר שָׁחֹר, טָהוֹר. רַבִּי שִׁמְעוֹן בֶּן יְהוּדָה אוֹמֵר מִשּׁוּם רַבִּי שִׁמְעוֹן, כָּל נֶתֶק שֶׁטָּהַר שָׁעָה אַחַת, אֵין לוֹ טֻמְאָה לְעוֹלָם. רַבִּי שִׁמְעוֹן אוֹמֵר, כָּל שֵׂעָר צָהֹב שֶׁטָּהַר שָׁעָה אַחַת, אֵין לוֹ טֻמְאָה לְעוֹלָם:"
+   ],
+   "fonte": {
+    "he": "Torat Emet 357",
+    "heLicenca": "CC-BY-NC",
+    "en": "Mishnah Yomit by Dr. Joshua Kulp",
+    "enLicenca": "CC-BY"
+   },
+   "pt": [
+    "Duas netakim, uma dentro da outra, e uma faixa de cabelo as separa: se se abriu uma passagem num só lugar, é impuro; em dois lugares, é puro. De que tamanho deve ser a passagem? O espaço de dois fios. Se se abriu num só lugar do tamanho de uma grís, é puro.",
+    "Quem tinha uma netek com pelo amarelo é impuro. Se nasceu nela pelo preto, é puro; mesmo que o pelo preto tenha ido embora, é puro. Rabi Shimon ben Yehudá diz em nome de Rabi Shimon: toda netek que foi pura por um momento nunca mais terá impureza. Rabi Shimon diz: todo pelo amarelo que foi puro por um momento nunca mais terá impureza."
+   ],
+   "explicacao": "Fim do capítulo 10. Duas lesões, uma dentro da outra, separadas por um anel de cabelo: uma passagem estreita conta como expansão da interna, mas uma abertura larga (do tamanho de uma grís) transforma tudo numa só lesão e não conta. A última mishná mostra a força do pelo preto: uma vez que 'salvou' a lesão, ela fica pura mesmo que ele caia depois."
+  },
+  {
+   "id": "guemara",
+   "titulo": "Guemará",
+   "tituloHe": "גמרא",
+   "ref": "Berakhot 3a:14-3b:3",
+   "heRef": "ברכות ג׳ א:י״ד-ג׳ ב:ג׳",
+   "he": [
+    "וְאָמַר לִי: בְּנִי, מָה קוֹל שָׁמַעְתָּ בְּחוּרְבָּה זוֹ? וְאָמַרְתִּי לוֹ: שָׁמַעְתִּי בַּת קוֹל שֶׁמְּנַהֶמֶת כְּיוֹנָה וְאוֹמֶרֶת: ״אוֹי שֶׁהֶחֱרַבְתִּי אֶת בֵּיתִי וְשָׂרַפְתִּי אֶת הֵיכָלִי וְהִגְלֵיתִי אֶת בָּנַי לְבֵין אוּמּוֹת הָעוֹלָם״. וְאָמַר לִי: חַיֶּיךָ וְחַיֵּי רֹאשְׁךָ, לֹא שָׁעָה זוֹ בִּלְבַד אוֹמֶרֶת כָּךְ, אֶלָּא בְּכָל יוֹם וָיוֹם, שָׁלֹשׁ פְּעָמִים אוֹמֶרֶת כָּךְ. וְלֹא זוֹ בִּלְבַד אֶלָּא, בְּשָׁעָה שֶׁיִּשְׂרָאֵל נִכְנָסִין לְבָתֵּי כְּנֵסִיּוֹת וּלְבָתֵּי מִדְרָשׁוֹת וְעוֹנִין ״יְהֵא שְׁמֵיהּ הַגָּדוֹל מְבֹורָךְ״, הַקָּדוֹשׁ בָּרוּךְ הוּא מְנַעְנֵעַ רֹאשׁוֹ, וְאוֹמֵר: אַשְׁרֵי הַמֶּלֶךְ שֶׁמְּקַלְּסִין אוֹתוֹ בְּבֵיתוֹ כָּךְ, מַה לּוֹ לָאָב שֶׁהִגְלָה אֶת בָּנָיו, וְאוֹי לָהֶם לַבָּנִים שֶׁגָּלוּ מֵעַל שׁוּלְחַן אֲבִיהֶם.",
+    "תָּנוּ רַבָּנָן, מִפְּנֵי שְׁלֹשָׁה דְּבָרִים אֵין נִכְנָסִין לְחוּרְבָּה: מִפְּנֵי חֲשָׁד, מִפְּנֵי הַמַּפּוֹלֶת, וּמִפְּנֵי הַמַּזִּיקִין. ״מִפְּנֵי חֲשָׁד״, וְתִיפּוֹק לֵיהּ ״מִשּׁוּם מַפּוֹלֶת״?",
+    "בְּחַדְתִּי.",
+    "וְתִיפּוֹק לֵיהּ מִשּׁוּם מַזִּיקִין? בִּתְרֵי.",
+    "אִי בִּתְרֵי — חֲשָׁד נָמֵי לֵיכָּא! בִּתְרֵי וּפְרִיצִי."
+   ],
+   "fonte": {
+    "he": "William Davidson Edition - Vocalized Aramaic",
+    "heLicenca": "CC-BY-NC",
+    "en": "William Davidson Edition - English",
+    "enLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "E ele me disse: meu filho, que voz ouviste nesta ruína? E eu lhe disse: ouvi uma bat kol (voz celestial) que arrulhava como uma pomba e dizia: 'Ai de Mim, que destruí a Minha casa, queimei o Meu santuário e exilei os Meus filhos entre as nações do mundo.' E ele me disse: pela tua vida e pela vida da tua cabeça, não só neste momento ela diz isso, mas todo dia, três vezes ela diz isso. E não só isso, mas quando Israel entra nas sinagogas e nas casas de estudo e responde 'Yehê shemêh rabá mevarach' (Que o Seu grande Nome seja bendito), o Santo, bendito seja, balança a cabeça e diz: 'Feliz o rei a quem louvam assim na sua casa! O que tem o pai que exilou os seus filhos? E ai dos filhos que foram exilados da mesa do seu pai!'",
+    "Os Sábios ensinaram: por três razões não se entra numa ruína: por suspeita, por desmoronamento e por causa dos maziquin (espíritos nocivos). 'Por suspeita' — mas isso já não se conclui 'por desmoronamento'?",
+    "[Refere-se] a ruínas novas.",
+    "E isso já não se conclui por causa dos maziquin? — [Refere-se] a duas pessoas.",
+    "Se são duas, também não há suspeita! — [Refere-se] a duas pessoas de má reputação."
+   ],
+   "explicacao": "Conclusão da história de Rabi Yossé: Eliyáhu revela que o lamento divino pelo Templo se repete três vezes ao dia — e que o 'Amen, yehê shemêh rabá' do Kadish é ao mesmo tempo consolo e dor para Deus, como um pai saudoso dos filhos. Depois a Guemará analisa as três razões para não entrar em ruínas, mostrando que cada uma é necessária para um caso diferente; a análise continua amanhã com o desmoronamento e os maziquin."
+  },
+  {
+   "id": "halacha",
+   "titulo": "Halachá",
+   "tituloHe": "הלכה",
+   "subtitulo": "Peninei Halachá",
+   "ref": "Peninei Halakhah, Shabbat 1:9",
+   "heRef": "פניני הלכה, שבת א׳:ט׳",
+   "he": [
+    "פתיחה / יסודות האמונה",
+    "במצווה \"זָכוֹר אֶת יוֹם הַשַּׁבָּת לְקַדְּשׁוֹ\" (שמות כ, ז), נצטווינו לזכור את יסודות האמונה. ולכן מצוות השבת היא הרביעית שבעשרת הדברות, שבתחילה נצטווינו להאמין ולדעת את ה', שנאמר (שמות כ, ב): \"אָנֹכִי ה' אֱלוֹהֶיךָ אֲשֶׁר הוֹצֵאתִיךָ מֵאֶרֶץ מִצְרַיִם מִבֵּית עֲבָדִים\". בשנייה נצטווינו שלא לעבוד עבודה זרה, שנאמר: \"לֹא יִהְיֶה לְךָ אֱלֹהִים אֲחֵרִים עַל פָּנָי. לֹא תַעֲשֶׂה לְךָ פֶסֶל וְכָל תְּמוּנָה… לֹא תִשְׁתַּחֲוֶה לָהֶם וְלֹא תָעָבְדֵם…\". בשלישית נצטווינו לכבד את שמו ולא להישבע בשמו לשקר. וברביעית נצטווינו על יום השבת, שהוא היום שמבטא בפועל את יסודות האמונה (רמב\"ן על שמות כ, ז). אמרו בזוהר, שכל כללי האמונה וסודותיה קשורים בשבת (ח\"ב צב, א; ח\"ג צד, ב; רפח, ב).",
+    "שני יסודות אנו זוכרים בשבת. הראשון הוא בריאת העולם, שהשבת היא עדות על הבורא שברא את העולם בשישה ימים ושבת ביום השביעי, ומאז ועד עתה הוא ממשיך להחיות את העולם ולקיימו. היסוד השני הוא שה' הוציא את עמו ממצרים, שאז התגלה שבנוסף לכך שהקב\"ה ברא את העולם ומקיימו, הוא גם משגיח עליו ומנהיגו, מעניש את הרשעים ונותן שכר לצדיקים, ובחר בישראל להיות לו לעם שעל ידו תתגלה השגחתו בעולם.",
+    "אמרו חכמים (מכילתא), שבמצוות \"זָכוֹר אֶת יוֹם הַשַּׁבָּת לְקַדְּשׁוֹ\" – נצטווינו לזכור את השבת גם בכל ימות השבוע, בכך שנתכונן לשבת בהכנת צרכיה. וכן כשהלוויים היו אומרים בבית המקדש שיר של יום, היו אומרים: \"היום יום ראשון בשבת\", \"שני בשבת\" וכך בכל הימים. כלומר אין ימות החול ימים בפני עצמם, אלא הם יונקים את משמעותם וערכם מיום השבת. אכן עובדה היא שבשפה העברית, שהיא לשון הקודש, מונים את כל ימות השבוע כפי יחסם לשבת, ראשון שני וכו', מה שאין כן באנגלית, צרפתית ושפות נוספות, שלכל יום יש שם בפני עצמו, בדרך כלל על פי שמות האלילים הקדומים, ללא שום זיקה לשבת (רמב\"ן על שמות כ, ז).",
+    "את עיקר מצוות זכירת השבת מקיימים בקידוש, שבו אנו מזכירים את תמצית עניינה של השבת. ותקנו חכמים לאומרו על כוס יין וסמוך לסעודה, כדי שזכירת השבת תהיה בשמחה ותענוג, וכפי שנאמר (ישעיהו נח, יג): \"וְקָרָאתָ לַשַּׁבָּת עֹנֶג\" (להלן ו, ג; ו, י).",
+    "ואף שבקידוש אנו מקיימים את עיקר מצוות 'זכור', המצווה היא שיהיה יום השבת כולו מקודש, שנאמר: \"זָכוֹר אֶת יוֹם הַשַּׁבָּת לְקַדְּשׁוֹ\", שתהיה השבת כולה מיועדת לדברים שבקדושה, לעסוק בתורה ולשמוע דברי חכמים (רמב\"ן על שמות כ, ז; להלן ה, א-ה)."
+   ],
+   "fonte": {
+    "he": "Peninei Halakhah, Yeshivat Har Bracha",
+    "heLicenca": "CC-BY-NC",
+    "en": "Peninei Halakhah, English ed. Yeshivat Har Bracha",
+    "enLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "Introdução / Os fundamentos da fé",
+    "No mandamento 'Lembra o dia do Shabat para santificá-lo' (Shemot 20:8), fomos ordenados a lembrar os fundamentos da fé. Por isso o mandamento do Shabat é o quarto dos Dez Mandamentos: no primeiro, fomos ordenados a crer e conhecer o Eterno, como está dito (Shemot 20:2): 'Eu sou o Eterno, teu Deus, que te tirei da terra do Egito, da casa da escravidão.' No segundo, fomos ordenados a não praticar idolatria, como está dito: 'Não terás outros deuses diante de Mim. Não farás para ti imagem esculpida nem figura alguma… não te prostrarás diante deles nem os servirás…' No terceiro, fomos ordenados a honrar o Seu nome e não jurar em falso em Seu nome. E no quarto fomos ordenados sobre o dia do Shabat, que é o dia que expressa na prática os fundamentos da fé (Ramban sobre Shemot 20:8). Diz o Zohar que todos os princípios da fé e os seus segredos estão ligados ao Shabat (II, 92a; III, 94b; 288b).",
+    "Dois fundamentos lembramos no Shabat. O primeiro é a criação do mundo: o Shabat é testemunho do Criador, que criou o mundo em seis dias e descansou no sétimo, e desde então até agora continua a dar vida ao mundo e a mantê-lo. O segundo fundamento é que o Eterno tirou o Seu povo do Egito; então se revelou que, além de o Santo, bendito seja, ter criado o mundo e mantê-lo, Ele também o supervisiona e o conduz, pune os malvados e recompensa os justos, e escolheu Israel para ser o Seu povo, por meio do qual se revelará a Sua providência no mundo.",
+    "Disseram os Sábios (Mechilta) que no mandamento 'Lembra o dia do Shabat para santificá-lo' fomos ordenados a lembrar o Shabat também em todos os dias da semana, preparando-nos para ele com aquilo de que precisa. E também, quando os levitas diziam no Templo o salmo do dia, diziam: 'Hoje é o primeiro dia do Shabat', 'o segundo do Shabat', e assim todos os dias. Ou seja, os dias da semana não são dias por si mesmos, mas tiram o seu sentido e o seu valor do dia do Shabat. De fato, na língua hebraica, que é a língua sagrada, contam-se todos os dias da semana em relação ao Shabat — primeiro, segundo etc. —, ao contrário do inglês, do francês e de outras línguas, em que cada dia tem um nome próprio, em geral segundo os nomes de deuses antigos, sem nenhuma ligação com o Shabat (Ramban sobre Shemot 20:8).",
+    "O principal do mandamento de lembrar o Shabat se cumpre no Kidush, no qual mencionamos a essência do Shabat. E os Sábios instituíram dizê-lo sobre um copo de vinho e junto à refeição, para que a lembrança do Shabat seja com alegria e prazer, como está dito (Yeshayáhu 58:13): 'e chamarás o Shabat de deleite' (adiante 6:3; 6:10).",
+    "E embora no Kidush cumpramos o principal do mandamento 'Zachor', o mandamento é que todo o dia do Shabat seja santificado, como está dito: 'Lembra o dia do Shabat para santificá-lo' — que todo o Shabat seja dedicado a coisas sagradas, a estudar Torá e ouvir as palavras dos sábios (Ramban sobre Shemot 20:8; adiante 5:1-5)."
+   ],
+   "explicacao": "O Zachor tem conteúdo: lembrar a Criação e a saída do Egito, os dois pilares da fé. Isso se cumpre no Kidush, mas também na semana inteira — em hebraico os dias nem têm nome próprio, são 'primeiro', 'segundo'... rumo ao Shabat (como em português, aliás: 'segunda-feira', 'terça-feira')."
+  },
+  {
+   "id": "chumash",
+   "titulo": "Chumash",
+   "tituloHe": "חומש",
+   "subtitulo": "2ª aliyá de Vayechi",
+   "ref": "Genesis 48:10-16",
+   "heRef": "בראשית מ״ח:י׳-ט״ז",
+   "he": [
+    "וְעֵינֵי יִשְׂרָאֵל כָּבְדוּ מִזֹּקֶן לֹא יוּכַל לִרְאוֹת וַיַּגֵּשׁ אֹתָם אֵלָיו וַיִּשַּׁק לָהֶם וַיְחַבֵּק לָהֶם׃",
+    "וַיֹּאמֶר יִשְׂרָאֵל אֶל־יוֹסֵף רְאֹה פָנֶיךָ לֹא פִלָּלְתִּי וְהִנֵּה הֶרְאָה אֹתִי אֱלֹהִים גַּם אֶת־זַרְעֶךָ׃",
+    "וַיּוֹצֵא יוֹסֵף אֹתָם מֵעִם בִּרְכָּיו וַיִּשְׁתַּחוּ לְאַפָּיו אָרְצָה׃",
+    "וַיִּקַּח יוֹסֵף אֶת־שְׁנֵיהֶם אֶת־אֶפְרַיִם בִּימִינוֹ מִשְּׂמֹאל יִשְׂרָאֵל וְאֶת־מְנַשֶּׁה בִשְׂמֹאלוֹ מִימִין יִשְׂרָאֵל וַיַּגֵּשׁ אֵלָיו׃",
+    "וַיִּשְׁלַח יִשְׂרָאֵל אֶת־יְמִינוֹ וַיָּשֶׁת עַל־רֹאשׁ אֶפְרַיִם וְהוּא הַצָּעִיר וְאֶת־שְׂמֹאלוֹ עַל־רֹאשׁ מְנַשֶּׁה שִׂכֵּל אֶת־יָדָיו כִּי מְנַשֶּׁה הַבְּכוֹר׃",
+    "וַיְבָרֶךְ אֶת־יוֹסֵף וַיֹּאמַר הָאֱלֹהִים אֲשֶׁר הִתְהַלְּכוּ אֲבֹתַי לְפָנָיו אַבְרָהָם וְיִצְחָק הָאֱלֹהִים הָרֹעֶה אֹתִי מֵעוֹדִי עַד־הַיּוֹם הַזֶּה׃",
+    "הַמַּלְאָךְ הַגֹּאֵל אֹתִי מִכָּל־רָע יְבָרֵךְ אֶת־הַנְּעָרִים וְיִקָּרֵא בָהֶם שְׁמִי וְשֵׁם אֲבֹתַי אַבְרָהָם וְיִצְחָק וְיִדְגּוּ לָרֹב בְּקֶרֶב הָאָרֶץ׃"
+   ],
+   "fonte": {
+    "he": "Tanach with Nikkud",
+    "heLicenca": "Public Domain",
+    "en": "The Contemporary Torah, Jewish Publication Society, 2006",
+    "enLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "E os olhos de Israel estavam pesados de velhice, não podia ver; e [Yossef] os aproximou dele, e ele os beijou e os abraçou.",
+    "E Israel disse a Yossef: ver o teu rosto eu não esperava, e eis que Deus me fez ver também a tua descendência.",
+    "E Yossef os tirou de junto dos joelhos dele, e prostrou-se com o rosto em terra.",
+    "E Yossef tomou os dois, Efraim com a sua direita, à esquerda de Israel, e Menashé com a sua esquerda, à direita de Israel, e os aproximou dele.",
+    "E Israel estendeu a sua mão direita e a pôs sobre a cabeça de Efraim, que era o mais novo, e a sua esquerda sobre a cabeça de Menashé; cruzou as mãos de propósito, pois Menashé era o primogênito.",
+    "E abençoou Yossef, e disse: o Deus diante de quem andaram os meus pais, Avraham e Yitschak, o Deus que me pastoreia desde que existo até este dia,",
+    "o anjo que me redimiu de todo mal abençoe os meninos, e seja chamado neles o meu nome e o nome dos meus pais, Avraham e Yitschak; e multipliquem-se como peixes em abundância no meio da terra."
+   ],
+   "explicacao": "Segunda-feira: 2ª aliyá de Vayechi. Yaakov, quase cego, abençoa os netos e cruza as mãos para pôr a direita sobre Efraim, o mais novo. O versículo 'Hamalach hagoel oti' ('o anjo que me redimiu') tornou-se a bênção que se diz às crianças e que faz parte do Shemá antes de dormir."
+  }
+ ]
+}

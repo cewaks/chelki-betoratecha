@@ -2,7 +2,7 @@
 
 PWA pessoal de estudo diário (~10 min), no espírito do "ותן חלקנו": um pouco de cada área por dia, em hebraico com tradução e explicação em português.
 
-## Programa do dia (desde 11/12/2026)
+## Programa do dia (desde domingo, 13/12/2026)
 | Bloco | Fonte | Ciclo |
 |---|---|---|
 | Mishná | Mishná Yomit | 2 mishnayot/dia (calendário da Sefaria) |
@@ -11,7 +11,7 @@ PWA pessoal de estudo diário (~10 min), no espírito do "ותן חלקנו": um
 | Chumash | aliyá do dia da parashá | domingo = 1ª … Shabat = 7ª (diáspora) |
 
 As posições das leituras em sequência ficam em `tools/plano.json` (uma entrada por data). Para mudar de livro do Peninei ou de tratado, edite a última entrada ali.
-Até 10/12 o programa era outro (Daf Yomi, Shulchan Aruch, Pirkei Avot); esses dias continuam como estavam.
+O programa começa em 13/12/2026 (constante `INICIO` no index.html); dias anteriores foram removidos e marcações de antes dessa data são apagadas pelo app.
 
 ## Como funciona
 - `conteudo/AAAA-MM-DD.json` — o estudo pronto de cada dia (hebraico + português + explicação).

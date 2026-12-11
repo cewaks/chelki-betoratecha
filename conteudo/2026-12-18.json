@@ -1,0 +1,147 @@
+{
+ "data": "2026-12-18",
+ "parasha": {
+  "en": "Vayigash",
+  "he": "ויגש"
+ },
+ "blocos": [
+  {
+   "id": "mishna",
+   "titulo": "Mishná",
+   "tituloHe": "משנה",
+   "ref": "Mishnah Negaim 10:1-2",
+   "heRef": "משנה נגעים י׳:א׳-ב׳",
+   "he": [
+    "הַנְּתָקִים מִטַּמְּאִין בִּשְׁנֵי שָׁבוּעוֹת, וּבִשְׁנֵי סִימָנִים, בְּשֵׂעָר צָהֹב דַּק וּבְפִשְׂיוֹן. בְּשֵׂעָר צָהֹב דַּק, לָקוּי קָצָר, דִּבְרֵי רַבִּי עֲקִיבָא. רַבִּי יוֹחָנָן בֶּן נוּרִי אוֹמֵר, אֲפִלּוּ אָרֹךְ. אָמַר רַבִּי יוֹחָנָן בֶּן נוּרִי, מַה הַלָּשׁוֹן אוֹמְרִים, דַּק מַקֵּל זֶה, דַּק קָנֶה זֶה, דַּק לָקוּי קָצָר, אוֹ דַק לָקוּי אָרֹךְ. אָמַר לוֹ רַבִּי עֲקִיבָא, עַד שֶׁאָנוּ לְמֵדִים מִן הַקָּנֶה, נִלְמַד מִן הַשֵּׂעָר. דַּק שְׂעָרוֹ שֶׁל פְּלוֹנִי, דַּק לָקוּי קָצָר, לֹא דַק לָקוּי אָרֹךְ:",
+    "שֵׂעָר צָהֹב דַּק מְטַמֵּא מְכֻנָּס, וּמְפֻזָּר, וּמְבֻצָּר, וְשֶׁלֹּא מְבֻצָּר, הָפוּךְ, וְשֶׁלֹּא הָפוּךְ, דִּבְרֵי רַבִּי יְהוּדָה. רַבִּי שִׁמְעוֹן אוֹמֵר, אֵינוֹ מְטַמֵּא אֶלָּא הָפוּךְ. אָמַר רַבִּי שִׁמְעוֹן, וְדִין הוּא, מָה אִם שֵׂעָר לָבָן, שֶׁאֵין שֵׂעָר אַחֵר מַצִּיל מִיָּדוֹ, אֵינוֹ מְטַמֵּא אֶלָּא הָפוּךְ. שֵׂעָר צָהֹב דַּק שֶׁשֵּׂעָר אַחֵר מַצִּיל מִיָּדוֹ, אֵינוֹ דִין שֶׁלֹּא יְטַמֵּא אֶלָּא הָפוּךְ. רַבִּי יְהוּדָה אוֹמֵר, כָּל מָקוֹם שֶׁצָּרִיךְ לוֹמַר הָפוּךְ, אָמַר הָפוּךְ. אֲבָל הַנֶּתֶק שֶׁנֶּאֱמַר בּוֹ (ויקרא יג) וְלֹא הָיָה בוֹ שֵׂעָר צָהֹב, מְטַמֵּא הָפוּךְ וְשֶׁלֹּא הָפוּךְ:"
+   ],
+   "fonte": {
+    "he": "Torat Emet 357",
+    "heLicenca": "CC-BY-NC",
+    "en": "Mishnah Yomit by Dr. Joshua Kulp",
+    "enLicenca": "CC-BY"
+   },
+   "pt": [
+    "As netakim (lesões no couro cabeludo ou na barba) tornam-se impuras em duas semanas [de isolamento] e por dois sinais: pelo pelo amarelo fino e pela expansão. 'Pelo amarelo fino' — atrofiado e curto, palavras de Rabi Akiva. Rabi Yochanan ben Nuri diz: mesmo longo. Disse Rabi Yochanan ben Nuri: como se fala na linguagem comum? 'Fina é esta vara', 'fino é este junco' — fino [significa] atrofiado e curto, ou fino atrofiado e longo? Disse-lhe Rabi Akiva: antes de aprendermos do junco, aprendamos do cabelo: 'fino é o cabelo de Fulano' — fino atrofiado e curto, e não fino atrofiado e longo.",
+    "O pelo amarelo fino torna impuro esteja junto ou espalhado, cercado ou não cercado, tenha vindo depois [da lesão] ou não — palavras de Rabi Yehudá. Rabi Shimon diz: só torna impuro se veio depois. Disse Rabi Shimon: e é uma dedução lógica: se o pelo branco, do qual nenhum outro pelo salva, só torna impuro quando veio depois, o pelo amarelo fino, do qual outro pelo salva, não é lógico que só torne impuro quando veio depois? Rabi Yehudá diz: onde era preciso dizer 'virou' [isto é, que veio depois], [a Torá] disse 'virou'; mas na netek, sobre a qual está dito 'e não havia nela pelo amarelo' (Vayikrá 13:32), torna impuro tenha vindo depois ou não."
+   ],
+   "explicacao": "O capítulo 10 trata do netek, a lesão nas áreas com cabelo (cabeça e barba). Aqui o sinal de impureza não é o pelo branco, mas o pelo amarelo fino, e os Sábios discutem o que é 'fino' a partir do uso da língua. Rabi Akiva e Rabi Yochanan ben Nuri divergem sobre o comprimento; Rabi Yehudá e Rabi Shimon, sobre se o pelo precisa ter surgido depois da lesão."
+  },
+  {
+   "id": "guemara",
+   "titulo": "Guemará",
+   "tituloHe": "גמרא",
+   "ref": "Berakhot 2b:18-3a:6",
+   "heRef": "ברכות ב׳ ב:י״ח-ג׳ א:ו׳",
+   "he": [
+    "שַׁפִּיר קָאָמַר לֵיהּ רַבִּי יְהוּדָה לְרַבִּי מֵאִיר?",
+    "וְרַבִּי מֵאִיר הָכִי קָאָמַר לֵיהּ: מִי סָבְרַתְּ דַּאֲנָא אַבֵּין הַשְּׁמָשׁוֹת דִּידָךְ קָא אָמֵינָא? אֲנָא אַבֵּין הַשְּׁמָשׁוֹת דְּרַבִּי יוֹסֵי קָא אָמֵינָא, דְּאָמַר רַבִּי יוֹסֵי בֵּין הַשְּׁמָשׁוֹת כְּהֶרֶף עַיִן, זֶה — נִכְנָס, וְזֶה — יוֹצֵא, וְאִי אֶפְשָׁר לַעֲמוֹד עָלָיו.",
+    "קַשְׁיָא דְּרַבִּי מֵאִיר אַדְּרַבִּי מֵאִיר! תְּרֵי תַּנָּאֵי אַלִּיבָּא דְּרַבִּי מֵאִיר.",
+    "קַשְׁיָא דְּרַבִּי אֱלִיעֶזֶר אַדְּרַבִּי אֱלִיעֶזֶר!",
+    "תְּרֵי תַּנָּאֵי אַלִּיבָּא דְּרַבִּי אֱלִיעֶזֶר, וְאִיבָּעֵית אֵימָא: רֵישָׁא לָאו רַבִּי אֱלִיעֶזֶר הִיא.",
+    "עַד סוֹף הָאַשְׁמוּרָה.",
+    "מַאי קָסָבַר רַבִּי אֱלִיעֶזֶר? אִי קָסָבַר שָׁלֹשׁ מִשְׁמָרוֹת הָוֵי הַלַּיְלָה, לֵימָא ״עַד אַרְבַּע שָׁעוֹת״. וְאִי קָסָבַר אַרְבַּע מִשְׁמָרוֹת הָוֵי הַלַּיְלָה, לֵימָא ״עַד שָׁלֹשׁ שָׁעוֹת״!",
+    "לְעוֹלָם קָסָבַר שָׁלֹשׁ מִשְׁמָרוֹת הָוֵי הַלַּיְלָה, וְהָא קָמַשְׁמַע לָן: דְּאִיכָּא מִשְׁמָרוֹת בָּרָקִיעַ וְאִיכָּא מִשְׁמָרוֹת בְּאַרְעָא. דְּתַנְיָא, רַבִּי אֱלִיעֶזֶר אוֹמֵר: שָׁלֹשׁ מִשְׁמָרוֹת הָוֵי הַלַּיְלָה, וְעַל כָּל מִשְׁמָר וּמִשְׁמָר יוֹשֵׁב הַקָּדוֹשׁ בָּרוּךְ הוּא וְשׁוֹאֵג כָּאֲרִי, שֶׁנֶּאֱמַר: ״ה׳ מִמָּרוֹם יִשְׁאָג, וּמִמְּעוֹן קָדְשׁוֹ יִתֵּן קוֹלוֹ שָׁאֹג יִשְׁאַג עַל נָוֵהוּ״."
+   ],
+   "fonte": {
+    "he": "William Davidson Edition - Vocalized Aramaic",
+    "heLicenca": "CC-BY-NC",
+    "en": "William Davidson Edition - English",
+    "enLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "Rabi Yehudá falou bem a Rabi Meir [— como Rabi Meir responde]?",
+    "E Rabi Meir lhe disse assim: você pensa que eu falo do seu bein hashemashot (crepúsculo)? Eu falo do bein hashemashot de Rabi Yossé, pois disse Rabi Yossé: o bein hashemashot é como um piscar de olhos — este [a noite] entra e aquele [o dia] sai, e é impossível determiná-lo [isto é, a imersão dos cohanim é logo antes da saída das estrelas].",
+    "Há uma contradição entre [uma opinião de] Rabi Meir e [outra de] Rabi Meir! — São dois tanaim [que transmitem] a opinião de Rabi Meir.",
+    "Há uma contradição entre [uma opinião de] Rabi Eliézer e [outra de] Rabi Eliézer!",
+    "— São dois tanaim [que transmitem] a opinião de Rabi Eliézer. E se quiser, diga: a primeira parte [da mishná] não é de Rabi Eliézer.",
+    "'Até o fim da [primeira] vigília.'",
+    "O que pensa Rabi Eliézer? Se pensa que a noite tem três vigílias, que diga 'até quatro horas'; e se pensa que a noite tem quatro vigílias, que diga 'até três horas'!",
+    "Na verdade, ele pensa que a noite tem três vigílias, e nos ensina isto: que há vigílias no céu e há vigílias na terra. Pois foi ensinado [numa baraita]: Rabi Eliézer diz: a noite tem três vigílias, e em cada vigília o Santo, bendito seja, está sentado e ruge como um leão, como está dito: 'O Eterno ruge do alto, e da Sua santa morada faz ouvir a Sua voz; ruge com força sobre a Sua morada' (Yirmeyáhu 25:30)."
+   ],
+   "explicacao": "Resposta à pergunta de ontem: Rabi Meir segue Rabi Yossé, para quem o crepúsculo dura um piscar de olhos, então a imersão dos cohanim já está praticamente na noite. A Guemará resolve as contradições internas e passa à segunda parte da mishná: por que Rabi Eliézer fala em 'vigílias' em vez de horas? Porque as vigílias da noite correspondem a vigílias no céu, nas quais Deus 'ruge' pela destruição do Templo — e a discussão continua com os sinais que marcam cada vigília."
+  },
+  {
+   "id": "halacha",
+   "titulo": "Halachá",
+   "tituloHe": "הלכה",
+   "subtitulo": "Peninei Halachá",
+   "ref": "Peninei Halakhah, Shabbat 1:6",
+   "heRef": "פניני הלכה, שבת א׳:ו׳",
+   "he": [
+    "פתיחה / ברכה וקדושה",
+    "השבת הוא יום קדושה וברכה, שנאמר (בראשית ב, ג): \"וַיְבָרֶךְ אֱלוֹהִים אֶת יוֹם הַשְּׁבִיעִי וַיְקַדֵּשׁ אֹתוֹ, כִּי בוֹ שָׁבַת מִכָּל מְלַאכְתּוֹ אֲשֶׁר בָּרָא אֱלוֹהִים לַעֲשׂוֹת\". וכן נאמר (שמות כ, י): \"כִּי שֵׁשֶׁת יָמִים עָשָׂה ה' אֶת הַשָּׁמַיִם וְאֶת הָאָרֶץ אֶת הַיָּם וְאֶת כָּל אֲשֶׁר בָּם וַיָּנַח בַּיּוֹם הַשְּׁבִיעִי, עַל כֵּן בֵּרַךְ ה' אֶת יוֹם הַשַּׁבָּת וַיְקַדְּשֵׁהוּ\".",
+    "קדוש שייך למוחלט, למה שמעבר לזמן ולמקום. פירוש המילה 'קדוש' – מובדל ומופרש, שכל מה ששייך למוחלט – מובדל ומופרש מכל הדברים המוגבלים שבעולם. ברכה משמעותה תוספת וריבוי. ככל שיש בדבר יותר קדושה, כך הוא יכול להיות מקור ליותר ברכה. הקדוש מכל הוא ה' בורא העולם, היה הוה ויהיה, שאין סוף לאורו ויכולתו, והוא מקור הברכה לכל ברואי עולם. לכן הוא נקרא \"הקדוש ברוך הוא\", שהוא קדוש (מובדל) והוא ברוך (משפיע ברכה).",
+    "והקדוש ברוך הוא קידש את השבת וברך אותה. קידשה בכך שהבדילה מכל הימים, שבה מתגלה העניין הפנימי של העולם. וברך אותה, שדרכה הוא משפיע ברכה לכל הימים ולכל העולמות. וכפי שאמרו בזוהר: \"כל שישה ימים מתברכים מיום השביעי\" (ח\"ב סג, ב), ועוד אמרו: \"כל הברכות שלמעלה ולמטה תלויות ביום השביעי, משום שמיום ההוא מתברכים כל שישה ימים העליונים\" (שם פח, א).",
+    "דווקא על ידי השביתה ששבת אלוהים מכל מלאכה ביום השביעי, נעשתה השבת מקודשת ופנימית לכל הימים, ודרכה ה' משפיע ברכה לששת הימים ולעולם. וכך ישראל, דווקא על ידי ששובתים מכל מלאכה ביום השביעי, ומתקשרים אל הקודש ומקור הברכה, מבינים את הערך הגדול של כל המלאכות שאדם עושה לצורך ישובו של עולם, וזוכים שהברכה נמשכת אליהם. זהו שאמרו חכמים (משלי י, כב; ירושלמי ברכות ב, ז): \"בִּרְכַּת ה' הִיא תַעֲשִׁיר – זו ברכת שבת\". וכן אמרו (שבת קיט, א) שעל ידי שמכבדים את השבת זוכים להתעשר, כי היא מקור הברכה."
+   ],
+   "fonte": {
+    "he": "Peninei Halakhah, Yeshivat Har Bracha",
+    "heLicenca": "CC-BY-NC",
+    "en": "Peninei Halakhah, English ed. Yeshivat Har Bracha",
+    "enLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "Introdução / Bênção e santidade",
+    "O Shabat é um dia de santidade e bênção, como está dito (Bereshit 2:3): 'E Deus abençoou o sétimo dia e o santificou, porque nele cessou de toda a Sua obra que Deus criou para fazer.' E também está dito (Shemot 20:11): 'Porque em seis dias o Eterno fez os céus e a terra, o mar e tudo o que há neles, e descansou no sétimo dia; por isso o Eterno abençoou o dia do Shabat e o santificou.'",
+    "'Santo' diz respeito ao absoluto, ao que está além do tempo e do espaço. O sentido da palavra 'kadosh' é separado e distinto: tudo o que pertence ao absoluto é separado e distinto de todas as coisas limitadas do mundo. 'Bênção' (berachá) significa acréscimo e multiplicação. Quanto mais santidade há numa coisa, mais ela pode ser fonte de bênção. O mais santo de todos é o Eterno, Criador do mundo, que foi, é e será, cuja luz e poder não têm fim, e Ele é a fonte da bênção para todas as criaturas do mundo. Por isso Ele é chamado 'o Santo, bendito seja' (Hakadosh Baruch Hu): Ele é santo (separado) e bendito (derrama bênção).",
+    "E o Santo, bendito seja, santificou o Shabat e o abençoou. Santificou-o ao separá-lo de todos os dias, pois nele se revela o sentido interior do mundo. E abençoou-o, pois através dele Ele derrama bênção sobre todos os dias e todos os mundos. Como se diz no Zohar: 'Todos os seis dias são abençoados pelo sétimo dia' (II, 63b); e ainda: 'Todas as bênçãos de cima e de baixo dependem do sétimo dia, porque daquele dia são abençoados todos os seis dias superiores' (ibid. 88a).",
+    "Justamente pela cessação de Deus de toda obra no sétimo dia, o Shabat se tornou santificado e interior a todos os dias, e através dele o Eterno derrama bênção sobre os seis dias e sobre o mundo. E assim Israel: justamente ao cessar de toda melachá no sétimo dia e se ligar ao sagrado e à fonte da bênção, compreende o grande valor de todos os trabalhos que a pessoa faz para construir o mundo, e merece que a bênção chegue até ele. É o que disseram os Sábios (Mishlei 10:22; Yerushalmi Berachot 2:7): ''A bênção do Eterno é que enriquece' — esta é a bênção do Shabat.' E disseram também (Shabat 119a) que, por honrar o Shabat, merece-se enriquecer, pois ele é a fonte da bênção."
+   ],
+   "explicacao": "Duas palavras-chave do Shabat: kadosh (separado, ligado ao absoluto) e berachá (acréscimo, fluxo). O ponto central é que a bênção vem justamente da parada: ao cessar a melachá, a pessoa se liga à fonte e passa a ver o valor do próprio trabalho da semana."
+  },
+  {
+   "id": "chumash",
+   "titulo": "Chumash",
+   "tituloHe": "חומש",
+   "subtitulo": "6ª aliyá de Vayigash",
+   "ref": "Genesis 46:28-47:10",
+   "heRef": "בראשית מ״ו:כ״ח-מ״ז:י׳",
+   "he": [
+    "וְאֶת־יְהוּדָה שָׁלַח לְפָנָיו אֶל־יוֹסֵף לְהוֹרֹת לְפָנָיו גֹּשְׁנָה וַיָּבֹאוּ אַרְצָה גֹּשֶׁן׃",
+    "וַיֶּאְסֹר יוֹסֵף מֶרְכַּבְתּוֹ וַיַּעַל לִקְרַאת־יִשְׂרָאֵל אָבִיו גֹּשְׁנָה וַיֵּרָא אֵלָיו וַיִּפֹּל עַל־צַוָּארָיו וַיֵּבְךְּ עַל־צַוָּארָיו עוֹד׃",
+    "וַיֹּאמֶר יִשְׂרָאֵל אֶל־יוֹסֵף אָמוּתָה הַפָּעַם אַחֲרֵי רְאוֹתִי אֶת־פָּנֶיךָ כִּי עוֹדְךָ חָי׃",
+    "וַיֹּאמֶר יוֹסֵף אֶל־אֶחָיו וְאֶל־בֵּית אָבִיו אֶעֱלֶה וְאַגִּידָה לְפַרְעֹה וְאֹמְרָה אֵלָיו אַחַי וּבֵית־אָבִי אֲשֶׁר בְּאֶרֶץ־כְּנַעַן בָּאוּ אֵלָי׃",
+    "וְהָאֲנָשִׁים רֹעֵי צֹאן כִּי־אַנְשֵׁי מִקְנֶה הָיוּ וְצֹאנָם וּבְקָרָם וְכָל־אֲשֶׁר לָהֶם הֵבִיאוּ׃",
+    "וְהָיָה כִּי־יִקְרָא לָכֶם פַּרְעֹה וְאָמַר מַה־מַּעֲשֵׂיכֶם׃",
+    "וַאֲמַרְתֶּם אַנְשֵׁי מִקְנֶה הָיוּ עֲבָדֶיךָ מִנְּעוּרֵינוּ וְעַד־עַתָּה גַּם־אֲנַחְנוּ גַּם־אֲבֹתֵינוּ בַּעֲבוּר תֵּשְׁבוּ בְּאֶרֶץ גֹּשֶׁן כִּי־תוֹעֲבַת מִצְרַיִם כָּל־רֹעֵה צֹאן׃",
+    "וַיָּבֹא יוֹסֵף וַיַּגֵּד לְפַרְעֹה וַיֹּאמֶר אָבִי וְאַחַי וְצֹאנָם וּבְקָרָם וְכָל־אֲשֶׁר לָהֶם בָּאוּ מֵאֶרֶץ כְּנָעַן וְהִנָּם בְּאֶרֶץ גֹּשֶׁן׃",
+    "וּמִקְצֵה אֶחָיו לָקַח חֲמִשָּׁה אֲנָשִׁים וַיַּצִּגֵם לִפְנֵי פַרְעֹה׃",
+    "וַיֹּאמֶר פַּרְעֹה אֶל־אֶחָיו מַה־מַּעֲשֵׂיכֶם וַיֹּאמְרוּ אֶל־פַּרְעֹה רֹעֵה צֹאן עֲבָדֶיךָ גַּם־אֲנַחְנוּ גַּם־אֲבוֹתֵינוּ׃",
+    "וַיֹּאמְרוּ אֶל־פַּרְעֹה לָגוּר בָּאָרֶץ בָּאנוּ כִּי־אֵין מִרְעֶה לַצֹּאן אֲשֶׁר לַעֲבָדֶיךָ כִּי־כָבֵד הָרָעָב בְּאֶרֶץ כְּנָעַן וְעַתָּה יֵשְׁבוּ־נָא עֲבָדֶיךָ בְּאֶרֶץ גֹּשֶׁן׃",
+    "וַיֹּאמֶר פַּרְעֹה אֶל־יוֹסֵף לֵאמֹר אָבִיךָ וְאַחֶיךָ בָּאוּ אֵלֶיךָ׃",
+    "אֶרֶץ מִצְרַיִם לְפָנֶיךָ הִוא בְּמֵיטַב הָאָרֶץ הוֹשֵׁב אֶת־אָבִיךָ וְאֶת־אַחֶיךָ יֵשְׁבוּ בְּאֶרֶץ גֹּשֶׁן וְאִם־יָדַעְתָּ וְיֶשׁ־בָּם אַנְשֵׁי־חַיִל וְשַׂמְתָּם שָׂרֵי מִקְנֶה עַל־אֲשֶׁר־לִי׃",
+    "וַיָּבֵא יוֹסֵף אֶת־יַעֲקֹב אָבִיו וַיַּעֲמִדֵהוּ לִפְנֵי פַרְעֹה וַיְבָרֶךְ יַעֲקֹב אֶת־פַּרְעֹה׃",
+    "וַיֹּאמֶר פַּרְעֹה אֶל־יַעֲקֹב כַּמָּה יְמֵי שְׁנֵי חַיֶּיךָ׃",
+    "וַיֹּאמֶר יַעֲקֹב אֶל־פַּרְעֹה יְמֵי שְׁנֵי מְגוּרַי שְׁלֹשִׁים וּמְאַת שָׁנָה מְעַט וְרָעִים הָיוּ יְמֵי שְׁנֵי חַיַּי וְלֹא הִשִּׂיגוּ אֶת־יְמֵי שְׁנֵי חַיֵּי אֲבֹתַי בִּימֵי מְגוּרֵיהֶם׃",
+    "וַיְבָרֶךְ יַעֲקֹב אֶת־פַּרְעֹה וַיֵּצֵא מִלִּפְנֵי פַרְעֹה׃"
+   ],
+   "fonte": {
+    "he": "Tanach with Nikkud",
+    "heLicenca": "Public Domain",
+    "en": "The Contemporary Torah, Jewish Publication Society, 2006",
+    "enLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "E enviou Yehudá adiante de si a Yossef, para preparar [o caminho] diante dele para Goshen; e chegaram à terra de Goshen.",
+    "E Yossef aprontou a sua carruagem e subiu ao encontro de Israel, seu pai, em Goshen; e apareceu diante dele, e se lançou ao seu pescoço, e chorou longamente sobre o seu pescoço.",
+    "E Israel disse a Yossef: agora posso morrer, depois de ter visto o teu rosto, pois ainda vives.",
+    "E Yossef disse aos seus irmãos e à casa de seu pai: subirei e contarei ao Faraó, e lhe direi: meus irmãos e a casa de meu pai, que estavam na terra de Canaã, vieram a mim.",
+    "E os homens são pastores de ovelhas, pois sempre foram criadores de gado; e trouxeram as suas ovelhas, os seus bois e tudo o que têm.",
+    "E quando o Faraó vos chamar e disser: qual é a vossa ocupação?",
+    "Direis: os teus servos são criadores de gado desde a nossa juventude até agora, tanto nós como os nossos pais — para que habiteis na terra de Goshen; pois todo pastor de ovelhas é abominação para os egípcios.",
+    "E Yossef veio e contou ao Faraó, e disse: meu pai e meus irmãos, com as suas ovelhas, os seus bois e tudo o que têm, vieram da terra de Canaã, e eis que estão na terra de Goshen.",
+    "E dentre os seus irmãos tomou cinco homens e os apresentou ao Faraó.",
+    "E o Faraó disse aos irmãos dele: qual é a vossa ocupação? E disseram ao Faraó: os teus servos são pastores de ovelhas, tanto nós como os nossos pais.",
+    "E disseram ao Faraó: viemos para morar temporariamente nesta terra, pois não há pasto para as ovelhas dos teus servos, porque a fome é pesada na terra de Canaã; e agora, que os teus servos habitem, por favor, na terra de Goshen.",
+    "E o Faraó disse a Yossef: teu pai e teus irmãos vieram a ti.",
+    "A terra do Egito está diante de ti: no melhor da terra faze habitar teu pai e teus irmãos; que habitem na terra de Goshen. E se sabes que há entre eles homens capazes, põe-nos como chefes do gado que é meu.",
+    "E Yossef trouxe Yaakov, seu pai, e o apresentou ao Faraó; e Yaakov abençoou o Faraó.",
+    "E o Faraó disse a Yaakov: quantos são os dias dos anos da tua vida?",
+    "E Yaakov disse ao Faraó: os dias dos anos das minhas peregrinações são cento e trinta anos; poucos e maus foram os dias dos anos da minha vida, e não alcançaram os dias dos anos da vida dos meus pais nos dias das suas peregrinações.",
+    "E Yaakov abençoou o Faraó e saiu da presença do Faraó."
+   ],
+   "explicacao": "Sexta-feira: 6ª aliyá de Vayiguash. Depois de 22 anos, Yaakov e Yossef se reencontram em Goshen. Yossef orienta os irmãos a se apresentarem como pastores, para que a família fique separada em Goshen, longe do centro egípcio. Diante do Faraó, Yaakov resume a vida como 'peregrinação' de anos 'poucos e maus' — e mesmo assim é ele quem abençoa o rei."
+  }
+ ]
+}

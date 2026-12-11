@@ -1,6 +1,6 @@
 {
  "dias": {
-  "2026-12-11": {
+  "2026-12-13": {
    "guemara": "Berakhot 2a:1-8",
    "guemaraProximo": {
     "amud": "Berakhot 2a",
@@ -12,7 +12,7 @@
     "sec": 1
    }
   },
-  "2026-12-12": {
+  "2026-12-14": {
    "guemara": "Berakhot 2a:9-2b:1",
    "guemaraProximo": {
     "amud": "Berakhot 2b",
@@ -24,7 +24,7 @@
     "sec": 2
    }
   },
-  "2026-12-13": {
+  "2026-12-15": {
    "guemara": "Berakhot 2b:2-7",
    "guemaraProximo": {
     "amud": "Berakhot 2b",
@@ -36,7 +36,7 @@
     "sec": 3
    }
   },
-  "2026-12-14": {
+  "2026-12-16": {
    "guemara": "Berakhot 2b:8-12",
    "guemaraProximo": {
     "amud": "Berakhot 2b",
@@ -46,6 +46,66 @@
     "livro": "Peninei Halakhah, Shabbat",
     "cap": 1,
     "sec": 4
+   }
+  },
+  "2026-12-17": {
+   "guemara": "Berakhot 2b:13-17",
+   "guemaraProximo": {
+    "amud": "Berakhot 2b",
+    "seg": 18
+   },
+   "halacha": {
+    "livro": "Peninei Halakhah, Shabbat",
+    "cap": 1,
+    "sec": 5
+   }
+  },
+  "2026-12-18": {
+   "guemara": "Berakhot 2b:18-3a:6",
+   "guemaraProximo": {
+    "amud": "Berakhot 3a",
+    "seg": 7
+   },
+   "halacha": {
+    "livro": "Peninei Halakhah, Shabbat",
+    "cap": 1,
+    "sec": 6
+   }
+  },
+  "2026-12-19": {
+   "guemara": "Berakhot 3a:7-11",
+   "guemaraProximo": {
+    "amud": "Berakhot 3a",
+    "seg": 12
+   },
+   "halacha": {
+    "livro": "Peninei Halakhah, Shabbat",
+    "cap": 1,
+    "sec": 7
+   }
+  },
+  "2026-12-20": {
+   "guemara": "Berakhot 3a:12-13",
+   "guemaraProximo": {
+    "amud": "Berakhot 3a",
+    "seg": 14
+   },
+   "halacha": {
+    "livro": "Peninei Halakhah, Shabbat",
+    "cap": 1,
+    "sec": 8
+   }
+  },
+  "2026-12-21": {
+   "guemara": "Berakhot 3a:14-3b:3",
+   "guemaraProximo": {
+    "amud": "Berakhot 3b",
+    "seg": 4
+   },
+   "halacha": {
+    "livro": "Peninei Halakhah, Shabbat",
+    "cap": 1,
+    "sec": 9
    }
   }
  }

@@ -1,0 +1,167 @@
+{
+ "data": "2026-12-17",
+ "parasha": {
+  "en": "Vayigash",
+  "he": "ויגש"
+ },
+ "blocos": [
+  {
+   "id": "mishna",
+   "titulo": "Mishná",
+   "tituloHe": "משנה",
+   "ref": "Mishnah Negaim 9:2-3",
+   "heRef": "משנה נגעים ט׳:ב׳-ג׳",
+   "he": [
+    "הַשְּׁחִין וְהַמִּכְוָה אֵין מִצְטָרְפִין זֶה עִם זֶה, וְאֵין פּוֹשִׂין מִזֶּה לָזֶה, וְאֵין פּוֹשִׂין לְעוֹר הַבָּשָׂר, וְלֹא עוֹר הַבָּשָׂר פּוֹשֶׂה לְתוֹכָן. הָיוּ מוֹרְדִין, טְהוֹרִין. עָשׂוּ קְרוּם כִּקְלִפַּת הַשּׁוּם, זוֹ הִיא צָרֶבֶת הַשְּׁחִין הָאֲמוּרָה בַתּוֹרָה. חָזְרוּ וְחָיוּ, אַף עַל פִּי שֶׁמְּקוֹמָן צַלֶּקֶת, נִדּוֹנִין כְּעוֹר הַבָּשָׂר:",
+    "שָׁאֲלוּ אֶת רַבִּי אֱלִיעֶזֶר, מִי שֶׁעָלְתָה לְתוֹךְ יָדוֹ בַּהֶרֶת כַּסֶּלַע וּמְקוֹמָהּ צָרֶבֶת שְׁחִין. אָמַר לָהֶם, יַסְגִּיר. אָמְרוּ לוֹ, לָמָּה, לְגַדֵּל שֵׂעָר לָבָן אֵינָהּ רְאוּיָה, וּלְפִשְׂיוֹן אֵינָהּ פּוֹשָׂה, וּלְמִחְיָה אֵינָהּ מִטַּמָּא. אָמַר לָהֶן, שֶׁמָּא תִכְנֹס וְתִפְשֶׂה. אָמְרוּ לוֹ, וַהֲלֹא מְקוֹמָהּ כַּגְּרִיס. אָמַר לָהֶן, לֹא שָׁמַעְתִּי. אָמַר לוֹ רַבִּי יְהוּדָה בֶן בְּתֵירָא, אֲלַמֵּד בּוֹ. אָמַר לוֹ, אִם לְקַיֵּם דִּבְרֵי חֲכָמִים, הֵין. אָמַר לוֹ, שֶׁמָּא יִוָּלֵד לוֹ שְׁחִין אַחֵר חוּצָה לוֹ וְיִפְשֶׂה לְתוֹכוֹ. אָמַר לוֹ, חָכָם גָּדוֹל אַתָּה שֶׁקִּיַּמְתָּ דִּבְרֵי חֲכָמִים:"
+   ],
+   "fonte": {
+    "he": "Torat Emet 357",
+    "heLicenca": "CC-BY-NC",
+    "en": "Mishnah Yomit by Dr. Joshua Kulp",
+    "enLicenca": "CC-BY"
+   },
+   "pt": [
+    "O furúnculo e a queimadura não se somam um com o outro, não se espalham de um para o outro, não se espalham para a pele normal, nem a pele normal se espalha para dentro deles. Se estavam inflamados [com pus], são puros. Se formaram uma película como a casca do alho, essa é a 'cicatriz do furúnculo' mencionada na Torá. Se voltaram a sarar, mesmo que no lugar fique uma marca, são julgados como pele normal.",
+    "Perguntaram a Rabi Eliézer: [qual a regra de] quem teve na palma da mão uma mancha branca do tamanho de um sela, e o lugar dela é a cicatriz de um furúnculo? Disse-lhes: deve ser isolado. Disseram-lhe: por quê? Para fazer crescer pelo branco ela não é apta; espalhar-se, ela não se espalha; e pela carne viva ela não se torna impura. Disse-lhes: talvez ela encolha e [depois] se espalhe. Disseram-lhe: mas o lugar dela é [só] do tamanho de uma grís! Disse-lhes: não ouvi [a resposta]. Disse-lhe Rabi Yehudá ben Betera: posso ensinar algo a respeito? Respondeu-lhe: se for para confirmar as palavras dos Sábios, sim. Disse-lhe: talvez surja outro furúnculo fora dela e se espalhe para dentro dela. Disse-lhe: você é um grande sábio, pois confirmou as palavras dos Sábios."
+   ],
+   "explicacao": "A lesão sobre furúnculo ou queimadura é um 'mundo à parte': não se junta com outras lesões nem com a pele normal. Na segunda mishná, Rabi Eliézer mantém uma regra recebida sem saber explicá-la, e diz com simplicidade 'não ouvi'; quando Rabi Yehudá ben Betera encontra a razão, ele o elogia por sustentar a tradição dos Sábios."
+  },
+  {
+   "id": "guemara",
+   "titulo": "Guemará",
+   "tituloHe": "גמרא",
+   "ref": "Berakhot 2b:13-17",
+   "heRef": "ברכות ב׳ ב:י״ג-י״ז",
+   "he": [
+    "וְעָנִי וְכֹהֵן חַד שִׁעוּרָא הוּא? וּרְמִינְהוּ: מֵאֵימָתַי מַתְחִילִין לִקְרוֹת שְׁמַע בָּעֲרָבִין — מִשָּׁעָה שֶׁקָּדַשׁ הַיּוֹם בְּעַרְבֵי שַׁבָּתוֹת, דִּבְרֵי רַבִּי אֱלִיעֶזֶר. רַבִּי יְהוֹשֻׁעַ אוֹמֵר: מִשָּׁעָה שֶׁהַכֹּהֲנִים מְטוֹהָרִים לֶאֱכוֹל בִּתְרוּמָתָן. רַבִּי מֵאִיר אוֹמֵר, מִשָּׁעָה שֶׁהַכֹּהֲנִים טוֹבְלִין לֶאֱכוֹל בִּתְרוּמָתָן. אָמַר לוֹ רַבִּי יְהוּדָה: וַהֲלֹא כֹּהֲנִים מִבְּעוֹד יוֹם הֵם טוֹבְלִים? רַבִּי חֲנִינָא אוֹמֵר מִשָּׁעָה שֶׁעָנִי נִכְנָס לֶאֱכוֹל פִּתּוֹ בְּמֶלַח. רַבִּי אַחַאי וְאָמְרִי לַהּ רַבִּי אַחָא אוֹמֵר: מִשָּׁעָה שֶׁרוֹב בְּנֵי אָדָם נִכְנָסִין לְהָסֵב.",
+    "וְאִי אָמְרַתְּ עָנִי וְכֹהֵן חַד שִׁעוּרָא הוּא, רַבִּי חֲנִינָא הַיְינוּ רַבִּי יְהוֹשֻׁעַ!",
+    "אֶלָּא לָאו שְׁמַע מִינַּהּ שִׁעוּרָא דְּעָנִי לְחוּד וְשִׁעוּרָא דְּכֹהֵן לְחוּד, שְׁמַע מִינַּהּ.",
+    "הֵי מִינַּיְיהוּ מְאוּחָר? מִסְתַּבְּרָא דְּעָנִי מְאוּחָר דְּאִי אָמְרַתְּ דְּעָנִי מוּקְדָּם רַבִּי חֲנִינָא הַיְינוּ רַבִּי אֱלִיעֶזֶר. אֶלָּא לָאו שְׁמַע מִינַּהּ דְּעָנִי מְאוּחָר. שְׁמַע מִינַּהּ.",
+    "אָמַר מָר. אֲמַר לֵיהּ רַבִּי יְהוּדָה: וַהֲלֹא כֹּהֲנִים מִבְּעוֹד יוֹם הֵם טוֹבְלִים!"
+   ],
+   "fonte": {
+    "he": "William Davidson Edition - Vocalized Aramaic",
+    "heLicenca": "CC-BY-NC",
+    "en": "William Davidson Edition - English",
+    "enLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "E o pobre e o cohen são uma mesma medida? Contraponha-se: a partir de quando se começa a recitar o Shemá à noite? A partir da hora em que o dia se santifica nas vésperas de Shabat — palavras de Rabi Eliézer. Rabi Yehoshua diz: a partir da hora em que os cohanim estão purificados para comer a sua terumá. Rabi Meir diz: a partir da hora em que os cohanim fazem a imersão para comer a sua terumá. Disse-lhe Rabi Yehudá: mas os cohanim não fazem a imersão ainda de dia? Rabi Chaniná diz: a partir da hora em que o pobre entra para comer o seu pão com sal. Rabi Achai — e há quem diga Rabi Achá — diz: a partir da hora em que a maioria das pessoas entra para se reclinar [à refeição].",
+    "E se você disser que o pobre e o cohen são uma mesma medida, [então] Rabi Chaniná é o mesmo que Rabi Yehoshua!",
+    "Então não se conclui daqui que a medida do pobre é uma e a medida do cohen é outra? Conclua-se.",
+    "Qual delas é mais tarde? É razoável que a do pobre seja mais tarde, pois se você disser que a do pobre é mais cedo, Rabi Chaniná seria o mesmo que Rabi Eliézer. Então não se conclui daqui que a do pobre é mais tarde? Conclua-se.",
+    "Disse o Mestre [na baraita]: 'Disse-lhe Rabi Yehudá: mas os cohanim não fazem a imersão ainda de dia?!'"
+   ],
+   "explicacao": "Ontem a Guemará tentou concluir que o pobre e o cohen têm o mesmo horário; hoje uma baraita com cinco opiniões mostra que são horários diferentes, e que o jantar do pobre vem depois da saída das estrelas. O trecho termina retomando a objeção de Rabi Yehudá a Rabi Meir — os cohanim se banham antes do pôr do sol, então como esse pode ser o horário do Shemá da noite? Amanhã a Guemará responde com a definição de 'bein hashemashot' (crepúsculo) de Rabi Yossé."
+  },
+  {
+   "id": "halacha",
+   "titulo": "Halachá",
+   "tituloHe": "הלכה",
+   "subtitulo": "Peninei Halachá",
+   "ref": "Peninei Halakhah, Shabbat 1:5",
+   "heRef": "פניני הלכה, שבת א׳:ה׳",
+   "he": [
+    "פתיחה / ששת הימים ושבת",
+    "ששת ימי החול ושבת קשורים זה בזה, שכשם שיש באדם גוף ונשמה, כך לשבוע יש גוף ונשמה. ימי החול הם הגוף והשבת היא הנשמה. וכשם שהאדם השלם הוא אדם שנשמתו וגופו פועלים יחד בהרמוניה, כאשר הגוף מקבל השראה רוחנית מהנשמה, ונותן לנשמה יכולת לבוא לידי ביטוי. כך השבוע השלם הוא שבוע שבו השבת וימי החול קשורים זה בזה. בימי החול מכינים את כל צרכי השבת ומגשימים את הרעיונות של השבת, ואילו מהשבת שואבים כוחות רוחניים למשך ימי החול.",
+    "מצד אחד אנו מתייחסים אל השבת כסיום השבוע, שבכל ימי החול אנו מתכוננים לקראת השיא שהוא שבת, והשבת נותנת משמעות ומרוממת את המעשים שנעשו בששת ימי החול. ומצד שני השבת היא גם השורש וההתחלה של השבוע הבא, ומשבת אנו שואבים כוחות רוחניים למשך כל השבוע הבא, כדי שנוכל להגשים בתוך עולם המעשה את הערכים הרוחניים שקלטנו בשבת. וכך חייו של היהודי אינם רצף אחיד שהולך ונשׁחק, הולך ומאבד גובה, אלא להיפך, התעלות מתמדת.",
+    "בבריאת העולם ששת הימים קדמו לשבת, ואילו אצל אדם הראשון, שנברא ביום השישי, השבת קדמה לששת הימים הבאים. וזה השורש לשתי הבחינות (עי' שבת סט, ב).",
+    "עוד מצינו בדברי חכמים מבט נוסף ליחס שבין השבת לימות החול, שהשבת נמצאת באמצע, בין שלושת הימים שלפניה לשלושת הימים שלאחריה. שהימים רביעי, חמישי ושישי הם הימים שלפני השבת, שבהם אנו מתכוננים לשבת. וימי ראשון, שני ושלישי הם הימים שלאחר השבת, שבהם עדיין נמשכת השפעת השבת הקודמת (פסחים קו, א, ועי' להלן ב, י-יא; ה, ט; ח, ז).",
+    "כיוון שיש קשר בין השבת לימי המעשה, ממילא ברור שככל שאדם עושה במשך ימי החול מעשים חשובים יותר, כך יזכה להתעלות יותר בשבת, שהשבת היא הפנימיות של השבוע. וככל שיתעלה יותר בשבת, כך יוכל להמשיך יותר משמעות וקדושה לימי החול שלאחר השבת.",
+    "ביאר המהר\"ל (תפארת ישראל פרק מ), שרעיון השבת רמוז במספר הימים, שכל דבר גשמי יש לו שישה צדדים, מעלה ומטה וארבעה צדדים כנגד רוחות העולם, והמספר השביעי מבטא את הפנימיות שלו. כך העולם הגשמי נברא בשישה ימים, וביום השביעי נבראה השבת שהיא פנימיותו המקודשת."
+   ],
+   "fonte": {
+    "he": "Peninei Halakhah, Yeshivat Har Bracha",
+    "heLicenca": "CC-BY-NC",
+    "en": "Peninei Halakhah, English ed. Yeshivat Har Bracha",
+    "enLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "Introdução / Os seis dias e o Shabat",
+    "Os seis dias da semana e o Shabat estão ligados um ao outro: assim como o ser humano tem corpo e alma, também a semana tem corpo e alma. Os dias da semana são o corpo, e o Shabat é a alma. E assim como o ser humano completo é aquele cuja alma e corpo agem juntos em harmonia — o corpo recebendo inspiração espiritual da alma e dando à alma a possibilidade de se expressar —, assim a semana completa é aquela em que o Shabat e os dias da semana estão ligados entre si. Nos dias da semana preparamos tudo o que o Shabat precisa e realizamos as ideias do Shabat; e do Shabat tiramos forças espirituais para os dias da semana.",
+    "Por um lado, vemos o Shabat como o fim da semana: em todos os dias da semana nos preparamos para o ápice, que é o Shabat, e o Shabat dá sentido e eleva as ações feitas nos seis dias. Por outro lado, o Shabat é também a raiz e o começo da semana seguinte: dele tiramos forças espirituais para toda a semana que vem, para podermos realizar no mundo da ação os valores espirituais que captamos no Shabat. Assim, a vida do judeu não é uma sequência uniforme que vai se desgastando e perdendo altura, mas ao contrário — uma elevação constante.",
+    "Na criação do mundo, os seis dias precederam o Shabat; já para Adam, o primeiro homem, que foi criado no sexto dia, o Shabat precedeu os seis dias seguintes. Essa é a raiz dos dois aspectos (veja Shabat 69b).",
+    "Encontramos ainda nas palavras dos Sábios outro olhar sobre a relação entre o Shabat e os dias da semana: o Shabat fica no meio, entre os três dias antes dele e os três dias depois dele. Quarta, quinta e sexta são os dias antes do Shabat, em que nos preparamos para ele; e domingo, segunda e terça são os dias depois do Shabat, em que ainda continua a influência do Shabat que passou (Pessachim 106a; e veja adiante 2:10-11; 5:9; 8:7).",
+    "Como há ligação entre o Shabat e os dias de trabalho, é claro que, quanto mais a pessoa faz ações importantes durante a semana, mais ela se elevará no Shabat, pois o Shabat é a interioridade da semana. E quanto mais se elevar no Shabat, mais poderá levar sentido e santidade aos dias da semana que vêm depois.",
+    "O Maharal explicou (Tiferet Israel, cap. 40) que a ideia do Shabat está aludida no número dos dias: todo objeto físico tem seis lados — cima, baixo e quatro lados correspondentes aos pontos cardeais —, e o número sete expressa a sua interioridade. Assim, o mundo físico foi criado em seis dias, e no sétimo dia foi criado o Shabat, que é a sua interioridade santificada."
+   ],
+   "explicacao": "O Shabat é a alma da semana: ao mesmo tempo ponto de chegada dos seis dias e fonte de força para os seguintes. Daí a regra prática, citada da Guemará em Pessachim, de que o Havdalá pode ser feito até terça-feira — os três primeiros dias ainda 'pertencem' ao Shabat que passou, e de quarta em diante já são preparação para o próximo."
+  },
+  {
+   "id": "chumash",
+   "titulo": "Chumash",
+   "tituloHe": "חומש",
+   "subtitulo": "5ª aliyá de Vayigash",
+   "ref": "Genesis 45:28-46:27",
+   "heRef": "בראשית מ״ה:כ״ח-מ״ו:כ״ז",
+   "he": [
+    "וַיֹּאמֶר יִשְׂרָאֵל רַב עוֹד־יוֹסֵף בְּנִי חָי אֵלְכָה וְאֶרְאֶנּוּ בְּטֶרֶם אָמוּת׃",
+    "וַיִּסַּע יִשְׂרָאֵל וְכָל־אֲשֶׁר־לוֹ וַיָּבֹא בְּאֵרָה שָּׁבַע וַיִּזְבַּח זְבָחִים לֵאלֹהֵי אָבִיו יִצְחָק׃",
+    "וַיֹּאמֶר אֱלֹהִים לְיִשְׂרָאֵל בְּמַרְאֹת הַלַּיְלָה וַיֹּאמֶר יַעֲקֹב יַעֲקֹב וַיֹּאמֶר הִנֵּנִי׃",
+    "וַיֹּאמֶר אָנֹכִי הָאֵל אֱלֹהֵי אָבִיךָ אַל־תִּירָא מֵרְדָה מִצְרַיְמָה כִּי־לְגוֹי גָּדוֹל אֲשִׂימְךָ שָׁם׃",
+    "אָנֹכִי אֵרֵד עִמְּךָ מִצְרַיְמָה וְאָנֹכִי אַעַלְךָ גַם־עָלֹה וְיוֹסֵף יָשִׁית יָדוֹ עַל־עֵינֶיךָ׃",
+    "וַיָּקָם יַעֲקֹב מִבְּאֵר שָׁבַע וַיִּשְׂאוּ בְנֵי־יִשְׂרָאֵל אֶת־יַעֲקֹב אֲבִיהֶם וְאֶת־טַפָּם וְאֶת־נְשֵׁיהֶם בָּעֲגָלוֹת אֲשֶׁר־שָׁלַח פַּרְעֹה לָשֵׂאת אֹתוֹ׃",
+    "וַיִּקְחוּ אֶת־מִקְנֵיהֶם וְאֶת־רְכוּשָׁם אֲשֶׁר רָכְשׁוּ בְּאֶרֶץ כְּנַעַן וַיָּבֹאוּ מִצְרָיְמָה יַעֲקֹב וְכָל־זַרְעוֹ אִתּוֹ׃",
+    "בָּנָיו וּבְנֵי בָנָיו אִתּוֹ בְּנֹתָיו וּבְנוֹת בָּנָיו וְכָל־זַרְעוֹ הֵבִיא אִתּוֹ מִצְרָיְמָה׃",
+    "וְאֵלֶּה שְׁמוֹת בְּנֵי־יִשְׂרָאֵל הַבָּאִים מִצְרַיְמָה יַעֲקֹב וּבָנָיו בְּכֹר יַעֲקֹב רְאוּבֵן׃",
+    "וּבְנֵי רְאוּבֵן חֲנוֹךְ וּפַלּוּא וְחֶצְרוֹן וְכַרְמִי׃",
+    "וּבְנֵי שִׁמְעוֹן יְמוּאֵל וְיָמִין וְאֹהַד וְיָכִין וְצֹחַר וְשָׁאוּל בֶּן־הַכְּנַעֲנִית׃",
+    "וּבְנֵי לֵוִי גֵּרְשׁוֹן קְהָת וּמְרָרִי׃",
+    "וּבְנֵי יְהוּדָה עֵר וְאוֹנָן וְשֵׁלָה וָפֶרֶץ וָזָרַח וַיָּמָת עֵר וְאוֹנָן בְּאֶרֶץ כְּנַעַן וַיִּהְיוּ בְנֵי־פֶרֶץ חֶצְרוֹן וְחָמוּל׃",
+    "וּבְנֵי יִשָׂשכָר תּוֹלָע וּפֻוָּה וְיוֹב וְשִׁמְרוֹן׃",
+    "וּבְנֵי זְבוּלֻן סֶרֶד וְאֵלוֹן וְיַחְלְאֵל׃",
+    "אֵלֶּה בְּנֵי לֵאָה אֲשֶׁר יָלְדָה לְיַעֲקֹב בְּפַדַּן אֲרָם וְאֵת דִּינָה בִתּוֹ כָּל־נֶפֶשׁ בָּנָיו וּבְנוֹתָיו שְׁלֹשִׁים וְשָׁלֹשׁ׃",
+    "וּבְנֵי גָד צִפְיוֹן וְחַגִּי שׁוּנִי וְאֶצְבֹּן עֵרִי וַאֲרוֹדִי וְאַרְאֵלִי׃",
+    "וּבְנֵי אָשֵׁר יִמְנָה וְיִשְׁוָה וְיִשְׁוִי וּבְרִיעָה וְשֶׂרַח אֲחֹתָם וּבְנֵי בְרִיעָה חֶבֶר וּמַלְכִּיאֵל׃",
+    "אֵלֶּה בְּנֵי זִלְפָּה אֲשֶׁר־נָתַן לָבָן לְלֵאָה בִתּוֹ וַתֵּלֶד אֶת־אֵלֶּה לְיַעֲקֹב שֵׁשׁ עֶשְׂרֵה נָפֶשׁ׃",
+    "בְּנֵי רָחֵל אֵשֶׁת יַעֲקֹב יוֹסֵף וּבִנְיָמִן׃",
+    "וַיִּוָּלֵד לְיוֹסֵף בְּאֶרֶץ מִצְרַיִם אֲשֶׁר יָלְדָה־לּוֹ אָסְנַת בַּת־פּוֹטִי פֶרַע כֹּהֵן אֹן אֶת־מְנַשֶּׁה וְאֶת־אֶפְרָיִם׃",
+    "וּבְנֵי בִנְיָמִן בֶּלַע וָבֶכֶר וְאַשְׁבֵּל גֵּרָא וְנַעֲמָן אֵחִי וָרֹאשׁ מֻפִּים וְחֻפִּים וָאָרְדְּ׃",
+    "אֵלֶּה בְּנֵי רָחֵל אֲשֶׁר יֻלַּד לְיַעֲקֹב כָּל־נֶפֶשׁ אַרְבָּעָה עָשָׂר׃",
+    "וּבְנֵי־דָן חֻשִׁים׃",
+    "וּבְנֵי נַפְתָּלִי יַחְצְאֵל וְגוּנִי וְיֵצֶר וְשִׁלֵּם׃",
+    "אֵלֶּה בְּנֵי בִלְהָה אֲשֶׁר־נָתַן לָבָן לְרָחֵל בִּתּוֹ וַתֵּלֶד אֶת־אֵלֶּה לְיַעֲקֹב כָּל־נֶפֶשׁ שִׁבְעָה׃",
+    "כָּל־הַנֶּפֶשׁ הַבָּאָה לְיַעֲקֹב מִצְרַיְמָה יֹצְאֵי יְרֵכוֹ מִלְּבַד נְשֵׁי בְנֵי־יַעֲקֹב כָּל־נֶפֶשׁ שִׁשִּׁים וָשֵׁשׁ׃",
+    "וּבְנֵי יוֹסֵף אֲשֶׁר־יֻלַּד־לוֹ בְמִצְרַיִם נֶפֶשׁ שְׁנָיִם כָּל־הַנֶּפֶשׁ לְבֵית־יַעֲקֹב הַבָּאָה מִצְרַיְמָה שִׁבְעִים׃"
+   ],
+   "fonte": {
+    "he": "Tanach with Nikkud",
+    "heLicenca": "Public Domain",
+    "en": "The Contemporary Torah, Jewish Publication Society, 2006",
+    "enLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "E Israel disse: basta! Yossef, meu filho, ainda vive; irei e o verei antes de morrer.",
+    "E Israel partiu com tudo o que era seu, e chegou a Beer-Sheva, e ofereceu sacrifícios ao Deus de seu pai Yitschak.",
+    "E Deus falou a Israel em visões da noite, e disse: Yaakov, Yaakov! E ele disse: eis-me aqui.",
+    "E disse: Eu sou o Deus, o Deus de teu pai; não temas descer ao Egito, pois ali farei de ti uma grande nação.",
+    "Eu descerei contigo ao Egito, e Eu também certamente te farei subir; e Yossef porá a mão sobre os teus olhos.",
+    "E Yaakov se levantou de Beer-Sheva; e os filhos de Israel levaram Yaakov, seu pai, as suas crianças e as suas mulheres nas carroças que o Faraó enviara para carregá-lo.",
+    "E tomaram o seu gado e os bens que haviam adquirido na terra de Canaã, e vieram ao Egito — Yaakov e toda a sua descendência com ele.",
+    "Os seus filhos e os filhos dos seus filhos com ele, as suas filhas e as filhas dos seus filhos — toda a sua descendência ele trouxe consigo ao Egito.",
+    "E estes são os nomes dos filhos de Israel que vieram ao Egito, Yaakov e os seus filhos: o primogênito de Yaakov, Reuven.",
+    "E os filhos de Reuven: Chanoch, Palu, Chetsron e Carmi.",
+    "E os filhos de Shimon: Yemuel, Yamin, Ohad, Yachin, Tsochar e Shaul, filho da cananeia.",
+    "E os filhos de Levi: Guershon, Kehat e Merari.",
+    "E os filhos de Yehudá: Er, Onan, Shelá, Perets e Zerach — mas Er e Onan morreram na terra de Canaã; e os filhos de Perets foram Chetsron e Chamul.",
+    "E os filhos de Yissachar: Tolá, Puvá, Yov e Shimron.",
+    "E os filhos de Zevulun: Sered, Elon e Yachleel.",
+    "Estes são os filhos de Leá, que ela deu à luz a Yaakov em Padan-Aram, e também Diná, sua filha; todas as almas dos seus filhos e filhas: trinta e três.",
+    "E os filhos de Gad: Tsifion, Chaguí, Shuni, Etsbon, Eri, Arodi e Areli.",
+    "E os filhos de Asher: Yimná, Yishvá, Yishvi e Beriá, e Sêrach, irmã deles; e os filhos de Beriá: Chever e Malkiel.",
+    "Estes são os filhos de Zilpá, que Lavan deu a Leá, sua filha; e ela deu estes à luz a Yaakov: dezesseis almas.",
+    "Os filhos de Rachel, mulher de Yaakov: Yossef e Biniamin.",
+    "E nasceram a Yossef, na terra do Egito, os que lhe deu à luz Assenat, filha de Poti-Fera, sacerdote de On: Menashé e Efraim.",
+    "E os filhos de Biniamin: Bela, Becher, Ashbel, Guerá, Naaman, Echi, Rosh, Mupim, Chupim e Ard.",
+    "Estes são os filhos de Rachel, que nasceram a Yaakov; todas as almas: catorze.",
+    "E os filhos de Dan: Chushim.",
+    "E os filhos de Naftali: Yachtseel, Guni, Yetser e Shilem.",
+    "Estes são os filhos de Bilhá, que Lavan deu a Rachel, sua filha; e ela deu estes à luz a Yaakov; todas as almas: sete.",
+    "Todas as almas que vieram com Yaakov ao Egito, saídas da sua coxa [isto é, seus descendentes], além das mulheres dos filhos de Yaakov — todas as almas: sessenta e seis.",
+    "E os filhos de Yossef, que lhe nasceram no Egito, eram duas almas; todas as almas da casa de Yaakov que vieram ao Egito: setenta."
+   ],
+   "explicacao": "Quinta-feira: 5ª aliyá de Vayiguash. Antes de sair da Terra, Yaakov para em Beer-Sheva e recebe a promessa: 'Eu descerei contigo ao Egito e Eu te farei subir'. Segue a lista das setenta almas da casa de Yaakov que desceram ao Egito — o núcleo de onde sairá o povo de Israel."
+  }
+ ]
+}

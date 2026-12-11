@@ -1,0 +1,131 @@
+{
+ "data": "2026-12-15",
+ "parasha": {
+  "en": "Vayigash",
+  "he": "ויגש"
+ },
+ "blocos": [
+  {
+   "id": "mishna",
+   "titulo": "Mishná",
+   "tituloHe": "משנה",
+   "ref": "Mishnah Negaim 8:8-9",
+   "heRef": "משנה נגעים ח׳:ח׳-ט׳",
+   "he": [
+    "אִם בְּכֻלּוֹ פָרְחָה כְאַחַת, מִתּוֹךְ הַטָּהֳרָה, טָמֵא. וּמִתּוֹךְ הַטֻּמְאָה, טָהוֹר. הַטָּהוֹר מִתּוֹךְ הֶסְגֵּר, פָּטוּר מִן הַפְּרִיעָה וּמִן הַפְּרִימָה וּמִן הַתִּגְלַחַת וּמִן הַצִּפֳּרִים. מִתּוֹךְ הֶחְלֵט, חַיָּב בְּכֻלָּן. זֶה וָזֶה מְטַמְּאִים בְּבִיאָה:",
+    "הַבָּא כֻלּוֹ לָבָן וּבוֹ מִחְיָה כָעֲדָשָׁה, פָּרְחָה בְכֻלּוֹ וְאַחַר כָּךְ חָזְרוּ בוֹ רָאשֵׁי אֵבָרִים, רַבִּי יִשְׁמָעֵאל אוֹמֵר, כַּחֲזִירַת רָאשֵׁי אֵבָרִים בְּבַהֶרֶת גְּדוֹלָה. רַבִּי אֶלְעָזָר בֶּן עֲזַרְיָה אוֹמֵר, כַּחֲזִירַת רָאשֵׁי אֵבָרִים בְּבַהֶרֶת קְטַנָּה:"
+   ],
+   "fonte": {
+    "he": "Torat Emet 357",
+    "heLicenca": "CC-BY-NC",
+    "en": "Mishnah Yomit by Dr. Joshua Kulp",
+    "enLicenca": "CC-BY"
+   },
+   "pt": [
+    "Se [a mancha] se espalhou por todo o corpo de uma só vez: se isso aconteceu a partir de um estado de pureza, é impuro; e se a partir de um estado de impureza, é puro. Quem se purifica depois de um isolamento está isento de deixar o cabelo solto, de rasgar as roupas, de raspar [o corpo] e [de trazer] os pássaros; [quem se purifica] depois de ter sido declarado impuro está obrigado a todos eles. Tanto um quanto o outro tornam impuro ao entrar [numa casa].",
+    "Quem vem [ao cohen] todo branco e tem nele carne viva do tamanho de uma lentilha, e [a mancha] se espalhou por todo o corpo e depois reapareceram nele as extremidades dos membros: Rabi Yishmael diz: é como o reaparecimento das extremidades dos membros numa mancha grande; Rabi Elazar ben Azariá diz: é como o reaparecimento das extremidades dos membros numa mancha pequena."
+   ],
+   "explicacao": "A regra paradoxal da tsaraat: a mancha que cobre o corpo inteiro é sinal de pureza para quem já estava impuro, mas de impureza para quem estava puro. A mishná lembra também que só quem foi declarado impuro em definitivo (muchlat) precisa, ao se purificar, raspar-se e trazer os dois pássaros; quem foi apenas isolado (musgar) está isento."
+  },
+  {
+   "id": "guemara",
+   "titulo": "Guemará",
+   "tituloHe": "גמרא",
+   "ref": "Berakhot 2b:2-7",
+   "heRef": "ברכות ב׳ ב:ב׳-ז׳",
+   "he": [
+    "אָמַר רַבָּהּ בַּר רַב שֵׁילָא: אִם כֵּן, לֵימָא קְרָא: ״וְיִטְהָר״, מַאי ״וְטָהֵר״ — טְהַר יוֹמָא, כִּדְאָמְרִי אִינָשֵׁי: ״אִיעֲרַב שִׁמְשָׁא וְאִדַּכִּי יוֹמָא״.",
+    "בְּמַעֲרָבָא, הָא דְּרַבָּהּ בַּר רַב שֵׁילָא לָא שְׁמִיעַ לְהוּ, וּבְעוֹ לַהּ מִיבַּעְיָא: הַאי ״וּבָא הַשֶּׁמֶשׁ״ בִּיאַת שִׁמְשׁוֹ הוּא, וּמַאי ״וְטָהֵר״ — טְהַר יוֹמָא, אוֹ דִילְמָא בִּיאַת אוֹרוֹ הוּא, וּמַאי ״וְטָהֵר״ — טְהַר גַּבְרָא.",
+    "וַהֲדַר פָּשְׁטוּ לַהּ מִבָּרַיְיתָא. מִדְּקָתָנֵי בְּבָרַיְיתָא, סִימָן לַדָּבָר — צֵאת הַכּוֹכָבִים. שְׁמַע מִינַּהּ — בִּיאַת שִׁמְשׁוֹ הוּא, וּמַאי ״וְטָהֵר״ — טְהַר יוֹמָא.",
+    "אָמַר מָר מִשָּׁעָה שֶׁהַכֹּהֲנִים נִכְנָסִין לֶאֱכוֹל בִּתְרוּמָתָן. וּרְמִינְהוּ: מֵאֵימָתַי קוֹרִין אֶת שְׁמַע בָּעֲרָבִין — מִשֶּׁהֶעָנִי נִכְנָס לֶאֱכוֹל פִּתּוֹ בְּמֶלַח, עַד שָׁעָה שֶׁעוֹמֵד לִיפָּטֵר מִתּוֹךְ סְעוּדָּתוֹ.",
+    "סֵיפָא, וַדַּאי פְּלִיגָא אַמַּתְנִיתִין. רֵישָׁא, מִי לֵימָא פְּלִיגִי אַמַּתְנִיתִין?",
+    "לָא, עָנִי וְכֹהֵן חַד שִׁיעוּרָא הוּא."
+   ],
+   "fonte": {
+    "he": "William Davidson Edition - Vocalized Aramaic",
+    "heLicenca": "CC-BY-NC",
+    "en": "William Davidson Edition - English",
+    "enLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "Disse Rabá bar Rav Sheilá: se fosse assim [que se trata do homem], o versículo diria 've'yit'har' (e ele se purificará). O que é 've'taher'? O dia que fica 'limpo', como dizem as pessoas: 'o sol se pôs e o dia ficou limpo'.",
+    "No Ocidente [na Terra de Israel] não ouviram esta [explicação] de Rabá bar Rav Sheilá, e levantaram a dúvida: este 'e o sol se pôs' é o pôr completo do sol, e 've'taher' é o dia que fica limpo; ou talvez seja o pôr da sua luz, e 've'taher' é o homem que fica puro?",
+    "E depois resolveram a dúvida a partir de uma baraita: já que se ensina na baraita 'o sinal para isso é a saída das estrelas', conclui-se que é o pôr completo do sol, e 've'taher' é o dia que fica limpo.",
+    "Disse o Mestre [na Mishná]: 'a partir da hora em que os cohanim entram para comer a sua terumá'. E [a Guemará] contrapõe: a partir de quando se recita o Shemá à noite? A partir de quando o pobre entra para comer o seu pão com sal, até a hora em que se levanta para sair da sua refeição.",
+    "A parte final [da baraita] certamente discorda da nossa Mishná. E a parte inicial — vamos dizer que discorda da Mishná?",
+    "Não: o pobre e o cohen são uma mesma medida [de tempo]."
+   ],
+   "explicacao": "A Guemará fecha a dúvida de ontem: 've'taher' (e ficou puro) se refere ao dia — a noite chega de fato na saída das estrelas. Repare no detalhe gramatical que decide a questão, e no fato de que na Terra de Israel chegaram à mesma conclusão por outro caminho. Depois começa uma nova comparação: a Mishná fala do horário dos cohanim, uma baraita fala do horário do pobre que janta pão com sal; seriam a mesma hora?"
+  },
+  {
+   "id": "halacha",
+   "titulo": "Halachá",
+   "tituloHe": "הלכה",
+   "subtitulo": "Peninei Halachá",
+   "ref": "Peninei Halakhah, Shabbat 1:3",
+   "heRef": "פניני הלכה, שבת א׳:ג׳",
+   "he": [
+    "פתיחה / יציאת מצרים לחירות והשבת",
+    "במשך אלפיים שנה למדו בני האדם לקיים את עצמם, לספק לעצמם מזון, לבוש ובית, ולהתארגן בחברה שתוכל להתמודד ביתר הצלחה עם הקשיים שמסביב. אבל מלבד יחידי סגולה שדבקו באמונה ובמוסר, העולם כולו התנהל על פי הצורך והכוח, בלא שום מטרה אידיאלית. עד שהחלו להופיע האבות, אברהם יצחק ויעקב, שקראו בשם ה', והקדישו את חייהם לתיקון העולם בחסד ואמת. הם כפרו בעבודה זרה שקידשה את הכוח הטבעי ושללה את המוסר. מתוך הרגשת ליבם קיימו האבות את המצוות ושמרו את השבת (ברא\"ר עט, ז), אבל עדיין לא ניתנה להם התורה, ולכן לא יכלו לקיים את עמדתם בעולם. ולהיפך, כל הרוע שכנגדו נלחמו קם עליהם, והאומה המצרית שהיתה אז חזקה מכל האומות, שיעבדה את בני ישראל והפכה אותם לעבדים, והכריחה אותם לעבוד בפרך, כדי לקיים את הכלכלה המצרית ולספק למצרים את כל צרכיהם ותאוותיהם. בתוך כך יכלו ישראל להבין עד כמה יכול הטבע האנושי להיות רע, ועד כמה בני האדם זקוקים לאותה אמונה שאבותיהם בישרו לעולם. ומסורת היתה בידם, כתובה על מגילות, שעתיד הקב\"ה לגאול אותם ממצרים, ובכל שבת היו משתעשעים באותן המגילות (עי' שמו\"ר ה, יח). על ידי אותה אמונה שמרו על זהותם, והלכו והתרבו עד שנעשו לעם, ונגלה עליהם ה' אלוהי אבותיהם והוציאם ממצרים וגאלם, ונתן להם את התורה ואת השבת.",
+    "לא משעבוד מצרים בלבד נגאלו ישראל, אלא בזכות התורה והשבת שקבלו לאחר יציאת מצרים, נשתחררו מהשעבוד לטבע ולמלחמת הקיום. מהשעבוד לתפישה שתכלית האדם להשיג כמה שיותר רכוש וממון, ולשם כך עליו להיות מוכן להשתלט על חבריו ולעשותם עבדים.",
+    "ישראל ששומרים שבת, זוכרים תמיד כי ה' הוא שברא את העולם ומקיימו, ותכליתו של האדם להידבק בה' ובמידותיו הטובות, ולהשתחרר מכבלי השעבוד ליצר הרע ולמלחמת הקיום. וגם אם בלית ברירה בכורח הנסיבות עליו לעבוד קשה לפרנסתו, או אולי אף נמכר לעבד, ינוח בשבת, ועל ידי כך יהיה ברור כי אינו משועבד לגמרי, רוחו בת חורין וקשורה לשורשה האלוקי. שנאמר (דברים ה, יא-יד): \"שָׁמוֹר אֶת יוֹם הַשַּׁבָּת לְקַדְּשׁוֹ כַּאֲשֶׁר צִוְּךָ ה' אֱלוֹהֶיךָ. שֵׁשֶׁת יָמִים תַּעֲבֹד וְעָשִׂיתָ כָּל מְלַאכְתֶּךָ. וְיוֹם הַשְּׁבִיעִי שַׁבָּת לַה' אֱלוֹהֶיךָ, לֹא תַעֲשֶׂה כָל מְלָאכָה אַתָּה וּבִנְךָ וּבִתֶּךָ וְעַבְדְּךָ וַאֲמָתֶךָ וְשׁוֹרְךָ וַחֲמֹרְךָ וְכָל בְּהֶמְתֶּךָ וְגֵרְךָ אֲשֶׁר בִּשְׁעָרֶיךָ, לְמַעַן יָנוּחַ עַבְדְּךָ וַאֲמָתְךָ כָּמוֹךָ. וְזָכַרְתָּ כִּי עֶבֶד הָיִיתָ בְּאֶרֶץ מִצְרַיִם וַיֹּצִאֲךָ ה' אֱלוֹהֶיךָ מִשָּׁם בְּיָד חֲזָקָה וּבִזְרֹעַ נְטוּיָה, עַל כֵּן צִוְּךָ ה' אֱלוֹהֶיךָ לַעֲשׂוֹת אֶת יוֹם הַשַּׁבָּת\".",
+    "בכוונה ברא ה' את העולם חסר, כדי שיזכו בני האדם להשתתף בתיקונו ושכלולו. ואי אפשר לתקן את העולם בלא לגלות את מקורו ואת יעודו – ללכת בדרכי ה' כמבואר בתורה. וזו תכליתם של ישראל, לגלות את דבר ה' בעולם, שנאמר (ישעיהו מג, כא): \"עַם זוּ יָצַרְתִּי לִי תְּהִלָּתִי יְסַפֵּרוּ\", ולכן אמרו חכמים (ויק\"ר לו, ד): \"שמים וארץ לא נבראו אלא בזכות ישראל\". על ידי יום השבת, שהוא הזמן המבורך והמקודש, יכולים ישראל למלא את יעודם. לכן ניתנה התורה בשבת (שבת פו, ב), ולכן יום השבת מיוחד יותר מכל הימים ללימוד התורה."
+   ],
+   "fonte": {
+    "he": "Peninei Halakhah, Yeshivat Har Bracha",
+    "heLicenca": "CC-BY-NC",
+    "en": "Peninei Halakhah, English ed. Yeshivat Har Bracha",
+    "enLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "Introdução / A saída do Egito para a liberdade e o Shabat",
+    "Durante dois mil anos os seres humanos aprenderam a se manter, a obter comida, roupa e casa, e a se organizar numa sociedade capaz de enfrentar com mais sucesso as dificuldades ao redor. Mas, fora alguns indivíduos especiais que se apegaram à fé e à moral, o mundo inteiro se conduzia pela necessidade e pela força, sem nenhum objetivo ideal. Até que começaram a aparecer os patriarcas, Avraham, Yitschak e Yaakov, que proclamaram o nome de Deus e dedicaram a vida a consertar o mundo com bondade e verdade. Eles negaram a idolatria, que santificava a força natural e rejeitava a moral. Pelo sentimento do coração, os patriarcas cumpriram os mandamentos e guardaram o Shabat (Bereshit Rabá 79:7); mas ainda não lhes tinha sido dada a Torá, e por isso não conseguiram sustentar a sua posição no mundo. Pelo contrário: todo o mal contra o qual lutaram se levantou contra eles, e a nação egípcia, então a mais forte de todas, subjugou os filhos de Israel, fez deles escravos e os obrigou a trabalhos forçados, para sustentar a economia egípcia e suprir todas as necessidades e desejos dos egípcios. Com isso Israel pôde entender quão mau pode ser a natureza humana, e quanto as pessoas precisam daquela fé que seus pais anunciaram ao mundo. E eles tinham uma tradição, escrita em rolos, de que o Santo, bendito seja, haveria de redimi-los do Egito, e a cada Shabat se deleitavam com esses rolos (cf. Shemot Rabá 5:18). Por meio dessa fé guardaram a sua identidade, foram se multiplicando até se tornarem um povo, e o Deus dos seus pais se revelou a eles, tirou-os do Egito, redimiu-os e lhes deu a Torá e o Shabat.",
+    "Israel não foi redimido apenas da escravidão do Egito: pelo mérito da Torá e do Shabat que receberam depois da saída do Egito, libertaram-se da escravidão à natureza e à luta pela sobrevivência; da escravidão à ideia de que o objetivo do homem é conseguir o máximo de bens e dinheiro, e que para isso ele deve estar disposto a dominar os outros e fazer deles escravos.",
+    "Israel, que guarda o Shabat, lembra sempre que Deus criou o mundo e o mantém, e que o objetivo do homem é se apegar a Deus e às Suas boas qualidades, e se libertar das correntes da escravidão ao mau instinto e à luta pela sobrevivência. E mesmo que, sem escolha, pelas circunstâncias, ele precise trabalhar duro para o seu sustento — ou até tenha sido vendido como escravo —, no Shabat ele descansa, e assim fica claro que ele não é totalmente escravo: o seu espírito é livre e ligado à sua raiz divina. Como está dito (Devarim 5:12-15): 'Guarda o dia do Shabat para santificá-lo, como te ordenou o Eterno, teu Deus. Seis dias trabalharás e farás toda a tua obra; e o sétimo dia é Shabat para o Eterno, teu Deus: não farás nenhuma melachá, tu, teu filho, tua filha, teu servo, tua serva, teu boi, teu jumento, todo o teu animal e o estrangeiro que está nas tuas portas, para que descansem o teu servo e a tua serva como tu. E lembrarás que foste escravo na terra do Egito, e o Eterno, teu Deus, te tirou de lá com mão forte e braço estendido; por isso o Eterno, teu Deus, te ordenou fazer o dia do Shabat.'",
+    "Deus criou o mundo incompleto de propósito, para que os seres humanos mereçam participar do seu conserto e aperfeiçoamento. E é impossível consertar o mundo sem revelar a sua origem e o seu destino — andar nos caminhos de Deus, como está explicado na Torá. Este é o propósito de Israel: revelar a palavra de Deus no mundo, como está dito (Yeshayá 43:21): 'Este povo formei para Mim; o Meu louvor contarão.' Por isso disseram os Sábios (Vayikrá Rabá 36:4): 'O céu e a terra só foram criados pelo mérito de Israel.' Por meio do dia de Shabat, que é o tempo abençoado e santificado, Israel pode cumprir o seu destino. Por isso a Torá foi dada no Shabat (Shabat 86b), e por isso o dia de Shabat é especial, mais que todos os dias, para o estudo da Torá."
+   ],
+   "explicacao": "Duas versões do mandamento do Shabat: em Shemot ele lembra a Criação ('Zachor'), em Devarim lembra a saída do Egito ('Shamor'). O Rav Melamed explica a ligação: o Shabat é uma liberdade que ninguém tira — mesmo quem trabalha como escravo a semana toda é livre um dia por semana. E por ser o dia livre por excelência, é o melhor dia para o estudo de Torá."
+  },
+  {
+   "id": "chumash",
+   "titulo": "Chumash",
+   "tituloHe": "חומש",
+   "subtitulo": "3ª aliyá de Vayigash",
+   "ref": "Genesis 45:8-18",
+   "heRef": "בראשית מ״ה:ח׳-י״ח",
+   "he": [
+    "וְעַתָּה לֹא־אַתֶּם שְׁלַחְתֶּם אֹתִי הֵנָּה כִּי הָאֱלֹהִים וַיְשִׂימֵנִי לְאָב לְפַרְעֹה וּלְאָדוֹן לְכָל־בֵּיתוֹ וּמֹשֵׁל בְּכָל־אֶרֶץ מִצְרָיִם׃",
+    "מַהֲרוּ וַעֲלוּ אֶל־אָבִי וַאֲמַרְתֶּם אֵלָיו כֹּה אָמַר בִּנְךָ יוֹסֵף שָׂמַנִי אֱלֹהִים לְאָדוֹן לְכָל־מִצְרָיִם רְדָה אֵלַי אַל־תַּעֲמֹד׃",
+    "וְיָשַׁבְתָּ בְאֶרֶץ־גֹּשֶׁן וְהָיִיתָ קָרוֹב אֵלַי אַתָּה וּבָנֶיךָ וּבְנֵי בָנֶיךָ וְצֹאנְךָ וּבְקָרְךָ וְכָל־אֲשֶׁר־לָךְ׃",
+    "וְכִלְכַּלְתִּי אֹתְךָ שָׁם כִּי־עוֹד חָמֵשׁ שָׁנִים רָעָב פֶּן־תִּוָּרֵשׁ אַתָּה וּבֵיתְךָ וְכָל־אֲשֶׁר־לָךְ׃",
+    "וְהִנֵּה עֵינֵיכֶם רֹאוֹת וְעֵינֵי אָחִי בִנְיָמִין כִּי־פִי הַמְדַבֵּר אֲלֵיכֶם׃",
+    "וְהִגַּדְתֶּם לְאָבִי אֶת־כָּל־כְּבוֹדִי בְּמִצְרַיִם וְאֵת כָּל־אֲשֶׁר רְאִיתֶם וּמִהַרְתֶּם וְהוֹרַדְתֶּם אֶת־אָבִי הֵנָּה׃",
+    "וַיִּפֹּל עַל־צַוְּארֵי בִנְיָמִן־אָחִיו וַיֵּבְךְּ וּבִנְיָמִן בָּכָה עַל־צַוָּארָיו׃",
+    "וַיְנַשֵּׁק לְכָל־אֶחָיו וַיֵּבְךְּ עֲלֵיהֶם וְאַחֲרֵי כֵן דִּבְּרוּ אֶחָיו אִתּוֹ׃",
+    "וְהַקֹּל נִשְׁמַע בֵּית פַּרְעֹה לֵאמֹר בָּאוּ אֲחֵי יוֹסֵף וַיִּיטַב בְּעֵינֵי פַרְעֹה וּבְעֵינֵי עֲבָדָיו׃",
+    "וַיֹּאמֶר פַּרְעֹה אֶל־יוֹסֵף אֱמֹר אֶל־אַחֶיךָ זֹאת עֲשׂוּ טַעֲנוּ אֶת־בְּעִירְכֶם וּלְכוּ־בֹאוּ אַרְצָה כְּנָעַן׃",
+    "וּקְחוּ אֶת־אֲבִיכֶם וְאֶת־בָּתֵּיכֶם וּבֹאוּ אֵלָי וְאֶתְּנָה לָכֶם אֶת־טוּב אֶרֶץ מִצְרַיִם וְאִכְלוּ אֶת־חֵלֶב הָאָרֶץ׃"
+   ],
+   "fonte": {
+    "he": "Tanach with Nikkud",
+    "heLicenca": "Public Domain",
+    "en": "The Contemporary Torah, Jewish Publication Society, 2006",
+    "enLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "E agora, não fostes vós que me enviastes para cá, mas Deus; e Ele me pôs como pai para o Faraó, como senhor de toda a sua casa e governante de toda a terra do Egito.",
+    "Apressai-vos e subi ao meu pai, e dizei-lhe: assim diz o teu filho Yossef: Deus me fez senhor de todo o Egito; desce a mim, não te demores.",
+    "E habitarás na terra de Goshen, e estarás perto de mim — tu, os teus filhos e os filhos dos teus filhos, as tuas ovelhas, os teus bois e tudo o que é teu.",
+    "E eu te sustentarei ali, pois ainda haverá cinco anos de fome; para que não fiques empobrecido, tu, a tua casa e tudo o que é teu.",
+    "E eis que os vossos olhos veem, e os olhos do meu irmão Biniamin, que é a minha boca que vos fala.",
+    "E contareis ao meu pai toda a minha glória no Egito e tudo o que vistes; e apressai-vos e trazei o meu pai para cá.",
+    "E ele se lançou ao pescoço de Biniamin, seu irmão, e chorou; e Biniamin chorou sobre o pescoço dele.",
+    "E beijou todos os seus irmãos e chorou sobre eles; e depois disso os seus irmãos falaram com ele.",
+    "E a notícia foi ouvida na casa do Faraó: vieram os irmãos de Yossef! E isso pareceu bem aos olhos do Faraó e aos olhos dos seus servos.",
+    "E o Faraó disse a Yossef: dize aos teus irmãos: fazei isto: carregai os vossos animais e ide, chegai à terra de Canaã.",
+    "E tomai o vosso pai e as vossas casas e vinde a mim; e eu vos darei o melhor da terra do Egito, e comereis a gordura da terra."
+   ],
+   "explicacao": "Terça-feira: 3ª aliyá de Vayiguash. Depois de se revelar, Yossef manda chamar Yaakov e prepara o lugar da família em Goshen; o choro no pescoço de Biniamin fecha 22 anos de separação. O próprio Faraó recebe bem os irmãos e oferece 'o melhor da terra do Egito' — começa aqui a descida de Israel ao Egito."
+  }
+ ]
+}
