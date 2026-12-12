@@ -8,7 +8,7 @@ PWA pessoal de estudo diário (~10 min), no espírito do "ותן חלקנו": um
 | Mishná | Mishná Yomit | 2 mishnayot/dia (calendário da Sefaria) |
 | Guemará | Talmud Bavli em sequência própria | começa em Berachot 2a, ~120 palavras/dia, continua de onde parou |
 | Halachá | Peninei Halachá (Rav Eliezer Melamed) | 1 seção por dia, começa em Shabat 1:1 |
-| Chumash | aliyá do dia da parashá | domingo = 1ª … sexta = 6ª (diáspora) |
+| Chumash | aliyá do dia da parashá | domingo = 1ª … sexta = 6ª (calendário de Israel) |
 
 **Shabat:** não há estudo. O gerador não cria arquivo para sábado; Guemará e Peninei continuam no domingo de onde pararam; a Mishná segue o calendário (a do Shabat fica sem estudar). No app, o Shabat não quebra a sequência.
 

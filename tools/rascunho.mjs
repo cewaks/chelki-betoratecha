@@ -6,7 +6,7 @@
 //   mishna   — Mishná Yomit (calendário da Sefaria, 2 mishnayot)
 //   guemara  — Guemará em sequência própria a partir de Berachot 2a (~PALAVRAS_GUEMARA palavras/dia)
 //   halacha  — Peninei Halachá em sequência, 1 seção por dia, começando em Shabat 1:1
-//   chumash  — aliyá do dia da parashá (domingo = 1ª ... sexta = 6ª)
+//   chumash  — aliyá do dia da parashá, calendário de Israel (domingo = 1ª ... sexta = 6ª)
 // No Shabat não há estudo: nenhum arquivo é gerado e as leituras em sequência continuam no domingo.
 // A posição das leituras em sequência fica em tools/plano.json (uma entrada por data, para ser reprodutível).
 import { writeFile, readFile, mkdir } from 'node:fs/promises';
@@ -153,7 +153,7 @@ async function posicoes(plano, data) {
 
 async function dia(plano, data) {
   const [y, m, dd] = data.split('-').map(Number);
-  const cal = await getJSON(`${API}/calendars?year=${y}&month=${m}&day=${dd}&diaspora=1&timezone=America/Sao_Paulo`);
+  const cal = await getJSON(`${API}/calendars?year=${y}&month=${m}&day=${dd}&diaspora=0&timezone=Asia/Jerusalem`);
   const item = t => cal.calendar_items.find(i => i.title.en === t);
   const parasha = item('Parashat Hashavua');
   const mish = item('Daily Mishnah');
