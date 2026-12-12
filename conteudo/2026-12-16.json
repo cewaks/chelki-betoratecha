@@ -31,6 +31,10 @@
    "id": "guemara",
    "titulo": "Guemará",
    "tituloHe": "גמרא",
+   "avanco": {
+    "texto": "Berachot · daf 2 amud b de 64",
+    "pct": 1.6
+   },
    "ref": "Berakhot 2b:8-12",
    "heRef": "ברכות ב׳ ב:ח׳-י״ב",
    "he": [
@@ -60,6 +64,10 @@
    "titulo": "Halachá",
    "tituloHe": "הלכה",
    "subtitulo": "Peninei Halachá",
+   "avanco": {
+    "texto": "Peninei Halachá · Shabat · cap. 1 de 30",
+    "pct": 1.1
+   },
    "ref": "Peninei Halakhah, Shabbat 1:4",
    "heRef": "פניני הלכה, שבת א׳:ד׳",
    "he": [

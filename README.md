@@ -8,7 +8,9 @@ PWA pessoal de estudo diário (~10 min), no espírito do "ותן חלקנו": um
 | Mishná | Mishná Yomit | 2 mishnayot/dia (calendário da Sefaria) |
 | Guemará | Talmud Bavli em sequência própria | começa em Berachot 2a, ~120 palavras/dia, continua de onde parou |
 | Halachá | Peninei Halachá (Rav Eliezer Melamed) | 1 seção por dia, começa em Shabat 1:1 |
-| Chumash | aliyá do dia da parashá | domingo = 1ª … Shabat = 7ª (diáspora) |
+| Chumash | aliyá do dia da parashá | domingo = 1ª … sexta = 6ª (diáspora) |
+
+**Shabat:** não há estudo. O gerador não cria arquivo para sábado; Guemará e Peninei continuam no domingo de onde pararam; a Mishná segue o calendário (a do Shabat fica sem estudar). No app, o Shabat não quebra a sequência.
 
 As posições das leituras em sequência ficam em `tools/plano.json` (uma entrada por data). Para mudar de livro do Peninei ou de tratado, edite a última entrada ali.
 O programa começa em 13/12/2026 (constante `INICIO` no index.html); dias anteriores foram removidos e marcações de antes dessa data são apagadas pelo app.
@@ -17,7 +19,10 @@ O programa começa em 13/12/2026 (constante `INICIO` no index.html); dias anteri
 - `conteudo/AAAA-MM-DD.json` — o estudo pronto de cada dia (hebraico + português + explicação).
 - Se o arquivo do dia não existir, o app avisa e aponta para a Sefaria.
 - Dias anteriores com blocos não marcados aparecem em "Ficou para trás" na tela de hoje.
-- Progresso (dias marcados, sequência, preferências) fica no `localStorage` do aparelho; há exportar/importar backup nos Ajustes.
+- Progresso (dias marcados, sequência, preferências) fica no `localStorage` do aparelho e, com login (mesma conta do app Tarefas), é sincronizado na tabela `chelki_progresso` do Supabase (RLS: cada usuário só vê o próprio progresso). Também há exportar/importar backup nos Ajustes.
+- Cada bloco em sequência mostra o avanço (campo `avanco` gerado pelo `rascunho.mjs`, ex.: "Berachot · daf 3 de 64").
+- `conteudo/glossario.json`: termos técnicos com definição curta; o app sublinha a 1ª ocorrência de cada termo por bloco. Ao traduzir dias novos, acrescentar termos novos que apareçam.
+- `tools/reserva.json`: traduções prontas de trechos que mudaram de dia; o `juntar.mjs` usa automaticamente quando a referência bate.
 
 ## Preparar novos dias
 ```bash

@@ -102,6 +102,23 @@ details.exp div{padding:0 14px 12px;line-height:1.6;font-size:.95rem}
 .small{font-size:.85rem;color:var(--muted);line-height:1.5}
 .small a{color:inherit}
 .loading{text-align:center;color:var(--muted);padding:40px 0}
+.av{margin-top:6px;font-size:.78rem;color:var(--muted)}
+.av i{display:block;height:4px;border-radius:4px;background:var(--line);margin-top:4px;overflow:hidden;max-width:220px}
+.av i::after{content:"";display:block;height:100%;width:calc(var(--p)*1%);min-width:3px;background:var(--gold)}
+.gl{all:unset;cursor:pointer;border-bottom:1.5px dotted var(--gold);color:inherit}
+.gl:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.sheet{position:fixed;inset:0;background:rgba(0,0,0,.35);display:none;align-items:flex-end;justify-content:center;z-index:20}
+.sheet.on{display:flex}
+.sheet>div{background:var(--card);border-radius:18px 18px 0 0;padding:18px 18px calc(18px + env(safe-area-inset-bottom));max-width:720px;width:100%;box-shadow:0 -6px 24px rgba(0,0,0,.15)}
+.sheet h3{margin:0;font-size:1.15rem}.sheet .he{font-family:"Frank Ruhl Libre",serif;color:var(--gold);font-size:1.3rem;margin-inline-start:8px}
+.sheet p{line-height:1.6;margin:10px 0 14px}
+.sheet button,.btn{border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:10px 14px;font-weight:600;min-height:44px}
+.btn.pri{background:var(--brand);color:var(--bg);border-color:var(--brand)}
+.campo{display:block;width:100%;font:inherit;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);margin:6px 0}
+.linha{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.shab{text-align:center;padding:36px 16px;background:var(--card);border:1px solid var(--line);border-radius:16px;margin:14px 0}
+.shab .big{font-family:"Frank Ruhl Libre",serif;font-size:2.2rem;color:var(--gold)}
+.cal button.sab{background:transparent;border-style:dashed;color:var(--muted)}
 </style>
 </head>
 <body>
@@ -158,6 +175,20 @@ details.exp div{padding:0 14px 12px;line-height:1.6;font-size:.95rem}
         <button data-v="fechadas">Fechadas</button><button data-v="abertas">Abertas</button>
       </div>
     </div>
+    <div class="opt" id="nuvem">
+      <h3>Progresso na nuvem</h3>
+      <div id="nvFora">
+        <p class="small">Entre com a mesma conta do app Tarefas para guardar o progresso e usar em vários aparelhos.</p>
+        <input class="campo" id="nvEmail" type="email" autocomplete="username" placeholder="E-mail">
+        <input class="campo" id="nvSenha" type="password" autocomplete="current-password" placeholder="Senha">
+        <div class="linha"><button class="btn pri" id="nvEntrar">Entrar</button><button class="btn" id="nvCriar">Criar conta</button></div>
+      </div>
+      <div id="nvDentro" hidden>
+        <p class="small">Conectado como <b id="nvQuem"></b>.</p>
+        <div class="linha"><button class="btn" id="nvSync">Sincronizar agora</button><button class="btn" id="nvSair">Sair</button></div>
+      </div>
+      <p class="small" id="nvMsg" aria-live="polite"></p>
+    </div>
     <div class="opt" id="backup">
       <h3>Backup do progresso</h3>
       <p class="small" id="impMsg"></p>
@@ -167,7 +198,8 @@ details.exp div{padding:0 14px 12px;line-height:1.6;font-size:.95rem}
     <div class="opt small">
       <b>Programa diário</b><br>
       Mishná: Mishná Yomit (2 mishnayot) · Guemará: em sequência desde Berachot 2a (~120 palavras por dia) · Halachá: Peninei Halachá, uma seção por dia, desde Shabat 1:1 · Chumash: a aliyá do dia da parashá.<br>
-      Dias que ficaram para trás aparecem em “Ficou para trás”, na tela de hoje.<br><br>
+      No Shabat não há estudo: a Guemará e o Peninei continuam no domingo de onde pararam (a Mishná segue o calendário).<br>
+      Dias que ficaram para trás aparecem em “Ficou para trás”, na tela de hoje. Termos sublinhados abrem o glossário.<br><br>
       <b>Fontes</b><br>
       Textos e calendário: <a href="https://www.sefaria.org" target="_blank" rel="noopener">Sefaria</a>. Hebraico: Torat Emet (CC-BY-NC), William Davidson Edition (CC-BY-NC), Peninei Halachá — Yeshivat Har Brachá (CC-BY-NC) e Tanach with Nikkud (domínio público).
       Tradução e explicações em português: geradas com IA a partir do original e de traduções de referência — confira sempre com o texto e com um rav.
@@ -175,47 +207,92 @@ details.exp div{padding:0 14px 12px;line-height:1.6;font-size:.95rem}
   </section>
 </div>
 
+<div class="sheet" id="glo" role="dialog" aria-modal="true"><div><h3><span id="gloT"></span><span class="he" id="gloH"></span></h3><p id="gloD"></p><button id="gloX">Fechar</button></div></div>
+
 <nav class="tabbar">
   <button data-v="hoje" class="on"><span class="i">📖</span>Estudo</button>
   <button data-v="hist"><span class="i">📅</span>Histórico</button>
   <button data-v="conf"><span class="i">⚙️</span>Ajustes</button>
 </nav>
 
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.39.7/dist/umd/supabase.min.js"></script>
 <script>
 const N = 4; // blocos por dia
 const INICIO = '2026-12-13'; // primeiro dia do programa
 const SEF = 'https://www.sefaria.org/api';
 const LS = 'chelki.v1';
 let guardado = {}; try { guardado = JSON.parse(localStorage.getItem(LS) || '{}'); } catch {}
-const st = Object.assign({ feitos:{}, modo:'ambos', tam:1, expl:'fechadas' }, guardado);
+const st = Object.assign({ feitos:{}, ts:{}, sujos:[], modo:'ambos', tam:1, expl:'fechadas' }, guardado);
 const salva = () => { try { localStorage.setItem(LS, JSON.stringify(st)); } catch {} };
 // o programa recomeçou em INICIO: marcações de antes não contam
 for (const d of Object.keys(st.feitos)) if (d < INICIO) delete st.feitos[d];
 salva();
 
-// Progresso na nuvem quando roda como artifact do Claude (db privado por pessoa)
-let nuvem = null;
-const col = () => nuvem.db.collection('data/users/' + nuvem.uid);
-function gravaDia(d) { if (nuvem) col().doc('d-' + d).set({ tipo:'dia', data:d, f:feitos(d) }).catch(() => {}); }
-function gravaPrefs() { if (nuvem) col().doc('prefs').set({ tipo:'prefs', modo:st.modo, tam:st.tam, expl:st.expl }).catch(() => {}); }
-(async () => {
-  if (!window.claude || !window.claude.use) return;
-  document.getElementById('backup').hidden = true;
-  try {
-    const db = await claude.use('db'), user = await claude.use('user');
-    if (!db || !user) return;
-    const uid = await user.id();
-    const snap = await db.collection('data/users/' + uid).get();
-    for (const doc of snap.docs) {
-      const v = doc.data();
-      if (v.tipo === 'prefs') { st.modo = v.modo ?? st.modo; st.tam = v.tam ?? st.tam; st.expl = v.expl ?? st.expl; }
-      else if (v.tipo === 'dia' && v.data) { if (v.f && v.f.length) st.feitos[v.data] = [...v.f]; else delete st.feitos[v.data]; }
-    }
-    nuvem = { db, uid };
-    salva(); aplicaPrefs(); atualiza();
-    if (document.getElementById('v-hist').classList.contains('on')) calendario();
-  } catch {}
-})();
+// ---------- nuvem (Supabase, mesma conta do app Tarefas) ----------
+const SB_URL = 'https://cczqveaozswobnwsanoj.supabase.co';
+const SB_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImNjenF2ZWFvenN3b2Jud3Nhbm9qIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTEyMjAzNDAsImV4cCI6MjEwNjc5NjM0MH0.zswSbOzsimIIEYCREjsdUMK3a1G4bR5cIcDyHvnN-JA'; // chave pública (anon)
+let sb = null, usuario = null, timerEnvio = null;
+function sujo(d) { st.ts[d] = new Date().toISOString(); if (!st.sujos.includes(d)) st.sujos.push(d); }
+function msgNuvem(t) { document.getElementById('nvMsg').textContent = t; }
+function painelNuvem() {
+  document.getElementById('nvFora').hidden = !!usuario;
+  document.getElementById('nvDentro').hidden = !usuario;
+  if (usuario) document.getElementById('nvQuem').textContent = usuario.email;
+}
+async function envia() {
+  if (!sb || !usuario || !st.sujos.length) return true;
+  const dias = [...st.sujos];
+  const rows = dias.map(d => ({ user_id: usuario.id, dia: d, feitos: feitos(d), updated_at: st.ts[d] || new Date().toISOString() }));
+  const r = await sb.from('chelki_progresso').upsert(rows, { onConflict: 'user_id,dia' });
+  if (r.error) { msgNuvem('Não consegui enviar: ' + r.error.message); return false; }
+  st.sujos = st.sujos.filter(d => !dias.includes(d)); salva(); return true;
+}
+function agendaEnvio() { clearTimeout(timerEnvio); timerEnvio = setTimeout(envia, 800); }
+async function sincroniza() {
+  if (!sb || !usuario) return;
+  msgNuvem('Sincronizando…');
+  const r = await sb.from('chelki_progresso').select('dia,feitos,updated_at');
+  if (r.error) { msgNuvem('Erro ao sincronizar: ' + r.error.message); return; }
+  const remotos = new Set();
+  for (const x of r.data) {
+    remotos.add(x.dia);
+    const local = Date.parse(st.ts[x.dia] || 0), remoto = Date.parse(x.updated_at);
+    if (st.sujos.includes(x.dia) && local >= remoto) continue;          // a versão deste aparelho é mais nova
+    if (x.feitos.length) st.feitos[x.dia] = [...x.feitos]; else delete st.feitos[x.dia];
+    st.ts[x.dia] = x.updated_at; st.sujos = st.sujos.filter(d => d !== x.dia);
+  }
+  for (const d of Object.keys(st.feitos)) if (!remotos.has(d) && !st.sujos.includes(d)) sujo(d);  // nunca enviados
+  salva(); atualiza();
+  if (document.getElementById('v-hist').classList.contains('on')) calendario();
+  if (await envia()) msgNuvem('Sincronizado ✓ ' + new Date().toLocaleTimeString('pt-BR', { hour:'2-digit', minute:'2-digit' }));
+}
+async function iniciaNuvem() {
+  if (!window.supabase) { msgNuvem('Sem conexão: o progresso fica neste aparelho por enquanto.'); return; }
+  sb = window.supabase.createClient(SB_URL, SB_KEY, { auth: { storageKey: 'chelki-auth' } });
+  const { data: { session } } = await sb.auth.getSession();
+  usuario = session?.user || null; painelNuvem();
+  if (usuario) sincroniza();
+}
+async function entra(criar) {
+  if (!sb) return msgNuvem('Sem conexão com o servidor.');
+  const email = document.getElementById('nvEmail').value.trim(), senha = document.getElementById('nvSenha').value;
+  if (!email || !senha) return msgNuvem('Preencha o e-mail e a senha.');
+  msgNuvem(criar ? 'Criando conta…' : 'Entrando…');
+  const r = criar ? await sb.auth.signUp({ email, password: senha }) : await sb.auth.signInWithPassword({ email, password: senha });
+  if (r.error) return msgNuvem(/invalid login/i.test(r.error.message) ? 'E-mail ou senha incorretos.' : r.error.message);
+  if (!r.data.session) return msgNuvem('Conta criada. Confirme pelo e-mail e depois toque em Entrar.');
+  usuario = r.data.session.user; painelNuvem(); document.getElementById('nvSenha').value = '';
+  sincroniza();
+}
+document.getElementById('nvEntrar').onclick = () => entra(false);
+document.getElementById('nvCriar').onclick = () => entra(true);
+document.getElementById('nvSync').onclick = () => sincroniza();
+document.getElementById('nvSair').onclick = async () => {
+  await envia(); try { await sb.auth.signOut(); } catch {}
+  usuario = null; painelNuvem(); msgNuvem('Você saiu. O progresso continua neste aparelho.');
+};
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') sincroniza(); });
+addEventListener('online', () => sincroniza());
 const $ = s => document.querySelector(s);
 
 // ---------- datas (fuso local) ----------
@@ -231,17 +308,19 @@ const fmtH = s => { try { return deIso(s).toLocaleDateString('he-u-ca-hebrew', {
 
 // ---------- progresso ----------
 const feitos = d => st.feitos[d] || [];
+const ehShabat = d => deIso(d).getDay() === 6;
+const anterior = d => { do d = soma(d, -1); while (ehShabat(d)); return d; };   // dia de estudo anterior
 const completo = d => feitos(d).length >= N;
 function sequencia() {
   let n = 0, d = HOJE;
-  if (!completo(d)) d = soma(d, -1);          // hoje ainda não conta, mas não quebra
-  while (completo(d)) { n++; d = soma(d, -1); }
+  if (ehShabat(d) || !completo(d)) d = anterior(d);   // hoje ainda não conta, mas não quebra; Shabat não conta
+  while (d >= INICIO && completo(d)) { n++; d = anterior(d); }
   return n;
 }
 function recorde() {
   const dias = Object.keys(st.feitos).filter(completo).sort();
   let rec = 0, cur = 0, ant = null;
-  for (const d of dias) { cur = (ant && soma(ant, 1) === d) ? cur + 1 : 1; rec = Math.max(rec, cur); ant = d; }
+  for (const d of dias) { cur = (ant && anterior(d) === ant) ? cur + 1 : 1; rec = Math.max(rec, cur); ant = d; }
   return rec;
 }
 
@@ -256,6 +335,37 @@ async function carrega(d) {
   } catch {}
   throw new Error('sem conteúdo');
 }
+
+// ---------- glossário ----------
+let glossario = [], reGlo = null;
+fetch('conteudo/glossario.json', { cache: 'no-cache' }).then(r => r.json()).then(g => {
+  glossario = g;
+  const nomes = g.flatMap((t, i) => [t.termo, ...(t.alias || [])].map(n => [n, i])).sort((a, b) => b[0].length - a[0].length);
+  const porNome = new Map(nomes.map(([n, i]) => [n.toLowerCase(), i]));
+  const alt = nomes.map(([n]) => n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|');
+  reGlo = { re: new RegExp(`(?<![\\p{L}'])(${alt})(?![\\p{L}])`, 'giu'), porNome };
+  if (atual && !ehShabat(dia)) mostra(dia);
+}).catch(() => {});
+// marca a 1ª ocorrência de cada termo por bloco ('usados' é compartilhado entre os trechos do bloco)
+function glosa(texto, usados) {
+  const h = esc(texto);
+  if (!reGlo) return h;
+  return h.replace(reGlo.re, m => {
+    const i = reGlo.porNome.get(m.toLowerCase());
+    if (i === undefined || usados.has(i)) return m;
+    usados.add(i);
+    return `<button class="gl" data-g="${i}">${m}</button>`;
+  });
+}
+function abreGlossario(i) {
+  const t = glossario[i]; if (!t) return;
+  $('#gloT').textContent = t.termo; $('#gloH').textContent = t.he || ''; $('#gloD').textContent = t.def;
+  $('#glo').classList.add('on'); $('#gloX').focus();
+}
+const fechaGlo = () => $('#glo').classList.remove('on');
+document.getElementById('gloX').onclick = fechaGlo;
+document.getElementById('glo').onclick = e => { if (e.target.id === 'glo') fechaGlo(); };
+addEventListener('keydown', e => { if (e.key === 'Escape') fechaGlo(); });
 
 // ---------- render ----------
 const TAM = [[1.15,.92],[1.35,1],[1.6,1.1],[1.9,1.2]];
@@ -283,6 +393,11 @@ async function mostra(d) {
     $('#sub').textContent = ''; $('#ring').style.setProperty('--p', 0); $('#ringTxt').textContent = `0/${N}`;
     return;
   }
+  if (ehShabat(d)) {
+    $('#blocos').innerHTML = `<div class="shab"><div class="big">שבת שלום</div><p>No Shabat não há estudo no app.<br>O programa continua no domingo, de onde parou.</p></div>`;
+    $('#sub').textContent = ''; $('#ring').style.setProperty('--p', 0); $('#ringTxt').textContent = '—'; pendentes();
+    return;
+  }
   try { atual = await carrega(d); }
   catch { $('#blocos').innerHTML = `<div class="aviso">O estudo deste dia ainda não foi preparado. Enquanto isso, as leituras do dia estão na <a href="https://www.sefaria.org/texts" target="_blank" rel="noopener">Sefaria</a>.</div>`; $('#sub').textContent = ''; return; }
   if (dia !== d) return;
@@ -291,13 +406,15 @@ async function mostra(d) {
     <article class="card" data-id="${b.id}">
       <div class="chead">
         <div class="tit"><b>${esc(b.titulo)}</b><span class="he">${esc(b.tituloHe)}</span>${b.subtitulo ? `<span class="subt">${esc(b.subtitulo)}</span>` : ''}
-          <a href="https://www.sefaria.org/${encodeURIComponent(b.ref.replace(/ /g,'_'))}?lang=bi" target="_blank" rel="noopener">${esc(b.ref)} · ${esc(b.heRef)} ↗</a></div>
+          <a href="https://www.sefaria.org/${encodeURIComponent(b.ref.replace(/ /g,'_'))}?lang=bi" target="_blank" rel="noopener">${esc(b.ref)} · ${esc(b.heRef)} ↗</a>
+          ${b.avanco ? `<div class="av">${esc(b.avanco.texto)} · ${esc(b.avanco.pct)}%<i style="--p:${Number(b.avanco.pct) || 0}"></i></div>` : ''}</div>
         <button class="check"></button>
       </div>
-      ${b.he.map((h, i) => `<div class="seg"><div class="he-t">${esc(h)}</div>${b.pt[i] ? `<div class="pt-t" ${atual.origem==='en'?'lang="en"':''}>${esc(b.pt[i])}</div>` : ''}</div>`).join('')}
-      ${b.explicacao ? `<details class="exp" ${st.expl==='abertas'?'open':''}><summary>Explicação</summary><div>${esc(b.explicacao)}</div></details>` : ''}
+      ${(u => b.he.map((h, i) => `<div class="seg"><div class="he-t">${esc(h)}</div>${b.pt[i] ? `<div class="pt-t">${glosa(b.pt[i], u)}</div>` : ''}</div>`).join('')
+        + (b.explicacao ? `<details class="exp" ${st.expl==='abertas'?'open':''}><summary>Explicação</summary><div>${glosa(b.explicacao, u)}</div></details>` : ''))(new Set())}
     </article>`).join('');
   document.querySelectorAll('.card .check').forEach(btn => btn.onclick = () => marca(btn.closest('.card').dataset.id));
+  document.querySelectorAll('.card .gl').forEach(g => g.onclick = () => abreGlossario(+g.dataset.g));
   atualiza();
 }
 
@@ -305,7 +422,7 @@ function marca(id) {
   const f = new Set(feitos(dia)); const antes = completo(dia);
   f.has(id) ? f.delete(id) : f.add(id);
   st.feitos[dia] = [...f]; if (!f.size) delete st.feitos[dia];
-  salva(); gravaDia(dia); atualiza();
+  sujo(dia); salva(); agendaEnvio(); atualiza();
   if (!antes && completo(dia)) { $('#fim').classList.add('show'); $('#fim').scrollIntoView({ behavior:'smooth' }); navigator.vibrate?.(60); }
   else if (f.has(id)) {
     const prox = [...document.querySelectorAll('.card')].find(c => !feitos(dia).includes(c.dataset.id));
@@ -340,6 +457,7 @@ function atualiza() {
   $('#ring').style.setProperty('--p', f.length / N * 100);
   $('#ringTxt').textContent = `${f.length}/${N}`;
   $('#fim').classList.toggle('show', completo(dia));
+  if (ehShabat(dia)) $('#ringTxt').textContent = '—';
   const s = sequencia();
   $('#streak').textContent = s ? `🔥 ${s}` : '';
 }
@@ -354,7 +472,7 @@ function calendario() {
   let h = ['D','S','T','Q','Q','S','S'].map(x => `<div class="dw">${x}</div>`).join('') + '<div></div>'.repeat(ini);
   for (let i = 1; i <= n; i++) {
     const d = `${mes}-${String(i).padStart(2,'0')}`, f = feitos(d).length;
-    h += `<button data-d="${d}" class="${f>=N?'completo':f?'parcial':''} ${d===HOJE?'hoje':''}" ${d>HOJE?'disabled':''}>${i}</button>`;
+    h += `<button data-d="${d}" class="${ehShabat(d)?'sab':f>=N?'completo':f?'parcial':''} ${d===HOJE?'hoje':''}" ${d>HOJE||d<INICIO?'disabled':''}>${i}</button>`;
   }
   $('#cal').innerHTML = h;
   $('#cal').querySelectorAll('button').forEach(b => b.onclick = () => { aba('hoje'); mostra(b.dataset.d); });
@@ -378,7 +496,7 @@ $('#prox').onclick = () => dia < HOJE && mostra(soma(dia, 1));
 
 for (const [id, k, conv] of [['#modo','modo',String], ['#tam','tam',Number], ['#expl','expl',String]])
   document.querySelectorAll(id + ' button').forEach(b => b.onclick = () => {
-    st[k] = conv(b.dataset.v); salva(); gravaPrefs(); aplicaPrefs();
+    st[k] = conv(b.dataset.v); salva(); aplicaPrefs();
     if (k === 'expl') document.querySelectorAll('details.exp').forEach(x => x.open = st.expl === 'abertas');
   });
 
@@ -390,13 +508,14 @@ $('#exp').onclick = () => {
 $('#imp').onclick = () => $('#impFile').click();
 $('#impFile').onchange = async e => {
   try { const o = JSON.parse(await e.target.files[0].text()); if (!o.feitos) throw 0;
-    Object.assign(st, o); salva(); aplicaPrefs(); mostra(dia); $('#impMsg').textContent = 'Progresso importado.'; }
+    Object.assign(st, o); for (const d of Object.keys(st.feitos)) sujo(d); salva(); envia(); aplicaPrefs(); mostra(dia); $('#impMsg').textContent = 'Progresso importado.'; }
   catch { $('#impMsg').textContent = 'Arquivo inválido.'; }
 };
 
 aplicaPrefs();
 mostra(dia);
-if ('serviceWorker' in navigator && !window.claude) navigator.serviceWorker.register('sw.js').catch(() => {});
+iniciaNuvem();
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
 </script>
 </body>
 </html>

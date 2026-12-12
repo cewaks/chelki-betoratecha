@@ -31,14 +31,15 @@
    "id": "guemara",
    "titulo": "Guemará",
    "tituloHe": "גמרא",
-   "ref": "Berakhot 3a:14-3b:3",
-   "heRef": "ברכות ג׳ א:י״ד-ג׳ ב:ג׳",
+   "avanco": {
+    "texto": "Berachot · daf 3 de 64",
+    "pct": 2.4
+   },
+   "ref": "Berakhot 3a:12-13",
+   "heRef": "ברכות ג׳ א:י״ב-י״ג",
    "he": [
-    "וְאָמַר לִי: בְּנִי, מָה קוֹל שָׁמַעְתָּ בְּחוּרְבָּה זוֹ? וְאָמַרְתִּי לוֹ: שָׁמַעְתִּי בַּת קוֹל שֶׁמְּנַהֶמֶת כְּיוֹנָה וְאוֹמֶרֶת: ״אוֹי שֶׁהֶחֱרַבְתִּי אֶת בֵּיתִי וְשָׂרַפְתִּי אֶת הֵיכָלִי וְהִגְלֵיתִי אֶת בָּנַי לְבֵין אוּמּוֹת הָעוֹלָם״. וְאָמַר לִי: חַיֶּיךָ וְחַיֵּי רֹאשְׁךָ, לֹא שָׁעָה זוֹ בִּלְבַד אוֹמֶרֶת כָּךְ, אֶלָּא בְּכָל יוֹם וָיוֹם, שָׁלֹשׁ פְּעָמִים אוֹמֶרֶת כָּךְ. וְלֹא זוֹ בִּלְבַד אֶלָּא, בְּשָׁעָה שֶׁיִּשְׂרָאֵל נִכְנָסִין לְבָתֵּי כְּנֵסִיּוֹת וּלְבָתֵּי מִדְרָשׁוֹת וְעוֹנִין ״יְהֵא שְׁמֵיהּ הַגָּדוֹל מְבֹורָךְ״, הַקָּדוֹשׁ בָּרוּךְ הוּא מְנַעְנֵעַ רֹאשׁוֹ, וְאוֹמֵר: אַשְׁרֵי הַמֶּלֶךְ שֶׁמְּקַלְּסִין אוֹתוֹ בְּבֵיתוֹ כָּךְ, מַה לּוֹ לָאָב שֶׁהִגְלָה אֶת בָּנָיו, וְאוֹי לָהֶם לַבָּנִים שֶׁגָּלוּ מֵעַל שׁוּלְחַן אֲבִיהֶם.",
-    "תָּנוּ רַבָּנָן, מִפְּנֵי שְׁלֹשָׁה דְּבָרִים אֵין נִכְנָסִין לְחוּרְבָּה: מִפְּנֵי חֲשָׁד, מִפְּנֵי הַמַּפּוֹלֶת, וּמִפְּנֵי הַמַּזִּיקִין. ״מִפְּנֵי חֲשָׁד״, וְתִיפּוֹק לֵיהּ ״מִשּׁוּם מַפּוֹלֶת״?",
-    "בְּחַדְתִּי.",
-    "וְתִיפּוֹק לֵיהּ מִשּׁוּם מַזִּיקִין? בִּתְרֵי.",
-    "אִי בִּתְרֵי — חֲשָׁד נָמֵי לֵיכָּא! בִּתְרֵי וּפְרִיצִי."
+    "תַּנְיָא, אָמַר רַבִּי יוֹסֵי: פַּעַם אַחַת הָיִיתִי מְהַלֵּךְ בַּדֶּרֶךְ וְנִכְנַסְתִּי לְחוּרְבָּה אַחַת מֵחוּרְבוֹת יְרוּשָׁלַיִם לְהִתְפַּלֵּל. בָּא אֵלִיָּהוּ זָכוּר לַטּוֹב וְשָׁמַר לִי עַל הַפֶּתַח, (וְהִמְתִּין לִי) עַד שֶׁסִּייַּמְתִּי תְּפִלָּתִי. לְאַחַר שֶׁסִּייַּמְתִּי תְּפִלָּתִי אָמַר לִי: ״שָׁלוֹם עָלֶיךָ, רַבִּי״. וְאָמַרְתִּי לוֹ: ״שָׁלוֹם עָלֶיךָ, רַבִּי וּמוֹרִי״. וְאָמַר לִי: בְּנִי, מִפְּנֵי מָה נִכְנַסְתָּ לְחוּרְבָּה זוֹ? אָמַרְתִּי לוֹ: לְהִתְפַּלֵּל. וְאָמַר לִי: הָיָה לְךָ לְהִתְפַּלֵּל בַּדֶּרֶךְ. וְאָמַרְתִּי לוֹ: מִתְיָרֵא הָיִיתִי שֶׁמָּא יַפְסִיקוּ בִּי עוֹבְרֵי דְּרָכִים, וְאָמַר לִי הָיָה לְךָ לְהִתְפַּלֵּל תְּפִלָּה קְצָרָה.",
+    "בְּאוֹתָהּ שָׁעָה לָמַדְתִּי מִמֶּנּוּ שְׁלֹשָׁה דְּבָרִים: לָמַדְתִּי שֶׁאֵין נִכְנָסִין לְחוּרְבָּה, וְלָמַדְתִּי שֶׁמִּתְפַּלְּלִין בַּדֶּרֶךְ, וְלָמַדְתִּי שֶׁהַמִּתְפַּלֵּל בְּדֶרֶךְ מִתְפַּלֵּל תְּפִלָּה קְצָרָה."
    ],
    "fonte": {
     "he": "William Davidson Edition - Vocalized Aramaic",
@@ -47,28 +48,29 @@
     "enLicenca": "CC-BY-NC"
    },
    "pt": [
-    "E ele me disse: meu filho, que voz ouviste nesta ruína? E eu lhe disse: ouvi uma bat kol (voz celestial) que arrulhava como uma pomba e dizia: 'Ai de Mim, que destruí a Minha casa, queimei o Meu santuário e exilei os Meus filhos entre as nações do mundo.' E ele me disse: pela tua vida e pela vida da tua cabeça, não só neste momento ela diz isso, mas todo dia, três vezes ela diz isso. E não só isso, mas quando Israel entra nas sinagogas e nas casas de estudo e responde 'Yehê shemêh rabá mevarach' (Que o Seu grande Nome seja bendito), o Santo, bendito seja, balança a cabeça e diz: 'Feliz o rei a quem louvam assim na sua casa! O que tem o pai que exilou os seus filhos? E ai dos filhos que foram exilados da mesa do seu pai!'",
-    "Os Sábios ensinaram: por três razões não se entra numa ruína: por suspeita, por desmoronamento e por causa dos maziquin (espíritos nocivos). 'Por suspeita' — mas isso já não se conclui 'por desmoronamento'?",
-    "[Refere-se] a ruínas novas.",
-    "E isso já não se conclui por causa dos maziquin? — [Refere-se] a duas pessoas.",
-    "Se são duas, também não há suspeita! — [Refere-se] a duas pessoas de má reputação."
+    "Foi ensinado [numa baraita]: disse Rabi Yossé: certa vez eu andava pelo caminho e entrei numa das ruínas de Jerusalém para rezar. Veio Eliyáhu, de abençoada memória, e me guardou na entrada até que terminei a minha oração. Depois que terminei a minha oração, ele me disse: 'Shalom sobre ti, meu mestre.' E eu lhe disse: 'Shalom sobre ti, meu mestre e professor.' E ele me disse: 'Meu filho, por que entraste nesta ruína?' Eu lhe disse: 'Para rezar.' E ele me disse: 'Devias ter rezado no caminho.' E eu lhe disse: 'Tive medo de que os passantes me interrompessem.' E ele me disse: 'Devias ter rezado uma oração curta.'",
+    "Naquele momento aprendi dele três coisas: aprendi que não se entra numa ruína; aprendi que se reza no caminho; e aprendi que quem reza no caminho reza uma oração curta."
    ],
-   "explicacao": "Conclusão da história de Rabi Yossé: Eliyáhu revela que o lamento divino pelo Templo se repete três vezes ao dia — e que o 'Amen, yehê shemêh rabá' do Kadish é ao mesmo tempo consolo e dor para Deus, como um pai saudoso dos filhos. Depois a Guemará analisa as três razões para não entrar em ruínas, mostrando que cada uma é necessária para um caso diferente; a análise continua amanhã com o desmoronamento e os maziquin."
+   "explicacao": "Ontem a Guemará trouxe a imagem de Deus lamentando o Templo destruído em cada vigília da noite. Hoje começa a história de Rabi Yossé, que entra numa ruína de Jerusalém para rezar e encontra o profeta Eliyáhu, que lhe ensina três regras práticas: não entrar em ruínas (por perigo e suspeita), rezar no caminho se preciso e, nesse caso, fazer uma oração abreviada. A conversa continua: Eliyáhu pergunta o que ele ouviu na ruína — e Rabi Yossé conta que ouviu a voz divina lamentando a destruição."
   },
   {
    "id": "halacha",
    "titulo": "Halachá",
    "tituloHe": "הלכה",
    "subtitulo": "Peninei Halachá",
-   "ref": "Peninei Halakhah, Shabbat 1:9",
-   "heRef": "פניני הלכה, שבת א׳:ט׳",
+   "avanco": {
+    "texto": "Peninei Halachá · Shabat · cap. 1 de 30",
+    "pct": 2.2
+   },
+   "ref": "Peninei Halakhah, Shabbat 1:8",
+   "heRef": "פניני הלכה, שבת א׳:ח׳",
    "he": [
-    "פתיחה / יסודות האמונה",
-    "במצווה \"זָכוֹר אֶת יוֹם הַשַּׁבָּת לְקַדְּשׁוֹ\" (שמות כ, ז), נצטווינו לזכור את יסודות האמונה. ולכן מצוות השבת היא הרביעית שבעשרת הדברות, שבתחילה נצטווינו להאמין ולדעת את ה', שנאמר (שמות כ, ב): \"אָנֹכִי ה' אֱלוֹהֶיךָ אֲשֶׁר הוֹצֵאתִיךָ מֵאֶרֶץ מִצְרַיִם מִבֵּית עֲבָדִים\". בשנייה נצטווינו שלא לעבוד עבודה זרה, שנאמר: \"לֹא יִהְיֶה לְךָ אֱלֹהִים אֲחֵרִים עַל פָּנָי. לֹא תַעֲשֶׂה לְךָ פֶסֶל וְכָל תְּמוּנָה… לֹא תִשְׁתַּחֲוֶה לָהֶם וְלֹא תָעָבְדֵם…\". בשלישית נצטווינו לכבד את שמו ולא להישבע בשמו לשקר. וברביעית נצטווינו על יום השבת, שהוא היום שמבטא בפועל את יסודות האמונה (רמב\"ן על שמות כ, ז). אמרו בזוהר, שכל כללי האמונה וסודותיה קשורים בשבת (ח\"ב צב, א; ח\"ג צד, ב; רפח, ב).",
-    "שני יסודות אנו זוכרים בשבת. הראשון הוא בריאת העולם, שהשבת היא עדות על הבורא שברא את העולם בשישה ימים ושבת ביום השביעי, ומאז ועד עתה הוא ממשיך להחיות את העולם ולקיימו. היסוד השני הוא שה' הוציא את עמו ממצרים, שאז התגלה שבנוסף לכך שהקב\"ה ברא את העולם ומקיימו, הוא גם משגיח עליו ומנהיגו, מעניש את הרשעים ונותן שכר לצדיקים, ובחר בישראל להיות לו לעם שעל ידו תתגלה השגחתו בעולם.",
-    "אמרו חכמים (מכילתא), שבמצוות \"זָכוֹר אֶת יוֹם הַשַּׁבָּת לְקַדְּשׁוֹ\" – נצטווינו לזכור את השבת גם בכל ימות השבוע, בכך שנתכונן לשבת בהכנת צרכיה. וכן כשהלוויים היו אומרים בבית המקדש שיר של יום, היו אומרים: \"היום יום ראשון בשבת\", \"שני בשבת\" וכך בכל הימים. כלומר אין ימות החול ימים בפני עצמם, אלא הם יונקים את משמעותם וערכם מיום השבת. אכן עובדה היא שבשפה העברית, שהיא לשון הקודש, מונים את כל ימות השבוע כפי יחסם לשבת, ראשון שני וכו', מה שאין כן באנגלית, צרפתית ושפות נוספות, שלכל יום יש שם בפני עצמו, בדרך כלל על פי שמות האלילים הקדומים, ללא שום זיקה לשבת (רמב\"ן על שמות כ, ז).",
-    "את עיקר מצוות זכירת השבת מקיימים בקידוש, שבו אנו מזכירים את תמצית עניינה של השבת. ותקנו חכמים לאומרו על כוס יין וסמוך לסעודה, כדי שזכירת השבת תהיה בשמחה ותענוג, וכפי שנאמר (ישעיהו נח, יג): \"וְקָרָאתָ לַשַּׁבָּת עֹנֶג\" (להלן ו, ג; ו, י).",
-    "ואף שבקידוש אנו מקיימים את עיקר מצוות 'זכור', המצווה היא שיהיה יום השבת כולו מקודש, שנאמר: \"זָכוֹר אֶת יוֹם הַשַּׁבָּת לְקַדְּשׁוֹ\", שתהיה השבת כולה מיועדת לדברים שבקדושה, לעסוק בתורה ולשמוע דברי חכמים (רמב\"ן על שמות כ, ז; להלן ה, א-ה)."
+    "פתיחה / זכור ושמור",
+    "שתי מצוות יסודיות מעמידות את השבת: 'זכור' ו'שמור'. מצוות עשה ומצוות לא תעשה. מצוות 'שמור' עניינה להימנע מכל מלאכה, שבכל ששת ימי המעשה מוטל על האדם לדאוג לצרכיו וליישובו של עולם, וביום השבת נצטווינו לשבות מכל מלאכה. ועל ידי כך נוצר חלל פנוי בנפש, ואותו נצטווינו למלא בתוכן החיובי של מצוות 'זכור', שעניינה לזכור את קדושת השבת ולהתקשר אל יסודות האמונה (עי' ספרא בחוקתי א, ג).",
+    "שתי מצוות אלו קשורות זו בזו עד שבשורשן הן מתאחדות, ורק בירידתן לעולם נתפצלו לשתי מצוות שמשלימות זו את זו. זהו שאמרו חכמים (שבועות כ, ב): \"זכור ושמור בדיבור אחד נאמרו, מה שאין הפה יכול לדבר ומה שאין האוזן יכולה לשמוע\". וכך למדנו בתורה, שבעשרת הדברות שבפרשת יתרו, נאמר (שמות כ, ז): \"זָכוֹר אֶת יוֹם הַשַּׁבָּת לְקַדְּשׁוֹ\", ובעשרת הדברות שבפרשת ואתחנן נאמר (דברים ה, יא): \"שָׁמוֹר אֶת יוֹם הַשַּׁבָּת לְקַדְּשׁוֹ\".",
+    "מצוות 'זכור' היא מצוות 'עשה', ושורשה במידת החסד והאהבה. לעומת זאת מצוות 'שמור' היא מצוות 'לא תעשה' ששורשה במידת הדין, המציבה לאדם גבולות כדי שיסור מן הרע. מעלתן של מצוות 'עשה' גבוהה יותר, כי על ידן מתקשרים יותר אל ה'. אולם מנגד עונשו של העובר על מצוות 'לא תעשה' חמור יותר, מפני שהוא גורם נזק חמור יותר לעצמו ולעולם (רמב\"ן על שמות כ, ז).",
+    "מצוות 'זכור' קשורה יותר לבריאת העולם ושבת בראשית, שנאמר (שמות כ, ז-י): \"זָכוֹר אֶת יוֹם הַשַּׁבָּת לְקַדְּשׁוֹ… כִּי שֵׁשֶׁת יָמִים עָשָׂה ה' אֶת הַשָּׁמַיִם וְאֶת הָאָרֶץ אֶת הַיָּם וְאֶת כָּל אֲשֶׁר בָּם וַיָּנַח בַּיּוֹם הַשְּׁבִיעִי, עַל כֵּן בֵּרַךְ ה' אֶת יוֹם הַשַּׁבָּת וַיְקַדְּשֵׁהוּ\". ומצוות 'שמור' קשורה יותר ליציאת מצרים, שנאמר (דברים ה, יד): \"שָׁמוֹר אֶת יוֹם הַשַּׁבָּת לְקַדְּשׁוֹ… כִּי עֶבֶד הָיִיתָ בְּאֶרֶץ מִצְרַיִם, וַיֹּצִאֲךָ ה' אֱלוֹהֶיךָ מִשָּׁם בְּיָד חֲזָקָה וּבִזְרֹעַ נְטוּיָה, עַל כֵּן צִוְּךָ ה' אֱלוֹהֶיךָ לַעֲשׂוֹת אֶת יוֹם הַשַּׁבָּת\". העיקרון הרוחני העליון כבר היה מונח בתחילה, מבריאת העולם, אולם רק לאחר שעם ישראל עבר את כור הברזל של שעבוד מצרים, יכול היה להבין עד כמה נורא השעבוד לחומר, ועד כמה נחוץ לחדול מכל מלאכה כדי לקלוט את הרעיון הרוחני.",
+    "שתי המצוות 'זכור' ו'שמור' רמוזות במילה 'שבת'. המשמעות הפשוטה – שביתה ממלאכה – 'שמור'. והמשמעות הפנימית – לשון תשובה, שבשבת אנו שבים אל יסודות האמונה, וזה עניין 'זכור'."
    ],
    "fonte": {
     "he": "Peninei Halakhah, Yeshivat Har Bracha",
@@ -77,14 +79,14 @@
     "enLicenca": "CC-BY-NC"
    },
    "pt": [
-    "Introdução / Os fundamentos da fé",
-    "No mandamento 'Lembra o dia do Shabat para santificá-lo' (Shemot 20:8), fomos ordenados a lembrar os fundamentos da fé. Por isso o mandamento do Shabat é o quarto dos Dez Mandamentos: no primeiro, fomos ordenados a crer e conhecer o Eterno, como está dito (Shemot 20:2): 'Eu sou o Eterno, teu Deus, que te tirei da terra do Egito, da casa da escravidão.' No segundo, fomos ordenados a não praticar idolatria, como está dito: 'Não terás outros deuses diante de Mim. Não farás para ti imagem esculpida nem figura alguma… não te prostrarás diante deles nem os servirás…' No terceiro, fomos ordenados a honrar o Seu nome e não jurar em falso em Seu nome. E no quarto fomos ordenados sobre o dia do Shabat, que é o dia que expressa na prática os fundamentos da fé (Ramban sobre Shemot 20:8). Diz o Zohar que todos os princípios da fé e os seus segredos estão ligados ao Shabat (II, 92a; III, 94b; 288b).",
-    "Dois fundamentos lembramos no Shabat. O primeiro é a criação do mundo: o Shabat é testemunho do Criador, que criou o mundo em seis dias e descansou no sétimo, e desde então até agora continua a dar vida ao mundo e a mantê-lo. O segundo fundamento é que o Eterno tirou o Seu povo do Egito; então se revelou que, além de o Santo, bendito seja, ter criado o mundo e mantê-lo, Ele também o supervisiona e o conduz, pune os malvados e recompensa os justos, e escolheu Israel para ser o Seu povo, por meio do qual se revelará a Sua providência no mundo.",
-    "Disseram os Sábios (Mechilta) que no mandamento 'Lembra o dia do Shabat para santificá-lo' fomos ordenados a lembrar o Shabat também em todos os dias da semana, preparando-nos para ele com aquilo de que precisa. E também, quando os levitas diziam no Templo o salmo do dia, diziam: 'Hoje é o primeiro dia do Shabat', 'o segundo do Shabat', e assim todos os dias. Ou seja, os dias da semana não são dias por si mesmos, mas tiram o seu sentido e o seu valor do dia do Shabat. De fato, na língua hebraica, que é a língua sagrada, contam-se todos os dias da semana em relação ao Shabat — primeiro, segundo etc. —, ao contrário do inglês, do francês e de outras línguas, em que cada dia tem um nome próprio, em geral segundo os nomes de deuses antigos, sem nenhuma ligação com o Shabat (Ramban sobre Shemot 20:8).",
-    "O principal do mandamento de lembrar o Shabat se cumpre no Kidush, no qual mencionamos a essência do Shabat. E os Sábios instituíram dizê-lo sobre um copo de vinho e junto à refeição, para que a lembrança do Shabat seja com alegria e prazer, como está dito (Yeshayáhu 58:13): 'e chamarás o Shabat de deleite' (adiante 6:3; 6:10).",
-    "E embora no Kidush cumpramos o principal do mandamento 'Zachor', o mandamento é que todo o dia do Shabat seja santificado, como está dito: 'Lembra o dia do Shabat para santificá-lo' — que todo o Shabat seja dedicado a coisas sagradas, a estudar Torá e ouvir as palavras dos sábios (Ramban sobre Shemot 20:8; adiante 5:1-5)."
+    "Introdução / Zachor e Shamor",
+    "Dois mandamentos fundamentais sustentam o Shabat: 'Zachor' (lembra) e 'Shamor' (guarda) — um mandamento positivo e um mandamento negativo. O sentido do mandamento 'Shamor' é abster-se de toda melachá: em todos os seis dias de trabalho cabe à pessoa cuidar das suas necessidades e da construção do mundo, e no dia de Shabat fomos ordenados a cessar de toda melachá. Por meio disso se cria um espaço livre na alma, que fomos ordenados a preencher com o conteúdo positivo do mandamento 'Zachor', cujo sentido é lembrar a santidade do Shabat e ligar-se aos fundamentos da fé (veja Sifrá, Bechukotai 1:3).",
+    "Esses dois mandamentos estão tão ligados que na raiz se unem, e só ao descer ao mundo se dividiram em dois mandamentos que se completam. É o que disseram os Sábios (Shevuot 20b): 'Zachor e Shamor foram ditos numa só fala — o que a boca não pode dizer e o ouvido não pode ouvir.' E assim aprendemos na Torá: nos Dez Mandamentos da parashá Yitró está dito (Shemot 20:8): 'Lembra (zachor) o dia do Shabat para santificá-lo'; e nos Dez Mandamentos da parashá Vaetchanan está dito (Devarim 5:12): 'Guarda (shamor) o dia do Shabat para santificá-lo.'",
+    "O mandamento 'Zachor' é um mandamento positivo, e sua raiz está no atributo da bondade (chessed) e do amor. Já o mandamento 'Shamor' é um mandamento negativo, cuja raiz está no atributo do rigor (din), que põe limites à pessoa para que se afaste do mal. O nível dos mandamentos positivos é mais alto, pois por meio deles a pessoa se liga mais ao Eterno; mas, por outro lado, a punição de quem transgride um mandamento negativo é mais grave, pois ele causa um dano mais grave a si mesmo e ao mundo (Ramban sobre Shemot 20:8).",
+    "O mandamento 'Zachor' está mais ligado à criação do mundo e ao Shabat da Criação, como está dito (Shemot 20:8-11): 'Lembra o dia do Shabat para santificá-lo… porque em seis dias o Eterno fez os céus e a terra, o mar e tudo o que há neles, e descansou no sétimo dia; por isso o Eterno abençoou o dia do Shabat e o santificou.' E o mandamento 'Shamor' está mais ligado à saída do Egito, como está dito (Devarim 5:12-15): 'Guarda o dia do Shabat para santificá-lo… e lembra que foste escravo na terra do Egito, e o Eterno, teu Deus, te tirou de lá com mão forte e braço estendido; por isso o Eterno, teu Deus, te ordenou fazer o dia do Shabat.' O princípio espiritual elevado já estava estabelecido desde o começo, desde a criação do mundo; mas só depois que o povo de Israel passou pela fornalha de ferro da escravidão do Egito pôde compreender quão terrível é a escravidão à matéria, e quão necessário é parar toda melachá para captar a ideia espiritual.",
+    "Os dois mandamentos, 'Zachor' e 'Shamor', estão aludidos na palavra 'Shabat'. O sentido simples — cessar (shevitá) do trabalho — é 'Shamor'. E o sentido interior — da raiz de teshuvá (retorno), pois no Shabat retornamos aos fundamentos da fé — é 'Zachor'."
    ],
-   "explicacao": "O Zachor tem conteúdo: lembrar a Criação e a saída do Egito, os dois pilares da fé. Isso se cumpre no Kidush, mas também na semana inteira — em hebraico os dias nem têm nome próprio, são 'primeiro', 'segundo'... rumo ao Shabat (como em português, aliás: 'segunda-feira', 'terça-feira')."
+   "explicacao": "Os dois lados do Shabat: Shamor, parar (as 39 melachot que o livro vai detalhar), e Zachor, preencher o espaço aberto com santidade — na prática, o Kidush, que é o cumprimento central do Zachor. Um vem da Criação, o outro da saída do Egito, e por isso o Kidush da noite menciona os dois. A cantiga Lechá Dodi, vista há alguns dias, começa justamente com 'Shamor vezachor bedibur echad'."
   },
   {
    "id": "chumash",

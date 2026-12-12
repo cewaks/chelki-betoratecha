@@ -6,7 +6,8 @@
 //   mishna   — Mishná Yomit (calendário da Sefaria, 2 mishnayot)
 //   guemara  — Guemará em sequência própria a partir de Berachot 2a (~PALAVRAS_GUEMARA palavras/dia)
 //   halacha  — Peninei Halachá em sequência, 1 seção por dia, começando em Shabat 1:1
-//   chumash  — aliyá do dia da parashá (domingo = 1ª ... Shabat = 7ª)
+//   chumash  — aliyá do dia da parashá (domingo = 1ª ... sexta = 6ª)
+// No Shabat não há estudo: nenhum arquivo é gerado e as leituras em sequência continuam no domingo.
 // A posição das leituras em sequência fica em tools/plano.json (uma entrada por data, para ser reprodutível).
 import { writeFile, readFile, mkdir } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
@@ -110,6 +111,30 @@ async function proximaSecao(pos) {
   return { livro, cap, sec };
 }
 
+// ---- avanço nas leituras em sequência ----
+const NOME_PT = { 'Berakhot': 'Berachot', 'Shabbat': 'Shabat', 'Eruvin': 'Eruvin', 'Pesachim': 'Pessachim', 'Peninei Halakhah, Shabbat': 'Shabat' };
+const cacheForma = {};
+async function forma(livro) {
+  if (!cacheForma[livro]) cacheForma[livro] = (await getJSON(`${API}/shape/${encodeURIComponent(livro)}`))[0];
+  return cacheForma[livro];
+}
+async function avancoGuemara(ref) {                     // ex.: "Berakhot 2b:18-3a:6" -> posição do fim
+  const m = ref.match(/^(.*) (\d+)([ab]):\d+(?:-(?:(\d+)([ab]):)?\d+)?$/);
+  if (!m) return null;
+  const livro = m[1], daf = +(m[4] || m[2]), lado = m[5] || m[3];
+  const total = (await forma(livro)).length;            // nº de amudim (índice do último)
+  const pos = daf * 2 - (lado === 'a' ? 1 : 0);
+  return { texto: `${NOME_PT[livro] || livro} · daf ${daf}${lado === 'a' ? '' : ' amud b'} de ${Math.ceil(total / 2)}`,
+           pct: Math.round(1000 * (pos - 2) / (total - 2)) / 10 };
+}
+async function avancoPeninei(pos) {
+  const caps = (await forma(pos.livro)).chapters;
+  const total = caps.reduce((a, c) => a + c.length, 0);
+  const feitas = caps.slice(0, pos.cap - 1).reduce((a, c) => a + c.length, 0) + pos.sec;
+  return { texto: `Peninei Halachá · ${NOME_PT[pos.livro] || pos.livro} · cap. ${pos.cap} de ${caps.length}`,
+           pct: Math.round(1000 * feitas / total) / 10 };
+}
+
 // ---- datas ----
 const diaDaSemana = data => { const [y, m, d] = data.split('-').map(Number); return new Date(Date.UTC(y, m - 1, d)).getUTCDay(); };
 
@@ -139,8 +164,8 @@ async function dia(plano, data) {
   const hal = await texto(`${pos.halacha.livro} ${pos.halacha.cap}:${pos.halacha.sec}`, VERSOES.halacha);
   const blocos = [
     { id: 'mishna',  titulo: 'Mishná',  tituloHe: 'משנה', ...(await texto(mish.ref, VERSOES.mishna)) },
-    { id: 'guemara', titulo: 'Guemará', tituloHe: 'גמרא', ...(await texto(pos.guemara, VERSOES.guemara)) },
-    { id: 'halacha', titulo: 'Halachá', tituloHe: 'הלכה', subtitulo: 'Peninei Halachá', ...hal },
+    { id: 'guemara', titulo: 'Guemará', tituloHe: 'גמרא', avanco: await avancoGuemara(pos.guemara), ...(await texto(pos.guemara, VERSOES.guemara)) },
+    { id: 'halacha', titulo: 'Halachá', tituloHe: 'הלכה', subtitulo: 'Peninei Halachá', avanco: await avancoPeninei(pos.halacha), ...hal },
   ];
   if (aliaRef) blocos.push({ id: 'chumash', titulo: 'Chumash', tituloHe: 'חומש',
     subtitulo: `${alia + 1}ª aliyá de ${parasha.displayValue.en}`, ...(await texto(aliaRef, VERSOES.chumash)) });
@@ -155,6 +180,7 @@ async function dia(plano, data) {
 await mkdir(RAIZ + 'rascunho', { recursive: true });
 const plano = await carregaPlano();
 for (const data of process.argv.slice(2).sort()) {
+  if (diaDaSemana(data) === 6) { console.log(data, 'Shabat — sem estudo'); delete plano.dias[data]; continue; }
   const r = await dia(plano, data);
   await writeFile(`${RAIZ}rascunho/${data}.json`, JSON.stringify(r, null, 1));
   await writeFile(PLANO, JSON.stringify(plano, null, 1));
