@@ -9,11 +9,15 @@
    "id": "mishna",
    "titulo": "Mishná",
    "tituloHe": "משנה",
-   "ref": "Mishnah Negaim 10:5-6",
-   "heRef": "משנה נגעים י׳:ה׳-ו׳",
+   "avanco": {
+    "texto": "Meguilá · cap. 2 de 4",
+    "pct": 42.4
+   },
+   "ref": "Mishnah Megillah 2:2-3",
+   "heRef": "משנה מגילה ב׳:ב׳-ג׳",
    "he": [
-    "כֵּיצַד מְגַלְּחִין אֶת הַנֶּתֶק. מְגַלֵּחַ חוּצָה לוֹ וּמַנִּיחַ שְׁתֵּי שְׂעָרוֹת סָמוּךְ לוֹ, כְּדֵי שֶׁיְּהֵא נִכָּר אִם פָּשָׂה. הֶחְלִיטוֹ בְשֵׂעָר צָהֹב, הָלַךְ שֵׂעָר צָהֹב וְחָזַר שֵׂעָר צָהֹב, וְכֵן בְּפִשְׂיוֹן, בַּתְּחִלָּה, בְּסוֹף שָׁבוּעַ רִאשׁוֹן, בְּסוֹף שָׁבוּעַ שֵׁנִי, לְאַחַר הַפְּטוּר, הֲרֵי הוּא כְמוֹת שֶׁהָיָה. הֶחְלִיטוֹ בְּפִשְׂיוֹן, וְהָלַךְ הַפִּשְׂיוֹן וְחָזַר הַפִּשְׂיוֹן. וְכֵן בְּשֵׂעָר צָהֹב, בְּסוֹף שָׁבוּעַ רִאשׁוֹן, בְּסוֹף שָׁבוּעַ שֵׁנִי, לְאַחַר הַפְּטוּר, הֲרֵי הוּא כְמוֹ שֶׁהָיָה:",
-    "שְׁנֵי נְתָקִים, זֶה בְצַד זֶה, וְשִׁיטָה שֶׁל שֵׂעָר מַפְסֶקֶת בֵּינֵיהֶם, נִפְרַץ מִמָּקוֹם אֶחָד, טָמֵא. מִשְּׁנֵי מְקוֹמוֹת, טָהוֹר. כַּמָּה תְהֵא הַפִּרְצָה, מְקוֹם שְׁתֵּי שְׂעָרוֹת. נִפְרַץ מִמָּקוֹם אֶחָד כַּגְּרִיס, טָמֵא:"
+    "קְרָאָהּ סֵרוּגִין, וּמִתְנַמְנֵם, יָצָא. הָיָה כוֹתְבָהּ, דּוֹרְשָׁהּ, וּמַגִּיהָהּ, אִם כִּוֵּן לִבּוֹ, יָצָא. וְאִם לָאו, לֹא יָצָא. הָיְתָה כְּתוּבָה בְּסַם, וּבְסִקְרָא, וּבְקוֹמוֹס וּבְקַנְקַנְתּוֹם, עַל הַנְּיָר וְעַל הַדִּפְתְּרָא, לֹא יָצָא, עַד שֶׁתְּהֵא כְּתוּבָה אַשּׁוּרִית, עַל הַסֵּפֶר וּבִדְיוֹ:",
+    "בֶּן עִיר שֶׁהָלַךְ לִכְרַךְ וּבֶן כְּרַךְ שֶׁהָלַךְ לְעִיר, אִם עָתִיד לַחֲזֹר לִמְקוֹמוֹ, קוֹרֵא כִמְקוֹמוֹ. וְאִם לָאו, קוֹרֵא עִמָּהֶן. וּמֵהֵיכָן קוֹרֵא אָדָם אֶת הַמְּגִלָּה וְיוֹצֵא בָּהּ יְדֵי חוֹבָתוֹ, רַבִּי מֵאִיר אוֹמֵר, כֻּלָּהּ. רַבִּי יְהוּדָה אוֹמֵר, מֵאִישׁ יְהוּדִי (אסתר ב ה). רַבִּי יוֹסֵי אוֹמֵר, מֵאַחַר הַדְּבָרִים הָאֵלֶּה (אסתר ג׳:א׳):"
    ],
    "fonte": {
     "he": "Torat Emet 357",
@@ -22,10 +26,10 @@
     "enLicenca": "CC-BY"
    },
    "pt": [
-    "Como se raspa [quem tem] a netek? Raspa-se em volta dela e deixam-se dois fios junto a ela, para que se perceba se se espalhou. Se foi declarado impuro em definitivo pelo pelo amarelo, e o pelo amarelo foi embora e voltou pelo amarelo — e o mesmo com a expansão —, [seja isso] no começo, no fim da primeira semana, no fim da segunda semana ou depois de liberado, ele fica como estava. Se foi declarado impuro em definitivo pela expansão, e a expansão foi embora e voltou a expansão — e o mesmo com o pelo amarelo —, no fim da primeira semana, no fim da segunda semana ou depois de liberado, ele fica como estava.",
-    "Duas netakim, uma ao lado da outra, e uma faixa de cabelo as separa: se se abriu uma passagem num só lugar, é impuro; em dois lugares, é puro. De que tamanho deve ser a passagem? O espaço de dois fios. Se se abriu num só lugar do tamanho de uma grís, é impuro."
+    "Se a leu com interrupções, ou cochilando, cumpriu. Se estava copiando-a, explicando-a ou corrigindo-a: se dirigiu o coração [para cumprir], cumpriu; se não, não cumpriu. Se estava escrita com sam, com sikra, com goma ou com sulfato de cobre, em papiro ou em couro não curtido, não cumpriu — até que esteja escrita em escrita assíria, em pergaminho e com tinta.",
+    "O morador de uma cidade [comum] que foi a uma cidade murada, e o morador de uma cidade murada que foi a uma cidade [comum]: se pretende voltar ao seu lugar, lê conforme o seu lugar; se não, lê com eles. E a partir de onde se lê a Meguilá para cumprir a obrigação? Rabi Meir diz: toda ela. Rabi Yehudá diz: desde 'havia um homem judeu' (Ester 2:5). Rabi Yossé diz: desde 'depois destas coisas' (Ester 3:1)."
    ],
-   "explicacao": "Detalhes práticos da netek: a raspagem em volta da lesão deixa dois fios como 'marco' para medir a expansão, e um sinal de impureza que some e volta mantém o mesmo status. Na segunda mishná, quando duas lesões vizinhas se unem por uma passagem, isso conta como expansão — mas só se for por um lugar; dois lugares tornam a situação diferente."
+   "explicacao": "Aparece aqui a ideia de kavaná: quem está só copiando ou revisando o texto não cumpre, a não ser que tenha intenção de cumprir o mandamento. A Meguilá precisa ser um rolo de verdade: pergaminho, tinta e escrita hebraica quadrada. Na prática, a halachá segue Rabi Meir — lê-se a Meguilá inteira."
   },
   {
    "id": "guemara",

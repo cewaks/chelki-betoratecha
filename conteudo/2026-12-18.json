@@ -9,11 +9,15 @@
    "id": "mishna",
    "titulo": "Mishná",
    "tituloHe": "משנה",
-   "ref": "Mishnah Negaim 10:1-2",
-   "heRef": "משנה נגעים י׳:א׳-ב׳",
+   "avanco": {
+    "texto": "Meguilá · cap. 2 de 4",
+    "pct": 36.4
+   },
+   "ref": "Mishnah Megillah 1:11-2:1",
+   "heRef": "משנה מגילה א׳:י״א-ב׳:א׳",
    "he": [
-    "הַנְּתָקִים מִטַּמְּאִין בִּשְׁנֵי שָׁבוּעוֹת, וּבִשְׁנֵי סִימָנִים, בְּשֵׂעָר צָהֹב דַּק וּבְפִשְׂיוֹן. בְּשֵׂעָר צָהֹב דַּק, לָקוּי קָצָר, דִּבְרֵי רַבִּי עֲקִיבָא. רַבִּי יוֹחָנָן בֶּן נוּרִי אוֹמֵר, אֲפִלּוּ אָרֹךְ. אָמַר רַבִּי יוֹחָנָן בֶּן נוּרִי, מַה הַלָּשׁוֹן אוֹמְרִים, דַּק מַקֵּל זֶה, דַּק קָנֶה זֶה, דַּק לָקוּי קָצָר, אוֹ דַק לָקוּי אָרֹךְ. אָמַר לוֹ רַבִּי עֲקִיבָא, עַד שֶׁאָנוּ לְמֵדִים מִן הַקָּנֶה, נִלְמַד מִן הַשֵּׂעָר. דַּק שְׂעָרוֹ שֶׁל פְּלוֹנִי, דַּק לָקוּי קָצָר, לֹא דַק לָקוּי אָרֹךְ:",
-    "שֵׂעָר צָהֹב דַּק מְטַמֵּא מְכֻנָּס, וּמְפֻזָּר, וּמְבֻצָּר, וְשֶׁלֹּא מְבֻצָּר, הָפוּךְ, וְשֶׁלֹּא הָפוּךְ, דִּבְרֵי רַבִּי יְהוּדָה. רַבִּי שִׁמְעוֹן אוֹמֵר, אֵינוֹ מְטַמֵּא אֶלָּא הָפוּךְ. אָמַר רַבִּי שִׁמְעוֹן, וְדִין הוּא, מָה אִם שֵׂעָר לָבָן, שֶׁאֵין שֵׂעָר אַחֵר מַצִּיל מִיָּדוֹ, אֵינוֹ מְטַמֵּא אֶלָּא הָפוּךְ. שֵׂעָר צָהֹב דַּק שֶׁשֵּׂעָר אַחֵר מַצִּיל מִיָּדוֹ, אֵינוֹ דִין שֶׁלֹּא יְטַמֵּא אֶלָּא הָפוּךְ. רַבִּי יְהוּדָה אוֹמֵר, כָּל מָקוֹם שֶׁצָּרִיךְ לוֹמַר הָפוּךְ, אָמַר הָפוּךְ. אֲבָל הַנֶּתֶק שֶׁנֶּאֱמַר בּוֹ (ויקרא יג) וְלֹא הָיָה בוֹ שֵׂעָר צָהֹב, מְטַמֵּא הָפוּךְ וְשֶׁלֹּא הָפוּךְ:"
+    "אֵין בֵּין שִׁילֹה לִירוּשָׁלַיִם אֶלָּא שֶׁבְּשִׁילֹה אוֹכְלִים קָדָשִׁים קַלִּים וּמַעֲשֵׂר שֵׁנִי בְּכָל הָרוֹאֶה, וּבִירוּשָׁלַיִם לִפְנִים מִן הַחוֹמָה. וְכָאן וְכָאן קָדְשֵׁי קָדָשִׁים נֶאֱכָלִים לִפְנִים מִן הַקְּלָעִים. קְדֻשַּׁת שִׁילֹה יֵשׁ אַחֲרֶיהָ הֶתֵּר, וּקְדֻשַּׁת יְרוּשָׁלַיִם אֵין אַחֲרֶיהָ הֶתֵּר:",
+    "הַקּוֹרֵא אֶת הַמְּגִלָּה לְמַפְרֵעַ, לֹא יָצָא. קְרָאָהּ עַל פֶּה, קְרָאָהּ תַּרְגּוּם, בְּכָל לָשׁוֹן, לֹא יָצָא. אֲבָל קוֹרִין אוֹתָהּ לַלּוֹעֲזוֹת בְּלַעַז. וְהַלּוֹעֵז שֶׁשָּׁמַע אַשּׁוּרִית, יָצָא:"
    ],
    "fonte": {
     "he": "Torat Emet 357",
@@ -22,10 +26,10 @@
     "enLicenca": "CC-BY"
    },
    "pt": [
-    "As netakim (lesões no couro cabeludo ou na barba) tornam-se impuras em duas semanas [de isolamento] e por dois sinais: pelo pelo amarelo fino e pela expansão. 'Pelo amarelo fino' — atrofiado e curto, palavras de Rabi Akiva. Rabi Yochanan ben Nuri diz: mesmo longo. Disse Rabi Yochanan ben Nuri: como se fala na linguagem comum? 'Fina é esta vara', 'fino é este junco' — fino [significa] atrofiado e curto, ou fino atrofiado e longo? Disse-lhe Rabi Akiva: antes de aprendermos do junco, aprendamos do cabelo: 'fino é o cabelo de Fulano' — fino atrofiado e curto, e não fino atrofiado e longo.",
-    "O pelo amarelo fino torna impuro esteja junto ou espalhado, cercado ou não cercado, tenha vindo depois [da lesão] ou não — palavras de Rabi Yehudá. Rabi Shimon diz: só torna impuro se veio depois. Disse Rabi Shimon: e é uma dedução lógica: se o pelo branco, do qual nenhum outro pelo salva, só torna impuro quando veio depois, o pelo amarelo fino, do qual outro pelo salva, não é lógico que só torne impuro quando veio depois? Rabi Yehudá diz: onde era preciso dizer 'virou' [isto é, que veio depois], [a Torá] disse 'virou'; mas na netek, sobre a qual está dito 'e não havia nela pelo amarelo' (Vayikrá 13:32), torna impuro tenha vindo depois ou não."
+    "A única diferença entre Shiló e Jerusalém é que em Shiló se comiam as oferendas de santidade menor e o segundo dízimo em todo lugar de onde se avistava [a cidade], e em Jerusalém [só] dentro da muralha. Nos dois lugares, as oferendas de santidade maior se comiam dentro das cortinas. Depois da santidade de Shiló houve permissão [para altares particulares]; depois da santidade de Jerusalém não há permissão.",
+    "Quem lê a Meguilá fora de ordem não cumpriu [a obrigação]. Se a leu de cor, em tradução [aramaica] ou em qualquer [outra] língua, não cumpriu. Mas para quem fala língua estrangeira pode-se lê-la na língua deles. E quem fala língua estrangeira e a ouviu em escrita assíria [em hebraico], cumpriu."
    ],
-   "explicacao": "O capítulo 10 trata do netek, a lesão nas áreas com cabelo (cabeça e barba). Aqui o sinal de impureza não é o pelo branco, mas o pelo amarelo fino, e os Sábios discutem o que é 'fino' a partir do uso da língua. Rabi Akiva e Rabi Yochanan ben Nuri divergem sobre o comprimento; Rabi Yehudá e Rabi Shimon, sobre se o pelo precisa ter surgido depois da lesão."
+   "explicacao": "A última comparação: o Mishkan ficou em Shiló por séculos, mas a santidade de Jerusalém é permanente — depois dela nunca mais se permitiram altares fora do Templo. Com isso termina o capítulo 1 e começa o capítulo 2, sobre como ler a Meguilá: na ordem, de um rolo escrito, em hebraico. Quem não entende hebraico pode ouvir na sua língua — ou em hebraico, e também cumpre, porque o principal é o anúncio do milagre."
   },
   {
    "id": "guemara",

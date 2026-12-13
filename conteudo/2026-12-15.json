@@ -9,11 +9,15 @@
    "id": "mishna",
    "titulo": "Mishná",
    "tituloHe": "משנה",
-   "ref": "Mishnah Negaim 8:8-9",
-   "heRef": "משנה נגעים ח׳:ח׳-ט׳",
+   "avanco": {
+    "texto": "Meguilá · cap. 1 de 4",
+    "pct": 18.2
+   },
+   "ref": "Mishnah Megillah 1:5-6",
+   "heRef": "משנה מגילה א׳:ה׳-ו׳",
    "he": [
-    "אִם בְּכֻלּוֹ פָרְחָה כְאַחַת, מִתּוֹךְ הַטָּהֳרָה, טָמֵא. וּמִתּוֹךְ הַטֻּמְאָה, טָהוֹר. הַטָּהוֹר מִתּוֹךְ הֶסְגֵּר, פָּטוּר מִן הַפְּרִיעָה וּמִן הַפְּרִימָה וּמִן הַתִּגְלַחַת וּמִן הַצִּפֳּרִים. מִתּוֹךְ הֶחְלֵט, חַיָּב בְּכֻלָּן. זֶה וָזֶה מְטַמְּאִים בְּבִיאָה:",
-    "הַבָּא כֻלּוֹ לָבָן וּבוֹ מִחְיָה כָעֲדָשָׁה, פָּרְחָה בְכֻלּוֹ וְאַחַר כָּךְ חָזְרוּ בוֹ רָאשֵׁי אֵבָרִים, רַבִּי יִשְׁמָעֵאל אוֹמֵר, כַּחֲזִירַת רָאשֵׁי אֵבָרִים בְּבַהֶרֶת גְּדוֹלָה. רַבִּי אֶלְעָזָר בֶּן עֲזַרְיָה אוֹמֵר, כַּחֲזִירַת רָאשֵׁי אֵבָרִים בְּבַהֶרֶת קְטַנָּה:"
+    "אֵין בֵּין יוֹם טוֹב לְשַׁבָּת אֶלָּא אֹכֶל נֶפֶשׁ בִּלְבָד. אֵין בֵּין שַׁבָּת לְיוֹם הַכִּפּוּרִים אֶלָּא שֶׁזֶּה זְדוֹנוֹ בִּידֵי אָדָם וְזֶה זְדוֹנוֹ בְּכָרֵת:",
+    "אֵין בֵּין הַמֻּדָּר הֲנָאָה מֵחֲבֵרוֹ לַמֻּדָּר מִמֶּנּוּ מַאֲכָל אֶלָּא דְּרִיסַת הָרֶגֶל וְכֵלִים שֶׁאֵין עוֹשִׂין בָּהֶן אֹכֶל נֶפֶשׁ. אֵין בֵּין נְדָרִים לִנְדָבוֹת אֶלָּא שֶׁהַנְּדָרִים חַיָּב בְּאַחֲרָיוּתָן, וּנְדָבוֹת אֵינוֹ חַיָּב בְּאַחֲרָיוּתָן:"
    ],
    "fonte": {
     "he": "Torat Emet 357",
@@ -22,10 +26,10 @@
     "enLicenca": "CC-BY"
    },
    "pt": [
-    "Se [a mancha] se espalhou por todo o corpo de uma só vez: se isso aconteceu a partir de um estado de pureza, é impuro; e se a partir de um estado de impureza, é puro. Quem se purifica depois de um isolamento está isento de deixar o cabelo solto, de rasgar as roupas, de raspar [o corpo] e [de trazer] os pássaros; [quem se purifica] depois de ter sido declarado impuro está obrigado a todos eles. Tanto um quanto o outro tornam impuro ao entrar [numa casa].",
-    "Quem vem [ao cohen] todo branco e tem nele carne viva do tamanho de uma lentilha, e [a mancha] se espalhou por todo o corpo e depois reapareceram nele as extremidades dos membros: Rabi Yishmael diz: é como o reaparecimento das extremidades dos membros numa mancha grande; Rabi Elazar ben Azariá diz: é como o reaparecimento das extremidades dos membros numa mancha pequena."
+    "A única diferença entre Yom Tov e Shabat é a preparação de comida. A única diferença entre Shabat e Yom Kipur é que quem viola um deles de propósito é punido por mãos humanas [o Shabat, pelo tribunal], e o outro, com karet.",
+    "A única diferença entre quem está proibido por voto de ter qualquer proveito do seu companheiro e quem está proibido [só] da comida dele é pisar [no seu terreno] e [usar] utensílios que não servem para preparar comida. A única diferença entre os votos (nedarim) e as doações (nedavot) é que pelos votos a pessoa é responsável, e pelas doações não é responsável."
    ],
-   "explicacao": "A regra paradoxal da tsaraat: a mancha que cobre o corpo inteiro é sinal de pureza para quem já estava impuro, mas de impureza para quem estava puro. A mishná lembra também que só quem foi declarado impuro em definitivo (muchlat) precisa, ao se purificar, raspar-se e trazer os dois pássaros; quem foi apenas isolado (musgar) está isento."
+   "explicacao": "Começa aqui uma série famosa de mishnayot 'ein bein… ela' — 'a única diferença entre X e Y é…' —, que compara pares de leis parecidas. Yom Tov permite cozinhar (ochel nefesh), o que o Shabat proíbe; o Yom Kipur é tão rigoroso quanto o Shabat, mas a punição é diferente. No voto (neder: 'prometo trazer uma oferenda') a pessoa responde se o animal se perder; na doação (nedavá: 'este animal será oferenda') não."
   },
   {
    "id": "guemara",

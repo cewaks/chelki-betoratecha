@@ -9,11 +9,15 @@
    "id": "mishna",
    "titulo": "Mishná",
    "tituloHe": "משנה",
-   "ref": "Mishnah Negaim 8:10-9:1",
-   "heRef": "משנה נגעים ח׳:י׳-ט׳:א׳",
+   "avanco": {
+    "texto": "Meguilá · cap. 1 de 4",
+    "pct": 24.2
+   },
+   "ref": "Mishnah Megillah 1:7-8",
+   "heRef": "משנה מגילה א׳:ז׳-ח׳",
    "he": [
-    "יֵשׁ מַרְאֶה נִגְעוֹ לַכֹּהֵן וְנִשְׂכָּר, וְיֵשׁ מַרְאֶה וּמַפְסִיד. כֵּיצַד. מִי שֶׁהָיָה מֻחְלָט, וְהָלְכוּ לָהֶן סִימָנֵי טֻמְאָה, לֹא הִסְפִּיק לְהַרְאוֹתָהּ לַכֹּהֵן עַד שֶׁפָּרְחָה בְכֻלּוֹ, טָהוֹר. שֶׁאִלּוּ הֶרְאָה לַכֹּהֵן, הָיָה טָמֵא. בַּהֶרֶת וְאֵין בָּהּ כְּלוּם, לֹא הִסְפִּיק לְהַרְאוֹתָהּ לַכֹּהֵן עַד שֶׁפָּרְחָה בְכֻלּוֹ, טָמֵא. שֶׁאִלּוּ הֶרְאָה לַכֹּהֵן, הָיָה טָהוֹר:",
-    "הַשְּׁחִין וְהַמִּכְוָה מִטַּמְּאִין בְּשָׁבוּעַ אֶחָד, בִּשְׁנֵי סִימָנִים, בְּשֵׂעָר לָבָן וּבְפִשְׂיוֹן. אֵיזֶה הוּא הַשְּׁחִין. לָקָה בְעֵץ אוֹ בְאֶבֶן אוֹ בְגֶפֶת אוֹ בְמֵי טְבֶרְיָא, כֹּל שֶׁאֵינוֹ מֵחֲמַת הָאֵשׁ, זֶה הוּא שְׁחִין. אֵיזוֹ הִיא מִכְוָה. נִכְוָה בְגַחֶלֶת אוֹ בְרֶמֶץ, כֹּל שֶׁהוּא מֵחֲמַת הָאֵשׁ, זוֹ הִיא מִכְוָה:"
+    "אֵין בֵּין זָב הָרוֹאֶה שְׁתֵּי רְאִיּוֹת לְרוֹאֶה שָׁלֹשׁ אֶלָּא קָרְבָּן. אֵין בֵּין מְצֹרָע מֻסְגָּר לִמְצֹרָע מֻחְלָט אֶלָּא פְרִיעָה וּפְרִימָה. אֵין בֵּין טָהוֹר מִתּוֹךְ הֶסְגֵּר לְטָהוֹר מִתּוֹךְ הֶחְלֵט אֶלָּא תִגְלַחַת וְצִפֳּרִים:",
+    "אֵין בֵּין סְפָרִים לִתְפִלִּין וּמְזוּזוֹת אֶלָּא שֶׁהַסְּפָרִים נִכְתָּבִין בְּכָל לָשׁוֹן, וּתְפִלִּין וּמְזוּזוֹת אֵינָן נִכְתָּבוֹת אֶלָּא אַשּׁוּרִית. רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל אוֹמֵר, אַף בַּסְּפָרִים לֹא הִתִּירוּ שֶׁיִּכָּתְבוּ אֶלָּא יְוָנִית:"
    ],
    "fonte": {
     "he": "Torat Emet 357",
@@ -22,10 +26,10 @@
     "enLicenca": "CC-BY"
    },
    "pt": [
-    "Há quem mostra a sua lesão ao cohen e ganha, e há quem mostra e perde. Como assim? Quem estava declarado impuro em definitivo, e os sinais de impureza desapareceram, e não chegou a mostrá-la ao cohen antes que [a mancha] se espalhasse por todo o corpo — é puro; pois, se tivesse mostrado ao cohen [antes], seria [declarado puro e depois] impuro. Uma mancha sem nada [de sinal de impureza], e não chegou a mostrá-la ao cohen antes que se espalhasse por todo o corpo — é impuro; pois, se tivesse mostrado ao cohen, seria [declarado] puro.",
-    "O furúnculo e a queimadura tornam-se impuros em uma semana [de isolamento], por dois sinais: pelo branco e pela expansão. O que é furúnculo? Quem foi ferido por madeira, por pedra, por bagaço [de azeitona] ou pelas águas [termais] de Tiberíades — tudo o que não vem do fogo, isso é furúnculo. O que é queimadura? Quem se queimou com uma brasa ou com cinza quente — tudo o que vem do fogo, isso é queimadura."
+    "A única diferença entre o zav que viu [fluxo] duas vezes e o que viu três é a oferenda. A única diferença entre o metsorá isolado e o metsorá declarado [impuro] é deixar o cabelo solto e rasgar as roupas. A única diferença entre quem se purificou depois do isolamento e quem se purificou depois de declarado impuro é o raspar [o corpo] e as aves.",
+    "A única diferença entre os livros [do Tanach] e os tefilin e as mezuzot é que os livros podem ser escritos em qualquer língua, e os tefilin e as mezuzot só em escrita assíria. Raban Shimon ben Gamliel diz: também os livros, só permitiram que fossem escritos [além do hebraico] em grego."
    ],
-   "explicacao": "Fecha o capítulo 8 com uma consequência prática da regra de ontem: o mesmo quadro pode resultar em pureza ou impureza dependendo de quando a pessoa foi ao cohen — o status só muda pela palavra do cohen. O capítulo 9 abre um novo tema: lesões sobre um furúnculo (shechin) ou uma queimadura (michvá), que têm regras próprias: só uma semana de isolamento e sem o sinal da carne viva."
+   "explicacao": "Mais pares de 'a única diferença'. O metsorá é quem tem tsaraat — o mesmo assunto do tratado Negaim: o isolado (hesguer) ainda está em observação, o declarado (muchlat) é impuro de vez e anda de luto. A 'escrita assíria' (ketav ashuri) é a escrita hebraica quadrada que usamos até hoje nos rolos da Torá, tefilin e mezuzot."
   },
   {
    "id": "guemara",

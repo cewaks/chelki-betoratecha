@@ -5,12 +5,12 @@ PWA pessoal de estudo diário (~10 min), no espírito do "ותן חלקנו": um
 ## Programa do dia (desde domingo, 13/12/2026)
 | Bloco | Fonte | Ciclo |
 |---|---|---|
-| Mishná | Mishná Yomit | 2 mishnayot/dia (calendário da Sefaria) |
+| Mishná | Mishná em sequência própria (Seder Moed) | 2 mishnayot/dia, começa em Meguilá 1:1 |
 | Guemará | Talmud Bavli em sequência própria | começa em Berachot 2a, ~120 palavras/dia, continua de onde parou |
 | Halachá | Peninei Halachá (Rav Eliezer Melamed) | 1 seção por dia, começa em Shabat 1:1 |
 | Chumash | aliyá do dia da parashá | domingo = 1ª … sexta = 6ª (calendário de Israel) |
 
-**Shabat:** não há estudo. O gerador não cria arquivo para sábado; Guemará e Peninei continuam no domingo de onde pararam; a Mishná segue o calendário (a do Shabat fica sem estudar). No app, o Shabat não quebra a sequência.
+**Shabat:** não há estudo. O gerador não cria arquivo para sábado; Mishná, Guemará e Peninei continuam no domingo de onde pararam. No app, o Shabat não quebra a sequência.
 
 As posições das leituras em sequência ficam em `tools/plano.json` (uma entrada por data). Para mudar de livro do Peninei ou de tratado, edite a última entrada ali.
 O programa começa em 13/12/2026 (constante `INICIO` no index.html); dias anteriores foram removidos e marcações de antes dessa data são apagadas pelo app.

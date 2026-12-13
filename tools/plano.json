@@ -10,6 +10,16 @@
     "livro": "Peninei Halakhah, Shabbat",
     "cap": 1,
     "sec": 1
+   },
+   "mishna": "Mishnah Megillah 1:1-2",
+   "mishnaProximo": {
+    "livro": "Mishnah Megillah",
+    "cap": 1,
+    "num": 3
+   },
+   "mishnaAvanco": {
+    "texto": "Meguilá · cap. 1 de 4",
+    "pct": 6.1
    }
   },
   "2026-12-14": {
@@ -22,6 +32,16 @@
     "livro": "Peninei Halakhah, Shabbat",
     "cap": 1,
     "sec": 2
+   },
+   "mishna": "Mishnah Megillah 1:3-4",
+   "mishnaProximo": {
+    "livro": "Mishnah Megillah",
+    "cap": 1,
+    "num": 5
+   },
+   "mishnaAvanco": {
+    "texto": "Meguilá · cap. 1 de 4",
+    "pct": 12.1
    }
   },
   "2026-12-15": {
@@ -34,6 +54,16 @@
     "livro": "Peninei Halakhah, Shabbat",
     "cap": 1,
     "sec": 3
+   },
+   "mishna": "Mishnah Megillah 1:5-6",
+   "mishnaProximo": {
+    "livro": "Mishnah Megillah",
+    "cap": 1,
+    "num": 7
+   },
+   "mishnaAvanco": {
+    "texto": "Meguilá · cap. 1 de 4",
+    "pct": 18.2
    }
   },
   "2026-12-16": {
@@ -46,6 +76,16 @@
     "livro": "Peninei Halakhah, Shabbat",
     "cap": 1,
     "sec": 4
+   },
+   "mishna": "Mishnah Megillah 1:7-8",
+   "mishnaProximo": {
+    "livro": "Mishnah Megillah",
+    "cap": 1,
+    "num": 9
+   },
+   "mishnaAvanco": {
+    "texto": "Meguilá · cap. 1 de 4",
+    "pct": 24.2
    }
   },
   "2026-12-17": {
@@ -58,6 +98,16 @@
     "livro": "Peninei Halakhah, Shabbat",
     "cap": 1,
     "sec": 5
+   },
+   "mishna": "Mishnah Megillah 1:9-10",
+   "mishnaProximo": {
+    "livro": "Mishnah Megillah",
+    "cap": 1,
+    "num": 11
+   },
+   "mishnaAvanco": {
+    "texto": "Meguilá · cap. 1 de 4",
+    "pct": 30.3
    }
   },
   "2026-12-18": {
@@ -70,6 +120,16 @@
     "livro": "Peninei Halakhah, Shabbat",
     "cap": 1,
     "sec": 6
+   },
+   "mishna": "Mishnah Megillah 1:11-2:1",
+   "mishnaProximo": {
+    "livro": "Mishnah Megillah",
+    "cap": 2,
+    "num": 2
+   },
+   "mishnaAvanco": {
+    "texto": "Meguilá · cap. 2 de 4",
+    "pct": 36.4
    }
   },
   "2026-12-20": {
@@ -82,6 +142,16 @@
     "livro": "Peninei Halakhah, Shabbat",
     "cap": 1,
     "sec": 7
+   },
+   "mishna": "Mishnah Megillah 2:2-3",
+   "mishnaProximo": {
+    "livro": "Mishnah Megillah",
+    "cap": 2,
+    "num": 4
+   },
+   "mishnaAvanco": {
+    "texto": "Meguilá · cap. 2 de 4",
+    "pct": 42.4
    }
   },
   "2026-12-21": {
@@ -94,6 +164,16 @@
     "livro": "Peninei Halakhah, Shabbat",
     "cap": 1,
     "sec": 8
+   },
+   "mishna": "Mishnah Megillah 2:4-5",
+   "mishnaProximo": {
+    "livro": "Mishnah Megillah",
+    "cap": 2,
+    "num": 6
+   },
+   "mishnaAvanco": {
+    "texto": "Meguilá · cap. 2 de 4",
+    "pct": 48.5
    }
   }
  }

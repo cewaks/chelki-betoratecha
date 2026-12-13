@@ -3,7 +3,7 @@
 // Saída: rascunho/AAAA-MM-DD.json  (hebraico + inglês de referência; o português é preenchido depois)
 //
 // Programa (desde 2026-12-13):
-//   mishna   — Mishná Yomit (calendário da Sefaria, 2 mishnayot)
+//   mishna   — Mishná em sequência própria, 2 mishnayot por dia, começando em Meguilá 1:1 (desde 13/12)
 //   guemara  — Guemará em sequência própria a partir de Berachot 2a (~PALAVRAS_GUEMARA palavras/dia)
 //   halacha  — Peninei Halachá em sequência, 1 seção por dia, começando em Shabat 1:1
 //   chumash  — aliyá do dia da parashá, calendário de Israel (domingo = 1ª ... sexta = 6ª)
@@ -16,7 +16,8 @@ const API = 'https://www.sefaria.org/api';
 const RAIZ = new URL('..', import.meta.url).pathname;
 const PLANO = RAIZ + 'tools/plano.json';
 const PALAVRAS_GUEMARA = 120;
-const INICIO = { guemara: { amud: 'Berakhot 2a', seg: 1 }, halacha: { livro: 'Peninei Halakhah, Shabbat', cap: 1, sec: 1 } };
+const MISHNAYOT_POR_DIA = 2;
+const INICIO = { mishna: { livro: 'Mishnah Megillah', cap: 1, num: 1 }, guemara: { amud: 'Berakhot 2a', seg: 1 }, halacha: { livro: 'Peninei Halakhah, Shabbat', cap: 1, sec: 1 } };
 
 const VERSOES = {
   mishna:  { he: 'Torat Emet 357', en: 'Mishnah Yomit by Dr. Joshua Kulp' },
@@ -112,7 +113,7 @@ async function proximaSecao(pos) {
 }
 
 // ---- avanço nas leituras em sequência ----
-const NOME_PT = { 'Berakhot': 'Berachot', 'Shabbat': 'Shabat', 'Eruvin': 'Eruvin', 'Pesachim': 'Pessachim', 'Peninei Halakhah, Shabbat': 'Shabat' };
+const NOME_PT = { 'Mishnah Megillah': 'Meguilá', 'Mishnah Rosh Hashanah': 'Rosh Hashaná', 'Mishnah Sukkah': 'Sucá', 'Mishnah Taanit': 'Taanit', 'Berakhot': 'Berachot', 'Shabbat': 'Shabat', 'Eruvin': 'Eruvin', 'Pesachim': 'Pessachim', 'Peninei Halakhah, Shabbat': 'Shabat' };
 const cacheForma = {};
 async function forma(livro) {
   if (!cacheForma[livro]) cacheForma[livro] = (await getJSON(`${API}/shape/${encodeURIComponent(livro)}`))[0];
@@ -142,13 +143,37 @@ async function carregaPlano() {
   return existsSync(PLANO) ? JSON.parse(await readFile(PLANO, 'utf8')) : { dias: {} };
 }
 
+// ---- Mishná em sequência ----
+async function trechoMishna(pos) {                      // pos = próxima mishná a estudar
+  const caps = (await forma(pos.livro)).chapters;
+  let { cap, num } = pos;
+  if (cap > caps.length) throw new Error(`Fim de ${pos.livro}: escolher o próximo tratado em tools/plano.json`);
+  const ini = { cap, num };
+  for (let i = 1; i < MISHNAYOT_POR_DIA; i++) {
+    if (num < caps[cap - 1]) num++;
+    else if (cap < caps.length) { cap++; num = 1; }
+  }
+  const ref = `${pos.livro} ${ini.cap}:${ini.num}` + (cap === ini.cap ? (num > ini.num ? `-${num}` : '') : `-${cap}:${num}`);
+  const proximo = num < caps[cap - 1] ? { livro: pos.livro, cap, num: num + 1 } : { livro: pos.livro, cap: cap + 1, num: 1 };
+  const total = caps.reduce((a, c) => a + c), feitas = caps.slice(0, cap - 1).reduce((a, c) => a + c, 0) + num;
+  return { ref, proximo, avanco: { texto: `${NOME_PT[pos.livro] || pos.livro} · cap. ${cap} de ${caps.length}`, pct: Math.round(1000 * feitas / total) / 10 } };
+}
+
 async function posicoes(plano, data) {
-  if (plano.dias[data]) return plano.dias[data];
   const anteriores = Object.keys(plano.dias).filter(d => d < data).sort();
   const ult = anteriores.length ? plano.dias[anteriores.at(-1)] : null;
+  if (plano.dias[data]) {
+    const p = plano.dias[data];
+    if (!p.mishna) {                                     // dias gerados antes da Mishná em sequência
+      const m = await trechoMishna(ult?.mishnaProximo || INICIO.mishna);
+      Object.assign(p, { mishna: m.ref, mishnaProximo: m.proximo, mishnaAvanco: m.avanco });
+    }
+    return p;
+  }
   const g = await trechoGuemara(ult ? ult.guemaraProximo : INICIO.guemara);
   const h = ult ? await proximaSecao(ult.halacha) : INICIO.halacha;
-  return (plano.dias[data] = { guemara: g.ref, guemaraProximo: g.proximo, halacha: h });
+  const m = await trechoMishna(ult?.mishnaProximo || INICIO.mishna);
+  return (plano.dias[data] = { mishna: m.ref, mishnaProximo: m.proximo, mishnaAvanco: m.avanco, guemara: g.ref, guemaraProximo: g.proximo, halacha: h });
 }
 
 async function dia(plano, data) {
@@ -156,14 +181,13 @@ async function dia(plano, data) {
   const cal = await getJSON(`${API}/calendars?year=${y}&month=${m}&day=${dd}&diaspora=0&timezone=Asia/Jerusalem`);
   const item = t => cal.calendar_items.find(i => i.title.en === t);
   const parasha = item('Parashat Hashavua');
-  const mish = item('Daily Mishnah');
   const pos = await posicoes(plano, data);
   const alia = diaDaSemana(data);                         // 0 = domingo
   const aliaRef = parasha?.extraDetails?.aliyot?.[alia];
 
   const hal = await texto(`${pos.halacha.livro} ${pos.halacha.cap}:${pos.halacha.sec}`, VERSOES.halacha);
   const blocos = [
-    { id: 'mishna',  titulo: 'Mishná',  tituloHe: 'משנה', ...(await texto(mish.ref, VERSOES.mishna)) },
+    { id: 'mishna',  titulo: 'Mishná',  tituloHe: 'משנה', avanco: pos.mishnaAvanco, ...(await texto(pos.mishna, VERSOES.mishna)) },
     { id: 'guemara', titulo: 'Guemará', tituloHe: 'גמרא', avanco: await avancoGuemara(pos.guemara), ...(await texto(pos.guemara, VERSOES.guemara)) },
     { id: 'halacha', titulo: 'Halachá', tituloHe: 'הלכה', subtitulo: 'Peninei Halachá', avanco: await avancoPeninei(pos.halacha), ...hal },
   ];

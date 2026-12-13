@@ -9,11 +9,15 @@
    "id": "mishna",
    "titulo": "Mishná",
    "tituloHe": "משנה",
-   "ref": "Mishnah Negaim 8:6-7",
-   "heRef": "משנה נגעים ח׳:ו׳-ז׳",
+   "avanco": {
+    "texto": "Meguilá · cap. 1 de 4",
+    "pct": 12.1
+   },
+   "ref": "Mishnah Megillah 1:3-4",
+   "heRef": "משנה מגילה א׳:ג׳-ד׳",
    "he": [
-    "שְׁתֵּי בֶהָרוֹת, אַחַת טְמֵאָה וְאַחַת טְהוֹרָה, פָּרְחָה מִזּוֹ לָזוֹ וְאַחַר כָּךְ פָּרְחָה בְכֻלּוֹ, טָהוֹר. בִּשְׂפָתוֹ הָעֶלְיוֹנָה, בִּשְׂפָתוֹ הַתַּחְתּוֹנָה, בִּשְׁתֵּי אֶצְבְּעוֹתָיו, בִּשְׁנֵי רִיסֵי עֵינָיו, אַף עַל פִּי שֶׁמְּדֻבָּקִים זֶה לָזֶה וְהֵם נִרְאִים כְּאֶחָד, טָהוֹר. פָּרְחָה בְכֻלּוֹ, אֲבָל לֹא בַבֹּהַק, טָמֵא. חָזְרוּ בוֹ רָאשֵׁי אֵבָרִים כְּמִין בֹּהַק, טָהוֹר. חָזְרוּ בוֹ רָאשֵׁי אֵבָרִים פָּחוֹת מִכָּעֲדָשָׁה, רַבִּי מֵאִיר מְטַמֵּא. וַחֲכָמִים אוֹמְרִים, בֹּהַק פָּחוֹת מִכָּעֲדָשָׁה, סִימַן טֻמְאָה בַתְּחִלָּה, וְאֵין סִימַן טֻמְאָה בַסּוֹף:",
-    "הַבָּא כֻלּוֹ לָבָן, יַסְגִּיר. נוֹלַד לוֹ שֵׂעָר לָבָן, יַחְלִיט. הִשְׁחִירוּ שְׁתֵּיהֶם אוֹ אַחַת מֵהֶן, הִקְצִירוּ שְׁתֵּיהֶן אוֹ אַחַת מֵהֶן, נִסְמַךְ הַשְּׁחִין לִשְׁתֵּיהֶן אוֹ לְאַחַת מֵהֶן, הִקִּיף הַשְּׁחִין אֶת שְׁתֵּיהֶן אוֹ אֶת אַחַת מֵהֶן, אוֹ חִלְּקָן הַשְּׁחִין וּמִחְיַת הַשְּׁחִין הַמִּכְוָה וּמִחְיַת הַמִּכְוָה וְהַבֹּהַק. נוֹלַד לוֹ מִחְיָה אוֹ שֵׂעָר לָבָן, טָמֵא. לֹא נוֹלַד לוֹ לֹא מִחְיָה וְלֹא שֵׂעָר לָבָן, טָהוֹר. וְכֻלָּן שֶׁחָזְרוּ בָהֶן רָאשֵׁי אֵבָרִים, הֲרֵי אֵלּוּ כְמוֹת שֶׁהָיוּ. פָּרְחָה בְמִקְצָתוֹ, טָמֵא. פָּרְחָה בְכֻלּוֹ, הֲרֵי הוּא טָהוֹר:"
+    "אֵיזוֹ הִיא עִיר גְּדוֹלָה, כֹּל שֶׁיֵּשׁ בָּהּ עֲשָׂרָה בַטְלָנִים. פָּחוֹת מִכָּאן, הֲרֵי זֶה כְפָר. בָּאֵלּוּ אָמְרוּ מַקְדִּימִין וְלֹא מְאַחֲרִין. אֲבָל זְמַן עֲצֵי כֹהֲנִים וְתִשְׁעָה בְאָב, חֲגִיגָה וְהַקְהֵל, מְאַחֲרִין וְלֹא מַקְדִּימִין. אַף עַל פִּי שֶׁאָמְרוּ מַקְדִּימִין וְלֹא מְאַחֲרִין, מֻתָּרִין בְּהֶסְפֵּד וּבְתַעֲנִיּוֹת וּמַתָּנוֹת לָאֶבְיוֹנִים. אָמַר רַבִּי יְהוּדָה, אֵימָתַי, מְקוֹם שֶׁנִּכְנָסִין בְּשֵׁנִי וּבַחֲמִישִׁי. אֲבָל מְקוֹם שֶׁאֵין נִכְנָסִין לֹא בְּשֵׁנִי וְלֹא בַחֲמִישִׁי, אֵין קוֹרִין אוֹתָהּ אֶלָּא בִזְמַנָּהּ:",
+    "קָרְאוּ אֶת הַמְּגִלָּה בַּאֲדָר הָרִאשׁוֹן וְנִתְעַבְּרָה הַשָּׁנָה, קוֹרִין אוֹתָהּ בַּאֲדָר הַשֵּׁנִי, אֵין בֵּין אֲדָר הָרִאשׁוֹן לַאֲדָר הַשֵּׁנִי אֶלָּא קְרִיאַת הַמְּגִלָּה וּמַתָּנוֹת לָאֶבְיוֹנִים:"
    ],
    "fonte": {
     "he": "Torat Emet 357",
@@ -22,10 +26,10 @@
     "enLicenca": "CC-BY"
    },
    "pt": [
-    "Duas manchas brancas, uma impura e uma pura, que se espalharam uma até a outra e depois se espalharam por todo o corpo — é puro. [Manchas] no lábio superior e no inferior, em dois dedos, nas duas pálpebras — mesmo que estejam grudadas uma na outra e pareçam uma só — é puro. Se se espalhou por todo o corpo, mas não sobre o bohak (mancha esbranquiçada inofensiva) — é impuro. Se reapareceram as extremidades dos membros com aparência de bohak — é puro. Se reapareceram as extremidades dos membros em menos que uma lentilha — Rabi Meir declara impuro; e os Sábios dizem: bohak de menos de uma lentilha é sinal de impureza no começo, mas não é sinal de impureza no fim.",
-    "Quem vem [ao cohen] todo branco é isolado. Se surgiu pelo branco, é declarado impuro. Se [os dois pelos] escureceram, os dois ou um deles; se encurtaram, os dois ou um deles; se um furúnculo encostou nos dois ou num deles; se um furúnculo cercou os dois ou um deles; ou se os separou um furúnculo, a carne viva do furúnculo, uma queimadura, a carne viva da queimadura ou um bohak — [é puro]. Se surgiu carne viva ou pelo branco, é impuro; se não surgiu nem carne viva nem pelo branco, é puro. E em todos esses casos em que reapareceram as extremidades dos membros, ficam como eram. Se se espalhou por parte do corpo, impuro; por todo o corpo, é puro."
+    "O que é uma cidade grande? Toda a que tem dez 'desocupados' (batlanim). Menos que isso, é um povoado. Sobre estes [casos] disseram que se antecipa e não se adia. Mas a data da [oferta de] lenha dos cohanim, Tishá be-Av, a chaguigá e o Hakhel adiam-se e não se antecipam. Embora tenham dito que se antecipa e não se adia, [nos dias em que os povoados leem antes] é permitido fazer elogios fúnebres e jejuar, e os presentes aos pobres [são dados no dia em que se lê]. Disse Rabi Yehudá: quando é assim? Num lugar onde [os moradores] vêm [à cidade] na segunda e na quinta. Mas num lugar onde não vêm nem na segunda nem na quinta, só se lê no seu tempo.",
+    "Se leram a Meguilá em Adar I e depois o ano foi declarado bissexto, leem-na [de novo] em Adar II. A única diferença entre Adar I e Adar II é a leitura da Meguilá e os presentes aos pobres."
    ],
-   "explicacao": "Termina o capítulo 8 com casos-limite: manchas que se juntam, manchas que parecem uma só, e o bohak — uma descoloração inofensiva que não é tsaraat. O pelo branco como sinal de impureza exige dois pelos brancos, longos e dentro da mancha; qualquer alteração neles anula o sinal."
+   "explicacao": "Os 'dez desocupados' são dez homens livres para estar sempre na sinagoga, garantindo o minyan — é isso que faz de um lugar uma 'cidade'. Repare no princípio: um mandamento alegre pode ser antecipado, mas um dia triste (Tishá be-Av) ou um dever pesado só se adia. E este ano é bissexto: há Adar I e Adar II, e Purim cai em Adar II (em março) — exatamente o caso da segunda mishná."
   },
   {
    "id": "guemara",

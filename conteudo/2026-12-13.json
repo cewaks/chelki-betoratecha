@@ -9,11 +9,15 @@
    "id": "mishna",
    "titulo": "Mishná",
    "tituloHe": "משנה",
-   "ref": "Mishnah Negaim 8:4-5",
-   "heRef": "משנה נגעים ח׳:ד׳-ה׳",
+   "avanco": {
+    "texto": "Meguilá · cap. 1 de 4",
+    "pct": 6.1
+   },
+   "ref": "Mishnah Megillah 1:1-2",
+   "heRef": "משנה מגילה א׳:א׳-ב׳",
    "he": [
-    "כָּל פְּרִיחַת רָאשֵׁי אֵבָרִים שֶׁבִּפְרִיחָתָן טִהֲרוּ טָמֵא, כְּשֶׁיַּחְזְרוּ טְמֵאִים. כָּל חֲזִירַת רָאשֵׁי אֵבָרִים שֶׁבַּחֲזִירָתָם טִמְּאוּ טָהוֹר, נִתְכַּסּוּ, טָהוֹר. נִתְגַּלּוּ, טָמֵא, אֲפִלּוּ מֵאָה פְעָמִים:",
-    "כֹּל הָרָאוּי לִטַּמֵּא בְנֶגַע הַבַּהֶרֶת, מְעַכֵּב אֶת הַפְּרִיחָה. כֹּל שֶׁאֵינוֹ רָאוּי לִטַּמֵּא בְנֶגַע הַבַּהֶרֶת, אֵינוֹ מְעַכֵּב אֶת הַפְּרִיחָה. כֵּיצַד. פָּרְחָה בְכֻלּוֹ, אֲבָל לֹא בָרֹאשׁ וּבַזָּקָן, בַּשְּׁחִין, בַּמִּכְוָה וּבַקֶּדַח הַמּוֹרְדִין, חָזַר הָרֹאשׁ וְהַזָּקָן וְנִקְרְחוּ, הַשְּׁחִין וְהַמִּכְוָה וְהַקֶּדַח וְנַעֲשׂוּ צָרֶבֶת, טְהוֹרִים. פָּרְחָה בְכֻלּוֹ, אֲבָל לֹא בְכַחֲצִי עֲדָשָׁה הַסָּמוּךְ לָרֹאשׁ וְלַזָּקָן, לַשְּׁחִין, לַמִּכְוָה, וְלַקֶּדַח, חָזַר הָרֹאשׁ וְהַזָּקָן וְנִקְרְחוּ, הַשְּׁחִין וְהַמִּכְוָה וְהַקֶּדַח וְנַעֲשׂוּ צָרֶבֶת, אַף עַל פִּי שֶׁנַּעֲשָׂה מְקוֹם הַמִּחְיָה בַּהֶרֶת, טָמֵא, עַד שֶׁתִּפְרַח בְּכֻלּוֹ:"
+    "מְגִלָּה נִקְרֵאת בְּאַחַד עָשָׂר, בִּשְׁנֵים עָשָׂר, בִּשְׁלֹשָׁה עָשָׂר, בְּאַרְבָּעָה עָשָׂר, בַּחֲמִשָּׁה עָשָׂר, לֹא פָחוֹת וְלֹא יוֹתֵר. כְּרַכִּין הַמֻּקָּפִין חוֹמָה מִימוֹת יְהוֹשֻׁעַ בִּן נוּן, קוֹרִין בַּחֲמִשָּׁה עָשָׂר. כְּפָרִים וַעֲיָרוֹת גְּדוֹלוֹת, קוֹרִין בְּאַרְבָּעָה עָשָׂר, אֶלָּא שֶׁהַכְּפָרִים מַקְדִּימִין לְיוֹם הַכְּנִיסָה:",
+    "כֵּיצַד. חָל לִהְיוֹת יוֹם אַרְבָּעָה עָשָׂר בַּשֵּׁנִי, כְּפָרִים וַעֲיָרוֹת גְּדוֹלוֹת קוֹרִין בּוֹ בַיּוֹם, וּמֻקָּפוֹת חוֹמָה לְמָחָר. חָל לִהְיוֹת בַּשְּׁלִישִׁי אוֹ בָּרְבִיעִי, כְּפָרִים מַקְדִּימִין לְיוֹם הַכְּנִיסָה וַעֲיָרוֹת גְּדוֹלוֹת קוֹרִין בּוֹ בַיּוֹם, וּמֻקָּפוֹת חוֹמָה לְמָחָר. חָל לִהְיוֹת בָּחֲמִישִׁי, כְּפָרִים וַעֲיָרוֹת גְּדוֹלוֹת קוֹרִין בּוֹ בַיּוֹם, וּמֻקָּפוֹת חוֹמָה לְמָחָר. חָל לִהְיוֹת עֶרֶב שַׁבָּת, כְּפָרִים מַקְדִּימִין לְיוֹם הַכְּנִיסָה, וַעֲיָרוֹת גְּדוֹלוֹת וּמֻקָּפוֹת חוֹמָה קוֹרִין בּוֹ בַיּוֹם. חָל לִהְיוֹת בְּשַׁבָּת, כְּפָרִים וַעֲיָרוֹת גְּדוֹלוֹת מַקְדִּימִין וְקוֹרִין לְיוֹם הַכְּנִיסָה, וּמֻקָּפוֹת חוֹמָה לְמָחָר. חָל לִהְיוֹת אַחַר הַשַּׁבָּת, כְּפָרִים מַקְדִּימִין לְיוֹם הַכְּנִיסָה, וַעֲיָרוֹת גְּדוֹלוֹת קוֹרִין בּוֹ בַיּוֹם, וּמֻקָּפוֹת חוֹמָה לְמָחָר:"
    ],
    "fonte": {
     "he": "Torat Emet 357",
@@ -22,10 +26,10 @@
     "enLicenca": "CC-BY"
    },
    "pt": [
-    "Em todo caso em que [a mancha] cobriu as extremidades dos membros e por isso o impuro foi declarado puro — quando elas reaparecerem, fica impuro. Em todo caso em que as extremidades reapareceram e por isso o puro foi declarado impuro — se voltarem a ser cobertas, é puro; se reaparecerem, impuro — mesmo cem vezes.",
-    "Toda parte [do corpo] que pode se tornar impura por uma mancha branca impede [que se considere que a mancha] cobriu tudo; toda parte que não pode se tornar impura por uma mancha não impede. Como? Se se espalhou por todo o corpo, mas não pela cabeça e pela barba, nem pelo furúnculo, queimadura ou ferida supurando; e depois a cabeça e a barba ficaram calvas, e o furúnculo, queimadura e ferida viraram cicatriz — é puro. Se se espalhou por todo o corpo, menos um espaço de meia lentilha junto à cabeça, à barba, ao furúnculo, à queimadura ou à ferida; e depois a cabeça e a barba ficaram calvas, e o furúnculo etc. viraram cicatriz — mesmo que o lugar da carne viva tenha virado mancha, é impuro, até que [uma mancha] se espalhe por todo o corpo."
+    "A Meguilá é lida no dia onze, no doze, no treze, no catorze ou no quinze [de Adar] — nem antes nem depois. As cidades cercadas por muralha desde os dias de Yehoshua bin Nun leem no dia quinze; os povoados e as cidades grandes leem no dia catorze, só que os povoados antecipam para o 'dia da reunião'.",
+    "Como assim? Se o dia catorze cai na segunda-feira, os povoados e as cidades grandes leem nesse dia, e as muradas no dia seguinte. Se cai na terça ou na quarta, os povoados antecipam para o dia da reunião, as cidades grandes leem nesse dia, e as muradas no dia seguinte. Se cai na quinta, os povoados e as cidades grandes leem nesse dia, e as muradas no dia seguinte. Se cai na sexta, os povoados antecipam para o dia da reunião, e as cidades grandes e as muradas leem nesse dia. Se cai no Shabat, os povoados e as cidades grandes antecipam e leem no dia da reunião, e as muradas no dia seguinte. Se cai no domingo, os povoados antecipam para o dia da reunião, as cidades grandes leem nesse dia, e as muradas no dia seguinte."
    ],
-   "explicacao": "O 'todo branco' só conta se cobriu tudo o que é sujeito a exame. Partes isentas (cabeça com cabelo, feridas) não atrapalham. Mas se ficou um pedacinho de pele examinável sem mancha, a pessoa não é 'toda branca' — e uma mudança depois não conserta isso: é preciso uma nova expansão completa."
+   "explicacao": "Purim é no dia 14 de Adar, mas as cidades que eram muradas desde a época de Yehoshua — como Shushan na história de Ester — celebram no dia 15 (por isso em Jerusalém se lê a Meguilá no 'Shushan Purim'). O 'dia da reunião' é a segunda ou a quinta-feira, quando os moradores dos povoados vinham à cidade para o tribunal e a leitura da Torá; os Sábios permitiram que lessem a Meguilá nesse dia, para não ficarem sem ela. Na prática, hoje os povoados não antecipam mais: lê-se no dia 14, e nas cidades muradas no dia 15."
   },
   {
    "id": "guemara",

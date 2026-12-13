@@ -9,11 +9,15 @@
    "id": "mishna",
    "titulo": "Mishná",
    "tituloHe": "משנה",
-   "ref": "Mishnah Negaim 9:2-3",
-   "heRef": "משנה נגעים ט׳:ב׳-ג׳",
+   "avanco": {
+    "texto": "Meguilá · cap. 1 de 4",
+    "pct": 30.3
+   },
+   "ref": "Mishnah Megillah 1:9-10",
+   "heRef": "משנה מגילה א׳:ט׳-י׳",
    "he": [
-    "הַשְּׁחִין וְהַמִּכְוָה אֵין מִצְטָרְפִין זֶה עִם זֶה, וְאֵין פּוֹשִׂין מִזֶּה לָזֶה, וְאֵין פּוֹשִׂין לְעוֹר הַבָּשָׂר, וְלֹא עוֹר הַבָּשָׂר פּוֹשֶׂה לְתוֹכָן. הָיוּ מוֹרְדִין, טְהוֹרִין. עָשׂוּ קְרוּם כִּקְלִפַּת הַשּׁוּם, זוֹ הִיא צָרֶבֶת הַשְּׁחִין הָאֲמוּרָה בַתּוֹרָה. חָזְרוּ וְחָיוּ, אַף עַל פִּי שֶׁמְּקוֹמָן צַלֶּקֶת, נִדּוֹנִין כְּעוֹר הַבָּשָׂר:",
-    "שָׁאֲלוּ אֶת רַבִּי אֱלִיעֶזֶר, מִי שֶׁעָלְתָה לְתוֹךְ יָדוֹ בַּהֶרֶת כַּסֶּלַע וּמְקוֹמָהּ צָרֶבֶת שְׁחִין. אָמַר לָהֶם, יַסְגִּיר. אָמְרוּ לוֹ, לָמָּה, לְגַדֵּל שֵׂעָר לָבָן אֵינָהּ רְאוּיָה, וּלְפִשְׂיוֹן אֵינָהּ פּוֹשָׂה, וּלְמִחְיָה אֵינָהּ מִטַּמָּא. אָמַר לָהֶן, שֶׁמָּא תִכְנֹס וְתִפְשֶׂה. אָמְרוּ לוֹ, וַהֲלֹא מְקוֹמָהּ כַּגְּרִיס. אָמַר לָהֶן, לֹא שָׁמַעְתִּי. אָמַר לוֹ רַבִּי יְהוּדָה בֶן בְּתֵירָא, אֲלַמֵּד בּוֹ. אָמַר לוֹ, אִם לְקַיֵּם דִּבְרֵי חֲכָמִים, הֵין. אָמַר לוֹ, שֶׁמָּא יִוָּלֵד לוֹ שְׁחִין אַחֵר חוּצָה לוֹ וְיִפְשֶׂה לְתוֹכוֹ. אָמַר לוֹ, חָכָם גָּדוֹל אַתָּה שֶׁקִּיַּמְתָּ דִּבְרֵי חֲכָמִים:"
+    "אֵין בֵּין כֹּהֵן מָשׁוּחַ בְּשֶׁמֶן הַמִּשְׁחָה לִמְרֻבֶּה בְגָדִים אֶלָּא פַּר הַבָּא עַל כָּל הַמִּצְוֹת. אֵין בֵּין כֹּהֵן מְשַׁמֵּשׁ לְכֹהֵן שֶׁעָבַר אֶלָּא פַּר יוֹם הַכִּפּוּרִים וַעֲשִׂירִית הָאֵיפָה:",
+    "אֵין בֵּין בָּמָה גְדוֹלָה לְבָמָה קְטַנָּה אֶלָּא פְסָחִים. זֶה הַכְּלָל, כָּל שֶׁהוּא נִדָּר וְנִדָּב, קָרֵב בַּבָּמָה. וְכֹל שֶׁאֵינוֹ לֹא נִדָּר וְלֹא נִדָּב, אֵינוֹ קָרֵב בַּבָּמָה:"
    ],
    "fonte": {
     "he": "Torat Emet 357",
@@ -22,10 +26,10 @@
     "enLicenca": "CC-BY"
    },
    "pt": [
-    "O furúnculo e a queimadura não se somam um com o outro, não se espalham de um para o outro, não se espalham para a pele normal, nem a pele normal se espalha para dentro deles. Se estavam inflamados [com pus], são puros. Se formaram uma película como a casca do alho, essa é a 'cicatriz do furúnculo' mencionada na Torá. Se voltaram a sarar, mesmo que no lugar fique uma marca, são julgados como pele normal.",
-    "Perguntaram a Rabi Eliézer: [qual a regra de] quem teve na palma da mão uma mancha branca do tamanho de um sela, e o lugar dela é a cicatriz de um furúnculo? Disse-lhes: deve ser isolado. Disseram-lhe: por quê? Para fazer crescer pelo branco ela não é apta; espalhar-se, ela não se espalha; e pela carne viva ela não se torna impura. Disse-lhes: talvez ela encolha e [depois] se espalhe. Disseram-lhe: mas o lugar dela é [só] do tamanho de uma grís! Disse-lhes: não ouvi [a resposta]. Disse-lhe Rabi Yehudá ben Betera: posso ensinar algo a respeito? Respondeu-lhe: se for para confirmar as palavras dos Sábios, sim. Disse-lhe: talvez surja outro furúnculo fora dela e se espalhe para dentro dela. Disse-lhe: você é um grande sábio, pois confirmou as palavras dos Sábios."
+    "A única diferença entre o cohen [gadol] ungido com o óleo da unção e o [investido por vestir] as roupas a mais é o novilho que se traz por [transgressão involuntária de] qualquer dos mandamentos. A única diferença entre o cohen [gadol] em serviço e o que já passou [o substituto] é o novilho de Yom Kipur e a décima parte do efá.",
+    "A única diferença entre o altar grande e o altar pequeno é [a oferenda de] Pessach. Esta é a regra: tudo o que se oferece por voto ou por doação pode ser oferecido no altar [pequeno]; e o que não é por voto nem por doação não se oferece no altar [pequeno]."
    ],
-   "explicacao": "A lesão sobre furúnculo ou queimadura é um 'mundo à parte': não se junta com outras lesões nem com a pele normal. Na segunda mishná, Rabi Eliézer mantém uma regra recebida sem saber explicá-la, e diz com simplicidade 'não ouvi'; quando Rabi Yehudá ben Betera encontra a razão, ele o elogia por sustentar a tradição dos Sábios."
+   "explicacao": "No fim da época do Primeiro Templo o óleo da unção foi escondido, e os cohanim gedolim passaram a ser investidos só vestindo as oito roupas especiais. Se o cohen gadol ficava impedido, um substituto servia em seu lugar; ao voltar o titular, o substituto 'que passou' mantém quase tudo. O 'altar grande' é o altar público (como em Nov e Guivon) e o 'pequeno' é o altar particular (bamá), permitido em certos períodos antes da construção do Templo."
   },
   {
    "id": "guemara",

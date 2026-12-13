@@ -9,11 +9,15 @@
    "id": "mishna",
    "titulo": "Mishná",
    "tituloHe": "משנה",
-   "ref": "Mishnah Negaim 10:7-8",
-   "heRef": "משנה נגעים י׳:ז׳-ח׳",
+   "avanco": {
+    "texto": "Meguilá · cap. 2 de 4",
+    "pct": 48.5
+   },
+   "ref": "Mishnah Megillah 2:4-5",
+   "heRef": "משנה מגילה ב׳:ד׳-ה׳",
    "he": [
-    "שְׁנֵי נְתָקִין, זֶה לִפְנִים מִזֶּה, וְשִׁיטָה שֶׁל שֵׂעָר מַפְסֶקֶת בֵּינֵיהֶן, נִפְרַץ מִמָּקוֹם אֶחָד, טָמֵא. מִשְּׁנֵי מְקוֹמוֹת, טָהוֹר. כַּמָּה תְהֵא הַפִּרְצָה, מְקוֹם שְׁתֵּי שְׂעָרוֹת. נִפְרַץ מִמָּקוֹם אֶחָד כַּגְּרִיס, טָהוֹר:",
-    "מִי שֶׁהָיָה בוֹ נֶתֶק וּבוֹ שֵׂעָר צָהֹב, טָמֵא. נוֹלַד לוֹ שֵׂעָר שָׁחֹר, טָהוֹר. אַף עַל פִּי שֶׁהָלַךְ לוֹ שֵׂעָר שָׁחֹר, טָהוֹר. רַבִּי שִׁמְעוֹן בֶּן יְהוּדָה אוֹמֵר מִשּׁוּם רַבִּי שִׁמְעוֹן, כָּל נֶתֶק שֶׁטָּהַר שָׁעָה אַחַת, אֵין לוֹ טֻמְאָה לְעוֹלָם. רַבִּי שִׁמְעוֹן אוֹמֵר, כָּל שֵׂעָר צָהֹב שֶׁטָּהַר שָׁעָה אַחַת, אֵין לוֹ טֻמְאָה לְעוֹלָם:"
+    "הַכֹּל כְּשֵׁרִין לִקְרוֹת אֶת הַמְּגִלָּה, חוּץ מֵחֵרֵשׁ, שׁוֹטֶה, וְקָטָן. רַבִּי יְהוּדָה מַכְשִׁיר בְּקָטָן. אֵין קוֹרִין אֶת הַמְּגִלָּה, וְלֹא מָלִין, וְלֹא טוֹבְלִין, וְלֹא מַזִּין, וְכֵן שׁוֹמֶרֶת יוֹם כְּנֶגֶד יוֹם לֹא תִטְבֹּל, עַד שֶׁתָּנֵץ הַחַמָּה. וְכֻלָּן שֶׁעָשׂוּ מִשֶּׁעָלָה עַמּוּד הַשַּׁחַר, כָּשֵׁר:",
+    "כָּל הַיּוֹם כָּשֵׁר לִקְרִיאַת הַמְּגִלָּה, וְלִקְרִיאַת הַהַלֵּל, וְלִתְקִיעַת שׁוֹפָר, וְלִנְטִילַת לוּלָב, וְלִתְפִלַּת הַמּוּסָפִין, וְלַמּוּסָפִין, וּלְוִדּוּי הַפָּרִים, וּלְוִדּוּי הַמַּעֲשֵׂר, וּלְוִדּוּי יוֹם הַכִּפּוּרִים, לַסְּמִיכָה, לַשְּׁחִיטָה, לַתְּנוּפָה, לַהַגָּשָׁה, לַקְּמִיצָה וְלַהַקְטָרָה, לַמְּלִיקָה, וְלַקַּבָּלָה, וְלַהַזָּיָה, וּלְהַשְׁקָיַת סוֹטָה, וְלַעֲרִיפַת הָעֶגְלָה, וּלְטַהֲרַת הַמְּצֹרָע:"
    ],
    "fonte": {
     "he": "Torat Emet 357",
@@ -22,10 +26,10 @@
     "enLicenca": "CC-BY"
    },
    "pt": [
-    "Duas netakim, uma dentro da outra, e uma faixa de cabelo as separa: se se abriu uma passagem num só lugar, é impuro; em dois lugares, é puro. De que tamanho deve ser a passagem? O espaço de dois fios. Se se abriu num só lugar do tamanho de uma grís, é puro.",
-    "Quem tinha uma netek com pelo amarelo é impuro. Se nasceu nela pelo preto, é puro; mesmo que o pelo preto tenha ido embora, é puro. Rabi Shimon ben Yehudá diz em nome de Rabi Shimon: toda netek que foi pura por um momento nunca mais terá impureza. Rabi Shimon diz: todo pelo amarelo que foi puro por um momento nunca mais terá impureza."
+    "Todos são aptos a ler a Meguilá, exceto o surdo-mudo, o que não tem discernimento e o menor. Rabi Yehudá considera o menor apto. Não se lê a Meguilá, não se faz circuncisão, não se faz imersão, não se asperge [a água da vaca vermelha] — e também a mulher que 'guarda um dia por um dia' não faz imersão — até o nascer do sol. Mas todos esses, se foram feitos a partir do raiar da alva, são válidos.",
+    "O dia inteiro é válido para a leitura da Meguilá, para a leitura do Halel, para tocar o shofar, para tomar o lulav, para a oração de Mussaf, para as oferendas de Mussaf, para a confissão sobre os novilhos, para a declaração do dízimo, para a confissão de Yom Kipur, para a imposição das mãos [sobre a oferenda], para o abate, para o movimento [de oscilação], para a apresentação [da oferenda de farinha], para tirar o punhado e queimá-lo, para o corte [do pescoço da ave], para o recolhimento [do sangue], para a aspersão, para dar de beber à sotá, para quebrar a nuca da bezerra e para a purificação do metsorá."
    ],
-   "explicacao": "Fim do capítulo 10. Duas lesões, uma dentro da outra, separadas por um anel de cabelo: uma passagem estreita conta como expansão da interna, mas uma abertura larga (do tamanho de uma grís) transforma tudo numa só lesão e não conta. A última mishná mostra a força do pelo preto: uma vez que 'salvou' a lesão, ela fica pura mesmo que ele caia depois."
+   "explicacao": "Duas regras de horário que valem para muitos mandamentos do dia: o ideal é começar depois do nascer do sol, mas, se feito depois do raiar da alva, já vale; e o mandamento do dia pode ser cumprido o dia inteiro, até o pôr do sol. Para quem não pode cumprir sozinho (como o menor), a leitura feita por ele não tira a obrigação dos adultos que ouvem."
   },
   {
    "id": "guemara",
