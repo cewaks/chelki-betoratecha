@@ -184,13 +184,13 @@ details.exp div{padding:0 14px 12px;line-height:1.6;font-size:.95rem}
     <div class="opt" id="nuvem">
       <h3>Progresso na nuvem</h3>
       <div id="nvFora">
-        <p class="small">Entre com a mesma conta do app Tarefas para guardar o progresso e usar em vários aparelhos.</p>
+        <p class="small">Entre com a mesma conta do app Tarefas para guardar o progresso e usar em vários aparelhos. É só uma vez por aparelho — e se você já está conectado no Tarefas neste navegador, entra sozinho.</p>
         <input class="campo" id="nvEmail" type="email" autocomplete="username" placeholder="E-mail">
         <input class="campo" id="nvSenha" type="password" autocomplete="current-password" placeholder="Senha">
         <div class="linha"><button class="btn pri" id="nvEntrar">Entrar</button><button class="btn" id="nvCriar">Criar conta</button></div>
       </div>
       <div id="nvDentro" hidden>
-        <p class="small">Conectado como <b id="nvQuem"></b>.</p>
+        <p class="small">Conectado como <b id="nvQuem"></b>. O que você marcar aparece na hora nos outros aparelhos.</p>
         <div class="linha"><button class="btn" id="nvSync">Sincronizar agora</button><button class="btn" id="nvSair">Sair</button></div>
       </div>
       <p class="small" id="nvMsg" aria-live="polite"></p>
@@ -237,7 +237,7 @@ salva();
 // ---------- nuvem (Supabase, mesma conta do app Tarefas) ----------
 const SB_URL = 'https://cczqveaozswobnwsanoj.supabase.co';
 const SB_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImNjenF2ZWFvenN3b2Jud3Nhbm9qIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTEyMjAzNDAsImV4cCI6MjEwNjc5NjM0MH0.zswSbOzsimIIEYCREjsdUMK3a1G4bR5cIcDyHvnN-JA'; // chave pública (anon)
-let sb = null, usuario = null, timerEnvio = null;
+let sb = null, usuario = null, timerEnvio = null, canal = null;
 function sujo(d) { st.ts[d] = new Date().toISOString(); if (!st.sujos.includes(d)) st.sujos.push(d); }
 function msgNuvem(t) { document.getElementById('nvMsg').textContent = t; }
 function painelNuvem() {
@@ -254,30 +254,46 @@ async function envia() {
   st.sujos = st.sujos.filter(d => !dias.includes(d)); salva(); return true;
 }
 function agendaEnvio() { clearTimeout(timerEnvio); timerEnvio = setTimeout(envia, 800); }
+function aplicaRemoto(x) {
+  const local = Date.parse(st.ts[x.dia] || 0), remoto = Date.parse(x.updated_at);
+  if (st.sujos.includes(x.dia) && local >= remoto) return false;        // a versão deste aparelho é mais nova
+  if (x.feitos.length) st.feitos[x.dia] = [...x.feitos]; else delete st.feitos[x.dia];
+  st.ts[x.dia] = x.updated_at; st.sujos = st.sujos.filter(d => d !== x.dia);
+  return true;
+}
+function redesenha(diaMudou) {
+  salva(); atualiza();
+  document.querySelectorAll('.card').forEach(c => recolhe(c, feitos(dia).includes(c.dataset.id)));
+  if (document.getElementById('v-hist').classList.contains('on')) calendario();
+}
+function aoVivo() {                                       // recebe na hora o que outro aparelho marcar
+  if (canal || !sb || !usuario) return;
+  canal = sb.channel('chelki-' + usuario.id)
+    .on('postgres_changes', { event: '*', schema: 'public', table: 'chelki_progresso', filter: `user_id=eq.${usuario.id}` },
+        ev => { if (ev.new && ev.new.dia && aplicaRemoto(ev.new)) redesenha(); })
+    .subscribe();
+}
 async function sincroniza() {
   if (!sb || !usuario) return;
   msgNuvem('Sincronizando…');
   const r = await sb.from('chelki_progresso').select('dia,feitos,updated_at');
   if (r.error) { msgNuvem('Erro ao sincronizar: ' + r.error.message); return; }
   const remotos = new Set();
-  for (const x of r.data) {
-    remotos.add(x.dia);
-    const local = Date.parse(st.ts[x.dia] || 0), remoto = Date.parse(x.updated_at);
-    if (st.sujos.includes(x.dia) && local >= remoto) continue;          // a versão deste aparelho é mais nova
-    if (x.feitos.length) st.feitos[x.dia] = [...x.feitos]; else delete st.feitos[x.dia];
-    st.ts[x.dia] = x.updated_at; st.sujos = st.sujos.filter(d => d !== x.dia);
-  }
+  for (const x of r.data) { remotos.add(x.dia); aplicaRemoto(x); }
   for (const d of Object.keys(st.feitos)) if (!remotos.has(d) && !st.sujos.includes(d)) sujo(d);  // nunca enviados
-  salva(); atualiza();
-  if (document.getElementById('v-hist').classList.contains('on')) calendario();
+  redesenha(); aoVivo();
   if (await envia()) msgNuvem('Sincronizado ✓ ' + new Date().toLocaleTimeString('pt-BR', { hour:'2-digit', minute:'2-digit' }));
 }
 async function iniciaNuvem() {
   if (!window.supabase) { msgNuvem('Sem conexão: o progresso fica neste aparelho por enquanto.'); return; }
-  sb = window.supabase.createClient(SB_URL, SB_KEY, { auth: { storageKey: 'chelki-auth' } });
+  // sem storageKey próprio: a sessão é a mesma do app Tarefas neste navegador (mesmo endereço)
+  sb = window.supabase.createClient(SB_URL, SB_KEY);
+  sb.auth.onAuthStateChange((_e, session) => {
+    const antes = usuario?.id; usuario = session?.user || null; painelNuvem();
+    if (usuario && usuario.id !== antes) sincroniza();
+  });
   const { data: { session } } = await sb.auth.getSession();
-  usuario = session?.user || null; painelNuvem();
-  if (usuario) sincroniza();
+  if (!usuario) { usuario = session?.user || null; painelNuvem(); if (usuario) sincroniza(); }
 }
 async function entra(criar) {
   if (!sb) return msgNuvem('Sem conexão com o servidor.');
@@ -294,8 +310,9 @@ document.getElementById('nvEntrar').onclick = () => entra(false);
 document.getElementById('nvCriar').onclick = () => entra(true);
 document.getElementById('nvSync').onclick = () => sincroniza();
 document.getElementById('nvSair').onclick = async () => {
-  await envia(); try { await sb.auth.signOut(); } catch {}
-  usuario = null; painelNuvem(); msgNuvem('Você saiu. O progresso continua neste aparelho.');
+  await envia(); if (canal) { sb.removeChannel(canal); canal = null; }
+  try { await sb.auth.signOut(); } catch {}
+  usuario = null; painelNuvem(); msgNuvem('Você saiu (aqui e no app Tarefas deste navegador). O progresso continua neste aparelho.');
 };
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') sincroniza(); });
 addEventListener('online', () => sincroniza());
