@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teste de áudio — Halachá</title>
+<meta name="claude:search" content="Página de teste para ouvir em voz alta, em português, a Halachá do dia de um estudo diário de Torá (Peninei Halachá, Shabat). Tem dois leitores para comparar, a voz do Claude e a voz do aparelho, com velocidade 1, 1,25 e 1,5, e destaca o parágrafo que está sendo lido. Parecido com um player de audiolivro.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Frank+Ruhl+Libre:wght@500&display=swap" rel="stylesheet">
+<style>
+/* VOICE calmo, de estudo · IDEA um player de audiolivro do app de estudo · PICTURE o próprio texto com o parágrafo lido em destaque
+   COLOUR creme do app, azul-noite, dourado de acento · TYPE Inter + Frank Ruhl no hebraico · LAYOUT coluna única, controles no topo */
+:root{color-scheme:light dark;--bg:light-dark(#f6f3ec,#12151d);--card:light-dark(#fffdf8,#1b1f2a);--ink:light-dark(#1f2433,#ece8de);--mut:light-dark(#6b6f7b,#9a9ea8);--line:light-dark(#e6e0d3,#2b3040);--brand:light-dark(#1f2a44,#e9d9b4);--gold:light-dark(#b8892f,#d7ad5c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.w{max-width:720px;margin:0 auto;padding:20px 16px 40px}
+h1{font-size:28px;line-height:1.1;margin:0 0 4px;color:var(--brand)}
+.sub{color:var(--mut);margin:0 0 16px}
+.player{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:12px}
+.player h2{font-size:16px;margin:0 0 2px}.player p{margin:0 0 10px;color:var(--mut);font-size:14px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button{font:inherit;font-weight:600;min-height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button.play{background:var(--brand);color:var(--bg);border-color:var(--brand);min-width:110px}
+button.on{outline:2px solid var(--gold);outline-offset:-2px}
+button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+button:disabled{opacity:.4;cursor:default}
+.vel{display:flex;gap:4px;margin-left:auto}
+.vel button{padding:0 12px}
+.txt{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:6px 16px;margin-top:16px}
+.txt p{margin:12px 0;padding:6px 8px;border-radius:8px;transition:background .3s}
+.txt p.lendo{background:color-mix(in srgb,var(--gold) 18%,transparent)}
+.txt p:first-child{font-weight:700}
+.nota{font-size:13px;color:var(--mut);margin-top:14px}
+@media (prefers-reduced-motion:reduce){.txt p{transition:none}}
+</style>
+</head>
+<body>
+<div class="w">
+  <h1>Teste de áudio</h1>
+  <p class="sub">Halachá de hoje · Peninei Halachá, Shabat 1:2 · em português</p>
+
+  <div class="player" id="pc">
+    <h2>Voz do Claude</h2>
+    <p id="pcInfo">Só funciona aqui dentro do Claude.</p>
+    <div class="row"><button class="play" id="pcPlay">▶ Ouvir</button><button id="pcPausa" disabled>Pausar</button>
+      <div class="vel" data-p="pc"><button data-r="1" class="on">1×</button><button data-r="1.25">1,25×</button><button data-r="1.5">1,5×</button></div></div>
+  </div>
+
+  <div class="player" id="pa">
+    <h2>Voz do aparelho</h2>
+    <p id="paInfo">É a voz que o app vai usar (a do seu celular ou computador).</p>
+    <div class="row"><button class="play" id="paPlay">▶ Ouvir</button><button id="paPausa" disabled>Pausar</button>
+      <div class="vel" data-p="pa"><button data-r="1" class="on">1×</button><button data-r="1.25">1,25×</button><button data-r="1.5">1,5×</button></div></div>
+  </div>
+
+  <div class="txt" id="txt"></div>
+  <p class="nota">Tradução e explicação em português geradas com IA a partir do original hebraico.</p>
+</div>
+<script>
+{
+const LINHAS = ["Introdução / O Shabat e Israel", "Perguntaram os Sábios (Shabat 88a): por que está dito no fim da obra do sexto dia (Bereshit 1:31) 'e foi tarde e foi manhã, o dia sexto', com o artigo 'o'? E explicaram que a Torá quis aludir ao dia seis de Sivan, em que a Torá foi dada a Israel: 'o Santo, bendito seja, fez uma condição com a obra da Criação e lhe disse: se Israel receber a Torá, vocês continuarão existindo; e se não, Eu os devolvo ao caos (tohu vavohu)'. E logo depois do fim do dia 'sexto' foi criado o dia de Shabat, em que se revela o Seu reinado, e no qual o Santo, bendito seja, haveria de dar a Torá a Israel (Shabat 86b).", "Até Israel aparecer no mundo, o Shabat estava sozinho, sem ninguém que revelasse a sua santidade e a sua bênção. Como disseram os Sábios (Bereshit Rabá 11:8): 'Disse o Shabat diante do Santo, bendito seja: Senhor do mundo, todos têm um par, e eu não tenho par — pois os seis dias da semana se dividem em pares, e só eu não tenho par. Disse-lhe o Santo, bendito seja: a Congregação de Israel é o teu par. E quando Israel esteve diante do Monte Sinai, disse-lhes o Santo, bendito seja: lembrai-vos do que Eu disse ao Shabat — a Congregação de Israel é o teu par. É isso o mandamento (Shemot 20:8): Lembra o dia do Shabat para santificá-lo.'", "É verdade que, mesmo antes de Israel receber a Torá, o Shabat já era santificado e abençoado, pois nele Deus cessou de toda a Sua obra, e ele é a interioridade e a alma do mundo. Mas a bênção que vinha então do Shabat era limitada, apenas para a existência do mundo. E todas as faltas que estavam gravadas no mundo permaneciam no seu lugar, sem possibilidade de consertá-las. Por isso o Santo, bendito seja, fez a condição com a obra da Criação: se Israel não recebesse a Torá, o mundo voltaria ao caos — pois que sentido teria a sua existência, se continuasse a se debater em todas as suas dores, sem poder avançar e se elevar até o conserto completo?", "Explicação. O Shabat 'esperava' por Israel: antes do Sinai ele sustentava o mundo, mas só com a Torá a sua bênção pode consertar e elevar o mundo. Daí o midrash do Shabat que pede um par e recebe a Congregação de Israel — o 'Zachor' (lembra) dos Dez Mandamentos é a lembrança desse casamento."];
+const $ = s => document.querySelector(s);
+const txt = $('#txt');
+LINHAS.forEach(l => { const p = document.createElement('p'); p.textContent = l; txt.appendChild(p); });
+const marca = i => txt.querySelectorAll('p').forEach((p, j) => p.classList.toggle('lendo', j === i));
+const vel = { pc: 1, pa: 1 };
+document.querySelectorAll('.vel').forEach(g => g.querySelectorAll('button').forEach(b => b.onclick = () => {
+  vel[g.dataset.p] = +b.dataset.r;
+  g.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b));
+  if (g.dataset.p === 'pc' && tts) tts.setRate(vel.pc);
+  if (g.dataset.p === 'pa' && falando) { const i = atualA; speechSynthesis.cancel(); lerAparelho(i); }
+}));
+
+// ---- voz do Claude ----
+let tts = null, estadoC = 'idle';
+const comTempo = (p, ms) => Promise.race([p, new Promise(r => setTimeout(() => r(null), ms))]);
+const pegaTts = () => window.claude && window.claude.use ? comTempo(window.claude.use('tts'), 15000) : Promise.resolve(null);
+let prontoTts = pegaTts().then(t => { if (t) liga(t); return t; }).catch(() => null);
+function liga(t) {
+  if (tts) return; tts = t;
+  t.onState(({ state }) => {
+    estadoC = state;
+    $('#pcPlay').textContent = state === 'idle' ? '▶ Ouvir' : '■ Parar';
+    $('#pcPausa').disabled = state === 'idle';
+    $('#pcPausa').textContent = state === 'paused' ? 'Continuar' : 'Pausar';
+    if (state === 'idle') marca(-1);
+  });
+  t.onLine(({ id }) => { if (id !== undefined) marca(+id); });
+}
+$('#pcPlay').onclick = async () => {
+  if (!tts) {
+    $('#pcInfo').textContent = 'Carregando a voz…';
+    const t = (await prontoTts) || (await pegaTts().catch(() => null));
+    if (!t) { $('#pcInfo').textContent = 'A voz do Claude não está disponível neste aparelho. Tente no claude.ai pelo navegador.'; return; }
+    liga(t); $('#pcInfo').textContent = 'Só funciona aqui dentro do Claude.';
+  }
+  if (estadoC !== 'idle') { tts.stop(); return; }
+  pararAparelho();
+  tts.speak(LINHAS.map((text, i) => ({ text, id: String(i), language: 'pt-BR', rate: vel.pc })))
+     .catch(e => { if (e && e.code && e.code !== 'viewer_stopped') $('#pcInfo').textContent = 'Não consegui ler: ' + e.code; });
+};
+$('#pcPausa').onclick = () => { if (!tts) return; estadoC === 'paused' ? tts.resume() : tts.pause(); };
+
+// ---- voz do aparelho (Web Speech) ----
+let falando = false, atualA = 0;
+const temVoz = 'speechSynthesis' in window;
+if (!temVoz) $('#paInfo').textContent = 'Aqui dentro do Claude não há leitura em voz do aparelho — teste no link do app (abre no navegador).';
+function vozPt() {
+  const vs = speechSynthesis.getVoices();
+  return vs.find(v => v.lang === 'pt-BR' && /google|natural|online/i.test(v.name)) || vs.find(v => v.lang === 'pt-BR') || vs.find(v => v.lang && v.lang.startsWith('pt'));
+}
+function lerAparelho(i) {
+  if (i >= LINHAS.length) { pararAparelho(); return; }
+  atualA = i; marca(i);
+  const u = new SpeechSynthesisUtterance(LINHAS[i]);
+  u.lang = 'pt-BR'; u.rate = vel.pa; const v = vozPt(); if (v) u.voice = v;
+  u.onend = () => { if (falando) lerAparelho(i + 1); };
+  speechSynthesis.speak(u);
+}
+function pararAparelho() {
+  falando = false; if (temVoz) speechSynthesis.cancel();
+  $('#paPlay').textContent = '▶ Ouvir'; $('#paPausa').disabled = true; $('#paPausa').textContent = 'Pausar'; marca(-1);
+}
+$('#paPlay').onclick = () => {
+  if (!temVoz) { $('#paInfo').textContent = 'Este navegador não tem leitura em voz. Abra o teste pelo link do app no Chrome.'; return; }
+  if (falando) { pararAparelho(); return; }
+  if (tts && estadoC !== 'idle') tts.stop();
+  falando = true; $('#paPlay').textContent = '■ Parar'; $('#paPausa').disabled = false;
+  const v = vozPt(); $('#paInfo').textContent = v ? 'Voz: ' + v.name : 'É a voz que o app vai usar (a do seu celular ou computador).';
+  lerAparelho(0);
+};
+$('#paPausa').onclick = () => {
+  if (speechSynthesis.paused) { speechSynthesis.resume(); $('#paPausa').textContent = 'Pausar'; }
+  else { speechSynthesis.pause(); $('#paPausa').textContent = 'Continuar'; }
+};
+if (temVoz) speechSynthesis.onvoiceschanged = () => {};
+}
+</script>
+</body>
+</html>
