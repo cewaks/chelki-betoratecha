@@ -46,6 +46,9 @@ header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92
 .card.feito{border-color:var(--ok)}
 .chead{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line)}
 .chead .tit{flex:1;cursor:pointer}
+.ouv{display:grid;place-items:center;width:40px;height:40px;line-height:1;padding:0;border-radius:50%;border:1px solid var(--line);text-decoration:none;font-size:1.1rem;flex:none}
+.ouv:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.ouvTudo{display:inline-flex;align-items:center;gap:6px;margin-top:6px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;font-weight:600;font-size:.88rem}
 .tog{border:0;background:transparent;width:36px;height:36px;border-radius:50%;font-size:1.1rem;color:var(--muted);transition:transform .2s;flex:none}
 .tog:hover{background:var(--bg)}
 .card.fechado .tog{transform:rotate(-90deg)}
@@ -141,7 +144,7 @@ details.exp div{padding:0 14px 12px;line-height:1.6;font-size:.95rem}
   <section class="view on" id="v-hoje">
     <div class="hero">
       <div class="ring" id="ring"><span id="ringTxt">0/4</span></div>
-      <div><h1>חלקי בתורתך</h1><p id="sub"></p></div>
+      <div><h1>חלקי בתורתך</h1><p id="sub"></p><a class="ouvTudo" id="ouvTudo" target="_blank" rel="noopener" hidden>🎧 Ouvir o estudo</a></div>
     </div>
     <div id="aviso"></div>
     <div id="pend"></div>
@@ -205,7 +208,7 @@ details.exp div{padding:0 14px 12px;line-height:1.6;font-size:.95rem}
       <b>Programa diário</b><br>
       Mishná: em sequência, 2 mishnayot por dia, desde Meguilá 1:1 · Guemará: em sequência desde Berachot 2a (~120 palavras por dia) · Halachá: Peninei Halachá, uma seção por dia, desde Shabat 1:1 · Chumash: a aliyá do dia da parashá.<br>
       No Shabat não há estudo: a Guemará e o Peninei continuam no domingo de onde pararam.<br>
-      Dias que ficaram para trás aparecem em “Ficou para trás”, na tela de hoje. Termos sublinhados abrem o glossário. Toque no título de um bloco (ou na setinha) para recolher ou expandir; ao marcar como estudado, ele se recolhe sozinho.<br><br>
+      Dias que ficaram para trás aparecem em “Ficou para trás”, na tela de hoje. Termos sublinhados abrem o glossário. Toque no título de um bloco (ou na setinha) para recolher ou expandir; ao marcar como estudado, ele se recolhe sozinho. O 🎧 abre o bloco em áudio no Claude (voz do Claude, velocidade 1 a 1,5×).<br><br>
       <b>Fontes</b><br>
       Textos e calendário: <a href="https://www.sefaria.org" target="_blank" rel="noopener">Sefaria</a>. Hebraico: Torat Emet (CC-BY-NC), William Davidson Edition (CC-BY-NC), Peninei Halachá — Yeshivat Har Brachá (CC-BY-NC) e Tanach with Nikkud (domínio público).
       Tradução e explicações em português: geradas com IA a partir do original e de traduções de referência — confira sempre com o texto e com um rav.
@@ -224,6 +227,7 @@ details.exp div{padding:0 14px 12px;line-height:1.6;font-size:.95rem}
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.39.7/dist/umd/supabase.min.js"></script>
 <script>
 const N = 4; // blocos por dia
+const OUVIR = 'https://claude.ai/artifact/1yDe4g1G9eiHShKBTj4fo8'; // página "Ouvir o estudo" no Claude (voz do Claude)
 const INICIO = '2026-12-13'; // primeiro dia do programa
 const SEF = 'https://www.sefaria.org/api';
 const LS = 'chelki.v1';
@@ -408,7 +412,7 @@ async function mostra(d) {
   $('#dataH').textContent = fmtH(d);
   $('#prox').disabled = d >= HOJE;
   $('#ant').disabled = d <= INICIO;
-  $('#blocos').innerHTML = '<div class="loading">Carregando…</div>';
+  $('#blocos').innerHTML = '<div class="loading">Carregando…</div>'; $('#ouvTudo').hidden = true;
   $('#aviso').innerHTML = ''; $('#fim').classList.remove('show');
   if (d < INICIO) {
     const ini = deIso(INICIO).toLocaleDateString('pt-BR', { weekday:'long', day:'numeric', month:'long' });
@@ -424,6 +428,7 @@ async function mostra(d) {
   try { atual = await carrega(d); }
   catch { $('#blocos').innerHTML = `<div class="aviso">O estudo deste dia ainda não foi preparado. Enquanto isso, as leituras do dia estão na <a href="https://www.sefaria.org/texts" target="_blank" rel="noopener">Sefaria</a>.</div>`; $('#sub').textContent = ''; return; }
   if (dia !== d) return;
+  $('#ouvTudo').href = `${OUVIR}#d-${d}`; $('#ouvTudo').hidden = false;
   $('#sub').textContent = atual.parasha ? `Parashat ${atual.parasha.en} · פרשת ${atual.parasha.he}` : '';
     $('#blocos').innerHTML = atual.blocos.map(b => `
     <article class="card" data-id="${b.id}">
@@ -431,6 +436,7 @@ async function mostra(d) {
         <div class="tit"><b>${esc(b.titulo)}</b><span class="he">${esc(b.tituloHe)}</span>${b.subtitulo ? `<span class="subt">${esc(b.subtitulo)}</span>` : ''}
           <a href="https://www.sefaria.org/${encodeURIComponent(b.ref.replace(/ /g,'_'))}?lang=bi" target="_blank" rel="noopener">${esc(b.ref)} · ${esc(b.heRef)} ↗</a>
           ${b.avanco ? `<div class="av">${esc(b.avanco.texto)} · ${esc(b.avanco.pct)}%<i style="--p:${Number(b.avanco.pct) || 0}"></i></div>` : ''}</div>
+        <a class="ouv" href="${OUVIR}#d-${d}-${b.id}" target="_blank" rel="noopener" aria-label="Ouvir ${esc(b.titulo)}" title="Ouvir">🎧</a>
         <button class="check"></button>
         <button class="tog" aria-label="Recolher ou expandir" aria-expanded="true">▾</button>
       </div>
