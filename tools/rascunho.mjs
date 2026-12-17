@@ -17,6 +17,9 @@ const RAIZ = new URL('..', import.meta.url).pathname;
 const PLANO = RAIZ + 'tools/plano.json';
 const PALAVRAS_GUEMARA = 120;
 const MISHNAYOT_POR_DIA = 2;
+// Ordem dos tratados da Mishná (escolhidos pelo usuário). Ao terminar um, segue para o próximo;
+// o último dia de um tratado tem só as mishnayot que faltam (não se mistura dois tratados no mesmo dia).
+const TRATADOS_MISHNA = ['Mishnah Megillah', 'Mishnah Rosh Hashanah'];
 const INICIO = { mishna: { livro: 'Mishnah Megillah', cap: 1, num: 1 }, guemara: { amud: 'Berakhot 2a', seg: 1 }, halacha: { livro: 'Peninei Halakhah, Shabbat', cap: 1, sec: 1 } };
 
 const VERSOES = {
@@ -147,14 +150,18 @@ async function carregaPlano() {
 async function trechoMishna(pos) {                      // pos = próxima mishná a estudar
   const caps = (await forma(pos.livro)).chapters;
   let { cap, num } = pos;
-  if (cap > caps.length) throw new Error(`Fim de ${pos.livro}: escolher o próximo tratado em tools/plano.json`);
+  if (cap > caps.length) throw new Error(`Fim de ${pos.livro}: acrescente o próximo tratado em TRATADOS_MISHNA (rascunho.mjs)`);
   const ini = { cap, num };
   for (let i = 1; i < MISHNAYOT_POR_DIA; i++) {
     if (num < caps[cap - 1]) num++;
     else if (cap < caps.length) { cap++; num = 1; }
   }
   const ref = `${pos.livro} ${ini.cap}:${ini.num}` + (cap === ini.cap ? (num > ini.num ? `-${num}` : '') : `-${cap}:${num}`);
-  const proximo = num < caps[cap - 1] ? { livro: pos.livro, cap, num: num + 1 } : { livro: pos.livro, cap: cap + 1, num: 1 };
+  let proximo = num < caps[cap - 1] ? { livro: pos.livro, cap, num: num + 1 } : { livro: pos.livro, cap: cap + 1, num: 1 };
+  if (proximo.cap > caps.length) {                        // acabou o tratado: passa ao próximo da lista, se houver
+    const seg = TRATADOS_MISHNA[TRATADOS_MISHNA.indexOf(pos.livro) + 1];
+    if (seg) proximo = { livro: seg, cap: 1, num: 1 };
+  }
   const total = caps.reduce((a, c) => a + c), feitas = caps.slice(0, cap - 1).reduce((a, c) => a + c, 0) + num;
   return { ref, proximo, avanco: { texto: `${NOME_PT[pos.livro] || pos.livro} · cap. ${cap} de ${caps.length}`, pct: Math.round(1000 * feitas / total) / 10 } };
 }
