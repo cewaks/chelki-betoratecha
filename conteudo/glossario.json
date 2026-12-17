@@ -448,5 +448,113 @@
   "he": "סוטה",
   "alias": [],
   "def": "Mulher suspeita de adultério, submetida à prova das águas amargas no Templo (Bamidbar 5)."
+ },
+ {
+  "termo": "ômer",
+  "he": "עומר",
+  "alias": [],
+  "def": "Medida de cevada ceifada na noite seguinte ao primeiro dia de Pessach e oferecida no Templo; daí vem a contagem do ômer até Shavuot."
+ },
+ {
+  "termo": "Sefer Torá",
+  "he": "ספר תורה",
+  "alias": [],
+  "def": "O rolo da Torá escrito à mão em pergaminho, lido na sinagoga; é o objeto de maior santidade."
+ },
+ {
+  "termo": "haftará",
+  "he": "הפטרה",
+  "alias": [],
+  "def": "Trecho dos Profetas lido depois da leitura da Torá no Shabat e nas festas."
+ },
+ {
+  "termo": "Rosh Chodesh",
+  "he": "ראש חודש",
+  "alias": [],
+  "def": "O início do mês judaico, com leitura da Torá, Halel e oração de Mussaf."
+ },
+ {
+  "termo": "Chol HaMoed",
+  "he": "חול המועד",
+  "alias": [],
+  "def": "Os dias intermediários de Pessach e de Sucot, entre o primeiro e o último dia de festa."
+ },
+ {
+  "termo": "minyan",
+  "he": "מניין",
+  "alias": [
+   "menos de dez"
+  ],
+  "def": "Quórum de dez homens adultos, necessário para o Kadish, a Kedushá, a leitura da Torá e outras partes da reza."
+ },
+ {
+  "termo": "zimun",
+  "he": "זימון",
+  "alias": [],
+  "def": "O convite para o Bircat Hamazon (bênção depois da refeição) quando três ou mais comeram juntos; com dez, menciona-se o nome de Deus."
+ },
+ {
+  "termo": "ma'amadot",
+  "he": "מעמדות",
+  "alias": [],
+  "def": "Grupos de israelitas que acompanhavam com orações e leitura da Torá o serviço do Templo feito pela turma de cohanim da semana."
+ },
+ {
+  "termo": "meturguemán",
+  "he": "מתורגמן",
+  "alias": [
+   "tradutor"
+  ],
+  "def": "Quem traduzia para o aramaico, em voz alta, a leitura pública da Torá e dos Profetas, versículo por versículo."
+ },
+ {
+  "termo": "Tikun Chatsot",
+  "he": "תיקון חצות",
+  "alias": [],
+  "def": "Costume de levantar à meia-noite para lamentar a destruição do Templo e estudar Torá, inspirado no rei David."
+ },
+ {
+  "termo": "Urim e Tumim",
+  "he": "אורים ותומים",
+  "alias": [],
+  "def": "Oráculo no peitoral do cohen gadol, consultado em decisões nacionais como a guerra; as letras se iluminavam com a resposta."
+ },
+ {
+  "termo": "Sanhedrin",
+  "he": "סנהדרין",
+  "alias": [],
+  "def": "O grande tribunal de 71 sábios, autoridade máxima da Torá Oral na época do Templo."
+ },
+ {
+  "termo": "maziquin",
+  "he": "מזיקין",
+  "alias": [],
+  "def": "'Danificadores': forças ou seres nocivos que os Sábios temiam em lugares desertos e ruínas."
+ },
+ {
+  "termo": "Me'arat HaMachpelá",
+  "he": "מערת המכפלה",
+  "alias": [
+   "Machpelá"
+  ],
+  "def": "A gruta em Chevron, comprada por Avraham, onde estão sepultados os patriarcas e as matriarcas (menos Rachel)."
+ },
+ {
+  "termo": "Guehinom",
+  "he": "גיהנום",
+  "alias": [],
+  "def": "Lugar de purificação e punição das almas depois da morte, segundo a tradição."
+ },
+ {
+  "termo": "Zohar",
+  "he": "זוהר",
+  "alias": [],
+  "def": "A obra central da Cabala, comentário místico sobre a Torá atribuído a Rabi Shimon bar Yochai."
+ },
+ {
+  "termo": "Shechiná",
+  "he": "שכינה",
+  "alias": [],
+  "def": "A Presença Divina que 'repousa' no mundo, especialmente no Templo e no povo de Israel."
  }
 ]

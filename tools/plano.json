@@ -175,6 +175,138 @@
     "texto": "Meguilá · cap. 2 de 4",
     "pct": 48.5
    }
+  },
+  "2026-12-22": {
+   "mishna": "Mishnah Megillah 2:6-3:1",
+   "mishnaProximo": {
+    "livro": "Mishnah Megillah",
+    "cap": 3,
+    "num": 2
+   },
+   "mishnaAvanco": {
+    "texto": "Meguilá · cap. 3 de 4",
+    "pct": 54.5
+   },
+   "guemara": "Berakhot 3a:14-3b:3",
+   "guemaraProximo": {
+    "amud": "Berakhot 3b",
+    "seg": 4
+   },
+   "halacha": {
+    "livro": "Peninei Halakhah, Shabbat",
+    "cap": 1,
+    "sec": 9
+   }
+  },
+  "2026-12-23": {
+   "mishna": "Mishnah Megillah 3:2-3",
+   "mishnaProximo": {
+    "livro": "Mishnah Megillah",
+    "cap": 3,
+    "num": 4
+   },
+   "mishnaAvanco": {
+    "texto": "Meguilá · cap. 3 de 4",
+    "pct": 60.6
+   },
+   "guemara": "Berakhot 3b:4-14",
+   "guemaraProximo": {
+    "amud": "Berakhot 3b",
+    "seg": 15
+   },
+   "halacha": {
+    "livro": "Peninei Halakhah, Shabbat",
+    "cap": 1,
+    "sec": 10
+   }
+  },
+  "2026-12-24": {
+   "mishna": "Mishnah Megillah 3:4-5",
+   "mishnaProximo": {
+    "livro": "Mishnah Megillah",
+    "cap": 3,
+    "num": 6
+   },
+   "mishnaAvanco": {
+    "texto": "Meguilá · cap. 3 de 4",
+    "pct": 66.7
+   },
+   "guemara": "Berakhot 3b:15-21",
+   "guemaraProximo": {
+    "amud": "Berakhot 3b",
+    "seg": 22
+   },
+   "halacha": {
+    "livro": "Peninei Halakhah, Shabbat",
+    "cap": 1,
+    "sec": 11
+   }
+  },
+  "2026-12-25": {
+   "mishna": "Mishnah Megillah 3:6-4:1",
+   "mishnaProximo": {
+    "livro": "Mishnah Megillah",
+    "cap": 4,
+    "num": 2
+   },
+   "mishnaAvanco": {
+    "texto": "Meguilá · cap. 4 de 4",
+    "pct": 72.7
+   },
+   "guemara": "Berakhot 3b:22-28",
+   "guemaraProximo": {
+    "amud": "Berakhot 3b",
+    "seg": 29
+   },
+   "halacha": {
+    "livro": "Peninei Halakhah, Shabbat",
+    "cap": 1,
+    "sec": 12
+   }
+  },
+  "2026-12-27": {
+   "mishna": "Mishnah Megillah 4:2-3",
+   "mishnaProximo": {
+    "livro": "Mishnah Megillah",
+    "cap": 4,
+    "num": 4
+   },
+   "mishnaAvanco": {
+    "texto": "Meguilá · cap. 4 de 4",
+    "pct": 78.8
+   },
+   "guemara": "Berakhot 3b:29-32",
+   "guemaraProximo": {
+    "amud": "Berakhot 3b",
+    "seg": 33
+   },
+   "halacha": {
+    "livro": "Peninei Halakhah, Shabbat",
+    "cap": 1,
+    "sec": 13
+   }
+  },
+  "2026-12-28": {
+   "mishna": "Mishnah Megillah 4:4-5",
+   "mishnaProximo": {
+    "livro": "Mishnah Megillah",
+    "cap": 4,
+    "num": 6
+   },
+   "mishnaAvanco": {
+    "texto": "Meguilá · cap. 4 de 4",
+    "pct": 84.8
+   },
+   "guemara": "Berakhot 3b:33-4a:7",
+   "guemaraProximo": {
+    "amud": "Berakhot 4a",
+    "seg": 8
+   },
+   "halacha": {
+    "livro": "Peninei Halakhah, Shabbat",
+    "cap": 1,
+    "sec": 14
+   }
   }
  }
 }

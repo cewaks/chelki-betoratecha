@@ -1,0 +1,139 @@
+{
+ "data": "2026-12-24",
+ "parasha": {
+  "en": "Vayechi",
+  "he": "ויחי"
+ },
+ "blocos": [
+  {
+   "id": "mishna",
+   "titulo": "Mishná",
+   "tituloHe": "משנה",
+   "avanco": {
+    "texto": "Meguilá · cap. 3 de 4",
+    "pct": 66.7
+   },
+   "ref": "Mishnah Megillah 3:4-5",
+   "heRef": "משנה מגילה ג׳:ד׳-ה׳",
+   "he": [
+    "רֹאשׁ חֹדֶשׁ אֲדָר שֶׁחָל לִהְיוֹת בְּשַׁבָּת, קוֹרִין בְּפָרָשַׁת שְׁקָלִים (שמות ל). חָל לִהְיוֹת בְּתוֹךְ הַשַּׁבָּת, מַקְדִּימִין לְשֶׁעָבַר וּמַפְסִיקִין לְשַׁבָּת אַחֶרֶת. בַּשְּׁנִיָּה, זָכוֹר (דברים כה). בַּשְּׁלִישִׁית, פָּרָה אֲדֻמָּה (במדבר י״ט:ב׳). בָּרְבִיעִית, הַחֹדֶשׁ הַזֶּה לָכֶם (שמות יב). בָּחֲמִישִׁית, חוֹזְרִין לִכְסִדְרָן. לַכֹּל מַפְסִיקִין, בְּרָאשֵׁי חֳדָשִׁים, בַּחֲנֻכָּה וּבְפוּרִים, בַּתַּעֲנִיּוֹת וּבַמַּעֲמָדוֹת וּבְיוֹם הַכִּפּוּרִים:",
+    "בְּפֶסַח קוֹרִין בְּפָרָשַׁת מוֹעֲדוֹת שֶׁל תּוֹרַת כֹּהֲנִים (ויקרא כב). בַּעֲצֶרֶת, שִׁבְעָה שָׁבֻעוֹת (דברים טז). בְּרֹאשׁ הַשָּׁנָה, בַּחֹדֶשׁ הַשְּׁבִיעִי בְּאֶחָד לַחֹדֶשׁ (ויקרא כג). בְּיוֹם הַכִּפּוּרִים, אַחֲרֵי מוֹת (שם טז). בְּיוֹם טוֹב הָרִאשׁוֹן שֶׁל חָג קוֹרִין בְּפָרָשַׁת מוֹעֲדוֹת שֶׁבְּתוֹרַת כֹּהֲנִים (ויקרא כג), וּבִשְׁאָר כָּל יְמוֹת הֶחָג בְּקָרְבְּנוֹת הֶחָג (במדבר כט):"
+   ],
+   "fonte": {
+    "he": "Torat Emet 357",
+    "heLicenca": "CC-BY-NC",
+    "en": "Mishnah Yomit by Dr. Joshua Kulp",
+    "enLicenca": "CC-BY"
+   },
+   "pt": [
+    "Se Rosh Chodesh Adar cai no Shabat, lê-se a parashá de Shekalim (Shemot 30). Se cai no meio da semana, antecipa-se para o [Shabat] anterior e interrompe-se no Shabat seguinte. No segundo [Shabat especial], 'Zachor' (Devarim 25); no terceiro, a vaca vermelha (Bamidbar 19); no quarto, 'Este mês será para vós' (Shemot 12); no quinto, volta-se à ordem normal. Interrompe-se [a ordem] para tudo: para Rosh Chodesh, Chanucá e Purim, para os jejuns, para os ma'amadot e para Yom Kipur.",
+    "Em Pessach lê-se a parashá das festas de Torat Cohanim (Vayikrá 23). Em Shavuot, 'Sete semanas' (Devarim 16). Em Rosh Hashaná, 'No sétimo mês, no primeiro do mês' (Vayikrá 23). Em Yom Kipur, 'Depois da morte' (Vayikrá 16). No primeiro dia de festa de Sucot lê-se a parashá das festas de Torat Cohanim (Vayikrá 23), e em todos os outros dias da festa, as oferendas da festa (Bamidbar 29)."
+   ],
+   "explicacao": "O tratado passa da Meguilá às leituras especiais da Torá. As 'quatro parashiot' em volta de Purim e Pessach — Shekalim, Zachor, Pará e Hachódesh — são lidas até hoje; Zachor, a lembrança de Amalek, é lida justamente no Shabat antes de Purim. A segunda mishná lista a leitura de cada festa, que também continua igual nas sinagogas de hoje."
+  },
+  {
+   "id": "guemara",
+   "titulo": "Guemará",
+   "tituloHe": "גמרא",
+   "avanco": {
+    "texto": "Berachot · daf 3 amud b de 64",
+    "pct": 3.2
+   },
+   "ref": "Berakhot 3b:15-21",
+   "heRef": "ברכות ג׳ ב:ט״ו-כ״א",
+   "he": [
+    "וְרַבִּי נָתָן, סָבַר לַהּ כְּרַבִּי יְהוֹשֻׁעַ. דִּתְנַן, רַבִּי יְהוֹשֻׁעַ אוֹמֵר: עַד שָׁלֹשׁ שָׁעוֹת, שֶׁכֵּן דֶּרֶךְ מְלָכִים לַעֲמֹוד בְּשָׁלֹשׁ שָׁעוֹת. שֵׁית דְּלֵילְיָא, וְתַרְתֵּי דִּימָמָא, הָווּ לְהוּ שְׁתֵּי מִשְׁמָרוֹת.",
+    "רַב אָשֵׁי אָמַר: מִשְׁמָרָה וּפַלְגָא נָמֵי ״מִשְׁמָרוֹת״ קָרוּ לְהוּ.",
+    "וְאָמַר רַבִּי זְרִיקָא, אָמַר רַבִּי אַמֵּי, אָמַר רַבִּי יְהוֹשֻׁעַ בֶּן לֵוִי: אֵין אוֹמְרִין בִּפְנֵי הַמֵּת אֶלָּא דְּבָרָיו שֶׁל מֵת.",
+    "אָמַר רַבִּי אַבָּא בַּר כָּהֲנָא: לָא אֲמַרַן אֶלָּא בְּדִבְרֵי תוֹרָה, אֲבָל מִילֵּי דְעָלְמָא לֵית לָן בַּהּ.",
+    "וְאִיכָּא דְאָמְרִי: אָמַר רַבִּי אַבָּא בַּר כָּהֲנָא לָא אֲמַרַן אֶלָּא [אֲפִילּוּ] בְּדִבְרֵי תוֹרָה וְכָל שֶׁכֵּן מִילֵּי דְעָלְמָא.",
+    "וְדָוִד בְּפַלְגָא דְלֵילְיָא הֲוָה קָאֵי? מֵאוּרְתָּא הֲוָה קָאֵי! דִּכְתִיב: ״קִדַּמְתִּי בַנֶּשֶׁף וָאֲשַׁוֵּעָה״, וּמִמַּאי דְּהַאי ״נֶשֶׁף״ אוּרְתָּא הוּא? — דִּכְתִיב: ״בְּנֶשֶׁף בְּעֶרֶב יוֹם בְּאִישׁוֹן לַיְלָה וַאֲפֵלָה״!",
+    "אָמַר רַב אוֹשַׁעְיָא, אָמַר רַבִּי אַחָא: הָכִי קָאָמַר (דָּוִד): מֵעוֹלָם לֹא עָבַר עָלַי חֲצוֹת לַיְלָה בְּשֵׁינָה."
+   ],
+   "fonte": {
+    "he": "William Davidson Edition - Vocalized Aramaic",
+    "heLicenca": "CC-BY-NC",
+    "en": "William Davidson Edition - English",
+    "enLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "E Rabi Natan pensa como Rabi Yehoshua, pois ensinamos [na Mishná]: Rabi Yehoshua diz [que o Shemá da manhã pode ser lido] até a terceira hora, porque é costume dos reis se levantarem na terceira hora. Seis [horas] da noite e duas do dia são duas vigílias.",
+    "Rav Ashi disse: uma vigília e meia também se chamam 'vigílias'.",
+    "E disse Rabi Zeriká em nome de Rabi Amí, em nome de Rabi Yehoshua ben Levi: diante do morto só se fala de assuntos do morto.",
+    "Disse Rabi Abá bar Kahana: isso só foi dito sobre palavras de Torá; mas assuntos comuns não nos importam.",
+    "E há quem diga: disse Rabi Abá bar Kahana: isso foi dito até sobre palavras de Torá, e com mais razão sobre assuntos comuns.",
+    "E David se levantava à meia-noite? Ele se levantava ao anoitecer! Pois está escrito: 'Antecipei-me no neshef e clamei' (Tehilim 119:147). E de onde [sabemos] que esse 'neshef' é o anoitecer? Pois está escrito: 'No neshef, à tarde do dia, na escuridão da noite e nas trevas' (Mishlê 7:9).",
+    "Disse Rav Oshayá em nome de Rabi Achá: assim disse [David]: nunca a meia-noite passou por mim dormindo."
+   ],
+   "explicacao": "Rabi Natan responde à prova de ontem: se os reis acordam na terceira hora do dia, David, que se levantava à meia-noite, os 'antecipava' em duas vigílias mesmo com três vigílias por noite. De passagem, uma regra de respeito: diante de um falecido fala-se só dele. E nasce uma nova pergunta — David se levantava à meia-noite ou ao anoitecer? —, resolvida de forma bonita: às vezes ao anoitecer, mas nunca a meia-noite o encontrou dormindo."
+  },
+  {
+   "id": "halacha",
+   "titulo": "Halachá",
+   "tituloHe": "הלכה",
+   "subtitulo": "Peninei Halachá",
+   "avanco": {
+    "texto": "Peninei Halachá · Shabat · cap. 1 de 30",
+    "pct": 3
+   },
+   "ref": "Peninei Halakhah, Shabbat 1:11",
+   "heRef": "פניני הלכה, שבת א׳:י״א",
+   "he": [
+    "פתיחה / שקולה כנגד כל המצוות כי בה מתגלית האמונה",
+    "מעלה גדולה ישנה לשבת, שעל ידה ישראל מתעלים אל מעין עולם הבא, אל מעבר למחיצות ולמסכים שהעולם הזה מעמיד בין האדם למקור חייו, ומתוך כך יכולים לקלוט את אור האמונה והתורה ולהתקשר אל כל המצוות שבתורה בשלימות.",
+    "אמרו חכמים (ירושלמי נדרים ג, ט): \"בתורה ובנביאים ובכתובים מצינו שהשבת שקולה כנגד כל המצות שבתורה\". בתורה, שנאמר (שמות טז, כח-כט): \"וַיֹּאמֶר ה' אֶל מֹשֶׁה: עַד אָנָה מֵאַנְתֶּם לִשְׁמֹר מִצְוֹתַי וְתוֹרֹתָי. רְאוּ כִּי ה' נָתַן לָכֶם הַשַּׁבָּת\". היה זה לאחר שחיללו שבת בנסיון ללקוט מן בשבת, הרי שחילול שבת כהפרת כל התורה והמצוות.",
+    "בנביאים, שנאמר (יחזקאל כ, יב-כב): \"וְגַם אֶת שַׁבְּתוֹתַי נָתַתִּי לָהֶם לִהְיוֹת לְאוֹת בֵּינִי וּבֵינֵיהֶם, לָדַעַת כִּי אֲנִי ה' מְקַדְּשָׁם. וַיַּמְרוּ בִי בֵית יִשְׂרָאֵל בַּמִּדְבָּר, בְּחֻקּוֹתַי לֹא הָלָכוּ וְאֶת מִשְׁפָּטַי מָאָסוּ, אֲשֶׁר יַעֲשֶׂה אֹתָם הָאָדָם וָחַי בָּהֶם, וְאֶת שַׁבְּתֹתַי חִלְּלוּ מְאֹד… וָאֹמַר אֶל בְּנֵיהֶם: … בְּחֻקּוֹתַי לֵכוּ… וְאֶת שַׁבְּתוֹתַי קַדֵּשׁוּ וְהָיוּ לְאוֹת בֵּינִי וּבֵינֵיכֶם לָדַעַת כִּי אֲנִי ה' אֱלוֹהֵיכֶם. וַיַּמְרוּ בִי הַבָּנִים…\". בכתובים, שנאמר (נחמיה ט, יג-יד): \"וְעַל הַר סִינַי יָרַדְתָּ וְדַבֵּר עִמָּהֶם מִשָּׁמָיִם וַתִּתֵּן לָהֶם מִשְׁפָּטִים יְשָׁרִים וְתוֹרוֹת אֱמֶת חֻקִּים וּמִצְוֹת טוֹבִים. וְאֶת שַׁבַּת קָדְשְׁךָ הוֹדַעְתָ לָהֶם וּמִצְווֹת וְחֻקִּים וְתוֹרָה צִוִּיתָ לָהֶם בְּיַד מֹשֶׁה עַבְדֶּךָ\". (ע\"ע להלן כב, ב. וכן עי' בכל פרק כ' ביחזקאל).",
+    "וכן אמרו חכמים (שבת קיח, ב): \"כל המשמר שבת כהלכתו, אפילו עובד עבודה זרה כדור אנוש (שבדור אנוש התחילו לחטוא בעבודה זרה) – מוחלין לו\". מתוך שמירת שבת כהלכתה הוא מתחזק באמונה ועוונותיו נעשים כשגגות ונמחלים. עוד אמרו חכמים (מכילתא בשלח): \"כל מי שמשמר את השבת מרוחק מן העבירה\"."
+   ],
+   "fonte": {
+    "he": "Peninei Halakhah, Yeshivat Har Bracha",
+    "heLicenca": "CC-BY-NC",
+    "en": "Peninei Halakhah, English ed. Yeshivat Har Bracha",
+    "enLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "Introdução / Equivale a todos os mandamentos, porque nele se revela a fé",
+    "Há uma grande elevação no Shabat: por meio dele Israel se eleva a um reflexo do Mundo Vindouro, além das divisórias e das cortinas que este mundo põe entre o homem e a fonte da sua vida, e assim pode captar a luz da fé e da Torá e se ligar de forma completa a todos os mandamentos da Torá.",
+    "Disseram os Sábios (Yerushalmi, Nedarim 3:9): 'Na Torá, nos Profetas e nos Escritos encontramos que o Shabat equivale a todos os mandamentos da Torá.' Na Torá, como está dito (Shemot 16:28-29): 'E o Eterno disse a Moshé: até quando recusareis guardar os Meus mandamentos e as Minhas leis? Vede que o Eterno vos deu o Shabat.' Isso foi depois que profanaram o Shabat tentando recolher o maná no Shabat — ou seja, profanar o Shabat é como violar toda a Torá e os mandamentos.",
+    "Nos Profetas, como está dito (Yechezkel 20:12-22): 'E também os Meus shabatot lhes dei, para serem um sinal entre Mim e eles, para saberem que Eu sou o Eterno que os santifica. Mas a casa de Israel se rebelou contra Mim no deserto: não andaram nas Minhas leis e desprezaram os Meus juízos, que o homem cumpre e vive por eles, e profanaram muito os Meus shabatot… E disse aos filhos deles: … andai nas Minhas leis… e santificai os Meus shabatot, e serão um sinal entre Mim e vós, para saberdes que Eu sou o Eterno, vosso Deus. Mas os filhos se rebelaram contra Mim…' Nos Escritos, como está dito (Nechemiá 9:13-14): 'E sobre o monte Sinai desceste e falaste com eles do céu, e lhes deste juízos retos, leis verdadeiras, estatutos e mandamentos bons. E o Teu santo Shabat lhes fizeste conhecer, e mandamentos, estatutos e Torá lhes ordenaste pela mão de Moshé, Teu servo.' (Veja adiante 22:2, e todo o capítulo 20 de Yechezkel.)",
+    "E disseram também os Sábios (Shabat 118b): 'Todo aquele que guarda o Shabat como manda a halachá, mesmo que adore idolatria como a geração de Enosh (em que começaram a pecar com idolatria), é perdoado.' Por guardar o Shabat como manda a halachá, ele se fortalece na fé, e os seus pecados se tornam como erros involuntários e são perdoados. Disseram ainda os Sábios (Mechilta, Beshalach): 'Todo aquele que guarda o Shabat está afastado da transgressão.'"
+   ],
+   "explicacao": "Por que o Shabat 'equivale a todos os mandamentos'? Porque ele é a expressão mais direta da fé: parar um dia inteiro é declarar que o mundo tem um Criador. Por isso a Torá, os Profetas e os Escritos tratam a profanação do Shabat como abandono de toda a Torá — e, ao contrário, quem guarda o Shabat se fortalece na fé e se afasta do pecado."
+  },
+  {
+   "id": "chumash",
+   "titulo": "Chumash",
+   "tituloHe": "חומש",
+   "subtitulo": "5ª aliyá de Vayechi",
+   "ref": "Genesis 49:19-26",
+   "heRef": "בראשית מ״ט:י״ט-כ״ו",
+   "he": [
+    "גָּד גְּדוּד יְגוּדֶנּוּ וְהוּא יָגֻד עָקֵב׃",
+    "מֵאָשֵׁר שְׁמֵנָה לַחְמוֹ וְהוּא יִתֵּן מַעֲדַנֵּי־מֶלֶךְ׃",
+    "נַפְתָּלִי אַיָּלָה שְׁלֻחָה הַנֹּתֵן אִמְרֵי־שָׁפֶר׃",
+    "בֵּן פֹּרָת יוֹסֵף בֵּן פֹּרָת עֲלֵי־עָיִן בָּנוֹת צָעֲדָה עֲלֵי־שׁוּר׃",
+    "וַיְמָרֲרֻהוּ וָרֹבּוּ וַיִּשְׂטְמֻהוּ בַּעֲלֵי חִצִּים׃",
+    "וַתֵּשֶׁב בְּאֵיתָן קַשְׁתּוֹ וַיָּפֹזּוּ זְרֹעֵי יָדָיו מִידֵי אֲבִיר יַעֲקֹב מִשָּׁם רֹעֶה אֶבֶן יִשְׂרָאֵל׃",
+    "מֵאֵל אָבִיךָ וְיַעְזְרֶךָּ וְאֵת שַׁדַּי וִיבָרְכֶךָּ בִּרְכֹת שָׁמַיִם מֵעָל בִּרְכֹת תְּהוֹם רֹבֶצֶת תָּחַת בִּרְכֹת שָׁדַיִם וָרָחַם׃",
+    "בִּרְכֹת אָבִיךָ גָּבְרוּ עַל־בִּרְכֹת הוֹרַי עַד־תַּאֲוַת גִּבְעֹת עוֹלָם תִּהְיֶין לְרֹאשׁ יוֹסֵף וּלְקָדְקֹד נְזִיר אֶחָיו׃"
+   ],
+   "fonte": {
+    "he": "Tanach with Nikkud",
+    "heLicenca": "Public Domain",
+    "en": "The Contemporary Torah, Jewish Publication Society, 2006",
+    "enLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "Gad — uma tropa o atacará, e ele atacará [as tropas] pelo calcanhar.",
+    "De Asher, gordo será o seu pão, e ele dará iguarias de rei.",
+    "Naftali é uma corça solta; ele dá palavras belas.",
+    "Filho fecundo é Yossef, filho fecundo junto à fonte; as moças subiam ao muro [para vê-lo].",
+    "Amarguraram-no e atiraram contra ele, e o odiaram os flecheiros.",
+    "Mas o seu arco permaneceu firme, e os braços das suas mãos se fortaleceram, pelas mãos do Poderoso de Yaakov — dali [veio] o pastor, a rocha de Israel.",
+    "Do Deus do teu pai, que te ajudará, e do Todo-Poderoso (Shadai), que te abençoará: bênçãos dos céus de cima, bênçãos do abismo que jaz embaixo, bênçãos dos seios e do ventre.",
+    "As bênçãos do teu pai superaram as bênçãos dos meus pais, até o limite das colinas eternas; que estejam sobre a cabeça de Yossef e sobre o alto da cabeça do separado entre os seus irmãos."
+   ],
+   "explicacao": "Quinta-feira: 5ª aliyá de Vayechi. Continuam as bênçãos, agora de Gad, Asher, Naftali e, mais longa, Yossef: 'atiraram contra ele' lembra tudo o que sofreu — dos irmãos, da mulher de Potifar —, mas 'o seu arco permaneceu firme' pela ajuda de Deus. Yossef é chamado 'nezir echav', o separado entre os irmãos, que viveu longe deles e se manteve íntegro."
+  }
+ ]
+}

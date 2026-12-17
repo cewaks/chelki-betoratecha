@@ -1,0 +1,169 @@
+{
+ "data": "2026-12-23",
+ "parasha": {
+  "en": "Vayechi",
+  "he": "ויחי"
+ },
+ "blocos": [
+  {
+   "id": "mishna",
+   "titulo": "Mishná",
+   "tituloHe": "משנה",
+   "avanco": {
+    "texto": "Meguilá · cap. 3 de 4",
+    "pct": 60.6
+   },
+   "ref": "Mishnah Megillah 3:2-3",
+   "heRef": "משנה מגילה ג׳:ב׳-ג׳",
+   "he": [
+    "אֵין מוֹכְרִין בֵּית הַכְּנֶסֶת, אֶלָּא עַל תְּנַאי שֶׁאִם יִרְצוּ יַחֲזִירוּהוּ, דִּבְרֵי רַבִּי מֵאִיר. וַחֲכָמִים אוֹמְרִים, מוֹכְרִים אוֹתוֹ מִמְכַּר עוֹלָם, חוּץ מֵאַרְבָּעָה דְּבָרִים, לְמֶרְחָץ וּלְבֻרְסְקִי וְלִטְבִילָה וּלְבֵית הַמָּיִם. רַבִּי יְהוּדָה אוֹמֵר, מוֹכְרִין אוֹתוֹ לְשֵׁם חָצֵר, וְהַלּוֹקֵחַ מַה שֶּׁיִּרְצֶה יַעֲשֶׂה:",
+    "וְעוֹד אָמַר רַבִּי יְהוּדָה, בֵּית הַכְּנֶסֶת שֶׁחָרַב, אֵין מַסְפִּידִין בְּתוֹכוֹ, וְאֵין מַפְשִׁילִין בְּתוֹכוֹ חֲבָלִים, וְאֵין פּוֹרְשִׂין לְתוֹכוֹ מְצוּדוֹת, וְאֵין שׁוֹטְחִין עַל גַּגּוֹ פֵרוֹת, וְאֵין עוֹשִׂין אוֹתוֹ קַפַּנְדַּרְיָא, שֶׁנֶּאֱמַר (ויקרא כו), וַהֲשִׁמּוֹתִי אֶת מִקְדְּשֵׁיכֶם, קְדֻשָּׁתָן אַף כְּשֶׁהֵן שׁוֹמֵמִין. עָלוּ בוֹ עֲשָׂבִים, לֹא יִתְלֹשׁ, מִפְּנֵי עָגְמַת נָפֶשׁ:"
+   ],
+   "fonte": {
+    "he": "Torat Emet 357",
+    "heLicenca": "CC-BY-NC",
+    "en": "Mishnah Yomit by Dr. Joshua Kulp",
+    "enLicenca": "CC-BY"
+   },
+   "pt": [
+    "Não se vende uma sinagoga a não ser com a condição de que, se quiserem, a recomprem — palavras de Rabi Meir. E os Sábios dizem: vende-se em venda definitiva, exceto para quatro coisas: para casa de banho, para curtume, para imersão e para latrina. Rabi Yehudá diz: vende-se como 'pátio', e o comprador faz o que quiser.",
+    "E disse ainda Rabi Yehudá: numa sinagoga que ficou em ruínas não se fazem elogios fúnebres, não se torcem cordas dentro dela, não se estendem redes dentro dela, não se espalham frutas sobre o seu telhado [para secar] e não se faz dela um atalho, como está dito (Vayikrá 26:31): 'e assolarei os vossos santuários' — a santidade deles [permanece] mesmo quando estão assolados. Se cresceu capim nela, não se arranca, para [despertar] a tristeza."
+   ],
+   "explicacao": "Continua o tema de ontem: a sinagoga, chamada de 'pequeno santuário', mantém a sua dignidade. Ao vendê-la, não pode virar um lugar degradante. E mesmo destruída, a sua santidade não desaparece — o capim que cresce nela fica como lembrança dolorosa, para que as pessoas sintam a perda e desejem reconstruí-la."
+  },
+  {
+   "id": "guemara",
+   "titulo": "Guemará",
+   "tituloHe": "גמרא",
+   "avanco": {
+    "texto": "Berachot · daf 3 amud b de 64",
+    "pct": 3.2
+   },
+   "ref": "Berakhot 3b:4-14",
+   "heRef": "ברכות ג׳ ב:ד׳-י״ד",
+   "he": [
+    "״מִפְּנֵי הַמַּפּוֹלֶת״, וְתִיפּוֹק לֵיהּ מִשּׁוּם חֲשָׁד וּמַזִּיקִין!",
+    "בִּתְרֵי וּכְשֵׁרֵי.",
+    "״מִפְּנֵי הַמַּזִּיקִין״, וְתִיפּוֹק לֵיהּ מִפְּנֵי חֲשָׁד וּמַפּוֹלֶת!",
+    "בְּחוּרְבָּה חַדְתִּי, וּבִתְרֵי וּכְשֵׁרֵי.",
+    "אִי בִּתְרֵי, מַזִּיקִין נָמֵי לֵיכָּא!",
+    "בִּמְקוֹמָן חָיְישִׁינַן. וְאִיבָּעֵית אֵימָא: לְעוֹלָם בְּחַד, וּבְחוּרְבָּה חַדְתִּי דְּקָאֵי בְּדַבְרָא, דְּהָתָם מִשּׁוּם חֲשָׁד לֵיכָּא דְּהָא אִשָּׁה בְּדַבְרָא לָא שְׁכִיחָא, וּמִשּׁוּם מַזִּיקִין אִיכָּא.",
+    "תָּנוּ רַבָּנַן: אַרְבַּע מִשְׁמָרוֹת הָוֵי הַלַּיְלָה, דִּבְרֵי רַבִּי. רַבִּי נָתָן אוֹמֵר: שָׁלֹשׁ.",
+    "מַאי טַעְמֵיהּ דְּרַבִּי נָתָן — דִּכְתִיב: ״וַיָּבֹא גִדְעוֹן וּמֵאָה אִישׁ אֲשֶׁר אִתּוֹ בִּקְצֵה הַמַּחֲנֶה רֹאשׁ הָאַשְׁמֹרֶת הַתִּיכוֹנָה״, תָּנָא: אֵין ״תִּיכוֹנָה״ אֶלָּא שֶׁיֵּשׁ לְפָנֶיהָ וּלְאַחֲרֶיהָ.",
+    "וְרַבִּי, מַאי ״תִּיכוֹנָה״ — אַחַת מִן הַתִּיכוֹנָה שֶׁבַּתִּיכוֹנוֹת.",
+    "וְרַבִּי נָתָן מִי כְּתִיב ״תִּיכוֹנָה שֶׁבַּתִּיכוֹנוֹת״? ״תִּיכוֹנָה״ כְּתִיב!",
+    "מַאי טַעְמֵיהּ דְּרַבִּי? אָמַר רַבִּי זְרִיקָא, אָמַר רַבִּי אַמֵּי, אָמַר רַבִּי יְהוֹשֻׁעַ בֶּן לֵוִי: כָּתוּב אֶחָד אוֹמֵר: ״חֲצוֹת לַיְלָה אָקוּם לְהוֹדוֹת לָךְ עַל מִשְׁפְּטֵי צִדְקֶךָ״, וְכָתוּב אֶחָד אוֹמֵר: ״קִדְּמוּ עֵינַי אַשְׁמוּרוֹת״ הָא כֵּיצַד, אַרְבַּע מִשְׁמָרוֹת הָוֵי הַלַּיְלָה."
+   ],
+   "fonte": {
+    "he": "William Davidson Edition - Vocalized Aramaic",
+    "heLicenca": "CC-BY-NC",
+    "en": "William Davidson Edition - English",
+    "enLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "'Por causa do desmoronamento' — que se aprenda [a proibição] por causa da suspeita e dos maziquin!",
+    "[Responde:] quando são duas pessoas honestas.",
+    "'Por causa dos maziquin' — que se aprenda por causa da suspeita e do desmoronamento!",
+    "[Responde:] numa ruína nova, e quando são duas pessoas honestas.",
+    "Se são duas, também não há maziquin!",
+    "[Responde:] no lugar deles [onde se sabe que costumam estar] há que temer. E se quiser, diga: na verdade é uma pessoa só, numa ruína nova que fica no campo: ali não há suspeita, porque não é comum haver uma mulher no campo, mas há [o perigo] dos maziquin.",
+    "Os Sábios ensinaram: a noite tem quatro vigílias — palavras de Rabi. Rabi Natan diz: três.",
+    "Qual a razão de Rabi Natan? Está escrito: 'E Guid'on chegou, e os cem homens que estavam com ele, à extremidade do acampamento, no início da vigília do meio' (Shofetim 7:19). Foi ensinado: só se diz 'do meio' quando há uma antes e uma depois.",
+    "E Rabi [como explica] 'do meio'? Uma das [duas] do meio.",
+    "E Rabi Natan [responde]: está escrito 'a do meio entre as do meio'? Está escrito 'a do meio'!",
+    "Qual a razão de Rabi? Disse Rabi Zeriká em nome de Rabi Amí, em nome de Rabi Yehoshua ben Levi: um versículo diz 'à meia-noite eu me levanto para Te agradecer pelos Teus juízos justos' (Tehilim 119:62), e outro versículo diz 'os meus olhos se anteciparam às vigílias' (Tehilim 119:148). Como assim? A noite tem quatro vigílias [e meia-noite fica duas vigílias antes da manhã]."
+   ],
+   "explicacao": "A Guemará termina a análise das três razões para não entrar em ruínas, achando um caso em que cada uma vale sozinha (os maziquin são forças danosas que os Sábios temiam em lugares desertos). Depois volta às vigílias da noite: para Rabi são quatro, e o rei David, que se levantava à meia-noite, 'antecipava as vigílias' — duas antes do amanhecer. Amanhã a Guemará mostra como Rabi Natan, que conta só três, explica o mesmo versículo."
+  },
+  {
+   "id": "halacha",
+   "titulo": "Halachá",
+   "tituloHe": "הלכה",
+   "subtitulo": "Peninei Halachá",
+   "avanco": {
+    "texto": "Peninei Halachá · Shabat · cap. 1 de 30",
+    "pct": 2.7
+   },
+   "ref": "Peninei Halakhah, Shabbat 1:10",
+   "heRef": "פניני הלכה, שבת א׳:י׳",
+   "he": [
+    "פתיחה / שביתה ממלאכת המשכן",
+    "בששת ימי המעשה מוטל על האדם לדאוג לצרכיו וליישובו של עולם, ומירב כישוריו ומרצו מופנים למלאכת שדהו ותיקון ביתו, להכנת מאכליו ובגדיו, ולכל מעשה יצירתי. ועם כל מה שאדם אוהב את מלאכתו, יש בה שעבוד. הצרכים השוטפים לוכדים את האדם בכבלי העולם הזה, ומשכיחים ממנו את האמונה והנשמה. השביתה מכל מלאכה ביום השבת מאפשרת לנו להתרומם מעל טרדות הזמן וצרכי המקום, אל עולם של חירות ומנוחה, עולם שבו הנשמה יכולה לבוא לידי ביטוי, וזהו שאמרו חכמים שהשבת היא מעין עולם הבא (עי' ברכות נז, ב).",
+    "כדי לזכות למעלתה של השבת צריך יהודי להסתכל בשבת על הטוב שבעולם, וכמו שנאמר (תהלים צב, א-ג): \"מִזְמוֹר שִׁיר לְיוֹם הַשַּׁבָּת. טוֹב לְהֹדוֹת לַה' וּלְזַמֵּר לְשִׁמְךָ עֶלְיוֹן. לְהַגִּיד בַּבֹּקֶר חַסְדֶּךָ וֶאֱמוּנָתְךָ בַּלֵּילוֹת\". בשבת צריך להתבונן בהשגחה האלוקית שמכוונת את הכל לטובה, ולקבל את המציאות כפי שהיא באהבה, בלא לחץ לשנות אותה. וגם אם נחסר דבר שלא הספיקו להכין בערב שבת, או שארעה תקלה שגורמת צער, יש לקבל זאת בשוויון נפש ולהתענג על ה'. ומתוך כך מתפשטת ברכה וקדושה לכל מעשה ידיו בימות החול.",
+    "אפשר היה לחשוב שרק מלאכות של חול נאסרו בשבת, אולם התורה אסרה גם מלאכות שנועדו לצורך הקמת המקדש. ולא זו בלבד, אלא שאת כל שלושים ותשע המלאכות האסורות בשבת למדנו ממלאכת המשכן, שכל המלאכות שעשו בעת הקמת המשכן הן המלאכות האסורות בשבת. כפי שנאמר בסמוך למלאכת המשכן: \"אַךְ אֶת שַׁבְּתֹתַי תִּשְׁמֹרוּ\" (שמות לא, יג), ללמד שלמרות שמצווה גדולה להקים את המשכן, גם ממנה צריך לשבות בשבת. משום שגם מלאכת המשכן צריכה להיות מחוברת לשורש האלוקי הפנימי שלה. שאם לא כן, מרוב טרדות העיסוק בהקמת המשכן, עלולים לשכוח את מטרתו הפנימית, ואז ישאר המשכן כגוף בלא נשמה, ולא יוכל למלא את יעודו – לגלות את דבר ה' בעולם. לפעמים דווקא אלו שעוסקים במלאכות שקשורות לקודש, צריכים להיזהר בזה יותר, כי מרוב הכרת ערכו של הקודש הם עלולים להשקיע את כל ישותם בבניית מסגרות עבורו, עד שישכחו את מהותו הפנימית.",
+    "אף שיש הבדל גדול בין מעלת המקדש לשאר העולם, באמת כל העולם כולו צריך להיות משכן, היינו מקום שהשכינה תשרה בו. וממילא כל מלאכה ומלאכה שאדם עושה בעולם צריכה להיות קשורה למלאכת המשכן. אלא שבמשכן הרעיונות האלוקיים מתגלים באופן גלוי ומרוכז, ובשאר העולם באופן נסתר ורב-גוני. ולכך צריך אדם לכוון את מעשיו, שיהיו לשם שמים, בשדה ובחרושת, במחקר המדעי ובמסחר, הכל כדי להיטיב לעולם ולתקנו, עד שיגיע אל תכליתו שיהיה כולו משכן לשכינה. גם הכסף שאדם מרוויח, צריך להיות מיועד כדי לחיות בו נכון לפני ה', להקים בעזרתו משפחה שתהיה משכן למידות הטובות והאידיאלים האלוקיים. את כל זה אפשר לעשות מכוח קדושתה של השבת, שבה אין עושים שום מלאכה, וממנה נמשך הערך הפנימי לכל המלאכות.",
+    "עוד צריך לדעת, כי תכליתו של האדם אינה לעבוד קשה. אילולי 'חטא אדם הראשון', היינו חיים בגן עדן, וכל עבודתנו שם היתה בשמחה ונחת, בלא דאגות וטורח. ולאחר החטא, עלינו להתפרנס בזיעת אפיים כדי לקיים את עצמנו (קידושין פב, א). וטורח זה מועיל במידה רבה לתיקון החטא, אבל הוא גם עלול לקבע את מעמדנו בעולם החומר, הרחוק מהמגמה האידיאלית של האמונה, החירות והשמחה. לכן חשובה כל כך השבת, שהיא מעין עולם הבא, ובה אנו מתקשרים אל האידיאל העליון. על ידי כך השבת נותנת משמעות פנימית לששת ימי המעשה, שלא יהיו מכוונים רק לצורך הקיום העכשווי, אלא כדי לתקן את העולם ולרומם אותו אל גאולתו, עד שישוב להיות גן עדן ומשכן לשכינה."
+   ],
+   "fonte": {
+    "he": "Peninei Halakhah, Yeshivat Har Bracha",
+    "heLicenca": "CC-BY-NC",
+    "en": "Peninei Halakhah, English ed. Yeshivat Har Bracha",
+    "enLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "Introdução / Cessar da obra do Mishkan",
+    "Nos seis dias da semana cabe à pessoa cuidar das suas necessidades e do assentamento do mundo, e a maior parte das suas capacidades e energia se volta para o trabalho do seu campo e a manutenção da sua casa, para preparar a sua comida e as suas roupas, e para toda obra criativa. E por mais que a pessoa ame o seu trabalho, há nele uma escravidão. As necessidades constantes prendem a pessoa nas correntes deste mundo e a fazem esquecer a fé e a alma. O cessar de toda melachá no dia de Shabat nos permite nos elevar acima das preocupações do tempo e das necessidades do lugar, a um mundo de liberdade e descanso, um mundo em que a alma pode se expressar; e é isso que disseram os Sábios, que o Shabat é um reflexo do Mundo Vindouro (cf. Berachot 57b).",
+    "Para merecer a elevação do Shabat, o judeu precisa olhar, no Shabat, para o bem que há no mundo, como está dito (Tehilim 92:1-3): 'Salmo, cântico para o dia de Shabat. É bom agradecer ao Eterno e cantar ao Teu nome, Altíssimo; anunciar de manhã a Tua bondade, e a Tua fidelidade nas noites.' No Shabat é preciso contemplar a Providência divina, que dirige tudo para o bem, e aceitar a realidade como ela é, com amor, sem pressão para mudá-la. E mesmo que falte algo que não deu tempo de preparar na véspera do Shabat, ou que aconteça um contratempo que cause tristeza, deve-se aceitar isso com serenidade e se deleitar no Eterno. E com isso se espalham bênção e santidade sobre toda a obra das suas mãos nos dias da semana.",
+    "Poderia se pensar que só as melachot do dia a dia foram proibidas no Shabat; mas a Torá proibiu também as melachot destinadas à construção do Santuário. E não só isso: todas as trinta e nove melachot proibidas no Shabat nós aprendemos da obra do Mishkan — todas as melachot feitas na construção do Mishkan são as melachot proibidas no Shabat. Como está dito, junto à obra do Mishkan: 'Mas os Meus shabatot guardareis' (Shemot 31:13), para ensinar que, embora seja um grande mandamento erguer o Mishkan, também dele é preciso cessar no Shabat. Pois também a obra do Mishkan precisa estar ligada à sua raiz divina interior; senão, de tanta ocupação com a construção do Mishkan, poderiam esquecer o seu objetivo interior, e o Mishkan ficaria como um corpo sem alma, e não poderia cumprir o seu destino — revelar a palavra do Eterno no mundo. Às vezes justamente os que se ocupam de trabalhos ligados ao sagrado precisam ter mais cuidado com isso, pois, por conhecerem bem o valor do sagrado, podem investir todo o seu ser em construir estruturas para ele, a ponto de esquecer a sua essência interior.",
+    "Embora haja uma grande diferença entre a elevação do Santuário e o resto do mundo, na verdade o mundo inteiro deve ser um Mishkan, isto é, um lugar onde repouse a Shechiná. E portanto cada melachá que a pessoa faz no mundo deve estar ligada à obra do Mishkan; só que no Mishkan as ideias divinas se revelam de modo aberto e concentrado, e no resto do mundo de modo oculto e multicolorido. Por isso a pessoa deve dirigir os seus atos para que sejam em nome do Céu — no campo e na indústria, na pesquisa científica e no comércio —, tudo para fazer o bem ao mundo e consertá-lo, até que chegue ao seu objetivo, que seja todo um Mishkan para a Shechiná. Também o dinheiro que a pessoa ganha deve ser destinado a viver corretamente diante do Eterno, a construir com ele uma família que seja um Mishkan para as boas qualidades e os ideais divinos. Tudo isso se pode fazer pela força da santidade do Shabat, em que não se faz nenhuma melachá, e da qual vem o valor interior de todas as melachot.",
+    "É preciso saber ainda que o objetivo do homem não é trabalhar duro. Se não fosse o 'pecado do primeiro homem', viveríamos no Jardim do Éden, e todo o nosso trabalho lá seria com alegria e satisfação, sem preocupações nem esforço. E depois do pecado, temos de ganhar o pão com o suor do rosto para nos sustentar (Kidushin 82a). Esse esforço ajuda muito a consertar o pecado, mas também pode fixar a nossa posição no mundo material, longe do ideal da fé, da liberdade e da alegria. Por isso o Shabat é tão importante: ele é um reflexo do Mundo Vindouro, e nele nos ligamos ao ideal supremo. Com isso o Shabat dá significado interior aos seis dias da semana, para que não sejam dirigidos só à sobrevivência do momento, mas a consertar o mundo e elevá-lo à sua redenção, até que volte a ser um Jardim do Éden e um Mishkan para a Shechiná."
+   ],
+   "explicacao": "O Rav Melamed aprofunda a ideia que vimos no domingo: as 39 melachot vêm justamente da obra do Mishkan, porque até o trabalho mais sagrado precisa parar para não virar 'corpo sem alma'. E o mundo inteiro deve virar um Mishkan — o trabalho no campo, na ciência ou no comércio também é serviço a Deus, e o Shabat lembra para que serve tudo isso."
+  },
+  {
+   "id": "chumash",
+   "titulo": "Chumash",
+   "tituloHe": "חומש",
+   "subtitulo": "4ª aliyá de Vayechi",
+   "ref": "Genesis 49:1-18",
+   "heRef": "בראשית מ״ט:א׳-י״ח",
+   "he": [
+    "וַיִּקְרָא יַעֲקֹב אֶל־בָּנָיו וַיֹּאמֶר הֵאָסְפוּ וְאַגִּידָה לָכֶם אֵת אֲשֶׁר־יִקְרָא אֶתְכֶם בְּאַחֲרִית הַיָּמִים׃",
+    "הִקָּבְצוּ וְשִׁמְעוּ בְּנֵי יַעֲקֹב וְשִׁמְעוּ אֶל־יִשְׂרָאֵל אֲבִיכֶם׃",
+    "רְאוּבֵן בְּכֹרִי אַתָּה כֹּחִי וְרֵאשִׁית אוֹנִי יֶתֶר שְׂאֵת וְיֶתֶר עָז׃",
+    "פַּחַז כַּמַּיִם אַל־תּוֹתַר כִּי עָלִיתָ מִשְׁכְּבֵי אָבִיךָ אָז חִלַּלְתָּ יְצוּעִי עָלָה׃",
+    "שִׁמְעוֹן וְלֵוִי אַחִים כְּלֵי חָמָס מְכֵרֹתֵיהֶם׃",
+    "בְּסֹדָם אַל־תָּבֹא נַפְשִׁי בִּקְהָלָם אַל־תֵּחַד כְּבֹדִי כִּי בְאַפָּם הָרְגוּ אִישׁ וּבִרְצֹנָם עִקְּרוּ־שׁוֹר׃",
+    "אָרוּר אַפָּם כִּי עָז וְעֶבְרָתָם כִּי קָשָׁתָה אֲחַלְּקֵם בְּיַעֲקֹב וַאֲפִיצֵם בְּיִשְׂרָאֵל׃",
+    "יְהוּדָה אַתָּה יוֹדוּךָ אַחֶיךָ יָדְךָ בְּעֹרֶף אֹיְבֶיךָ יִשְׁתַּחֲוּוּ לְךָ בְּנֵי אָבִיךָ׃",
+    "גּוּר אַרְיֵה יְהוּדָה מִטֶּרֶף בְּנִי עָלִיתָ כָּרַע רָבַץ כְּאַרְיֵה וּכְלָבִיא מִי יְקִימֶנּוּ׃",
+    "לֹא־יָסוּר שֵׁבֶט מִיהוּדָה וּמְחֹקֵק מִבֵּין רַגְלָיו עַד כִּי־יָבֹא שילה [שִׁילוֹ] וְלוֹ יִקְּהַת עַמִּים׃",
+    "אֹסְרִי לַגֶּפֶן עירה [עִירוֹ] וְלַשֹּׂרֵקָה בְּנִי אֲתֹנוֹ כִּבֵּס בַּיַּיִן לְבֻשׁוֹ וּבְדַם־עֲנָבִים סותה [סוּתוֹ׃]",
+    "חַכְלִילִי עֵינַיִם מִיָּיִן וּלְבֶן־שִׁנַּיִם מֵחָלָב׃",
+    "זְבוּלֻן לְחוֹף יַמִּים יִשְׁכֹּן וְהוּא לְחוֹף אֳנִיּוֹת וְיַרְכָתוֹ עַל־צִידֹן׃",
+    "יִשָּׂשכָר חֲמֹר גָּרֶם רֹבֵץ בֵּין הַמִּשְׁפְּתָיִם׃",
+    "וַיַּרְא מְנֻחָה כִּי טוֹב וְאֶת־הָאָרֶץ כִּי נָעֵמָה וַיֵּט שִׁכְמוֹ לִסְבֹּל וַיְהִי לְמַס־עֹבֵד׃",
+    "דָּן יָדִין עַמּוֹ כְּאַחַד שִׁבְטֵי יִשְׂרָאֵל׃",
+    "יְהִי־דָן נָחָשׁ עֲלֵי־דֶרֶךְ שְׁפִיפֹן עֲלֵי־אֹרַח הַנֹּשֵׁךְ עִקְּבֵי־סוּס וַיִּפֹּל רֹכְבוֹ אָחוֹר׃",
+    "לִישׁוּעָתְךָ קִוִּיתִי יְהוָה׃"
+   ],
+   "fonte": {
+    "he": "Tanach with Nikkud",
+    "heLicenca": "Public Domain",
+    "en": "The Contemporary Torah, Jewish Publication Society, 2006",
+    "enLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "E Yaakov chamou os seus filhos e disse: reuni-vos, e vos contarei o que vos acontecerá no fim dos dias.",
+    "Ajuntai-vos e ouvi, filhos de Yaakov; ouvi Israel, vosso pai.",
+    "Reuven, tu és o meu primogênito, a minha força e o início do meu vigor; superior em dignidade e superior em poder.",
+    "Impetuoso como a água, não serás superior, porque subiste ao leito do teu pai; então o profanaste — ao meu leito subiu.",
+    "Shimon e Levi são irmãos; instrumentos de violência são as suas armas.",
+    "No conselho deles não entre a minha alma; na assembleia deles não se una a minha honra; porque na sua ira mataram homens, e na sua vontade mutilaram touros.",
+    "Maldita a sua ira, porque é forte, e o seu furor, porque é duro; eu os dividirei em Yaakov e os espalharei em Israel.",
+    "Yehudá, a ti os teus irmãos louvarão; a tua mão estará na nuca dos teus inimigos; os filhos do teu pai se prostrarão diante de ti.",
+    "Filhote de leão é Yehudá; da presa, meu filho, subiste. Agachou-se, deitou-se como um leão, e como uma leoa — quem o fará levantar?",
+    "Não se afastará o cetro de Yehudá, nem o legislador de entre os seus pés, até que venha Shiló, e a ele [se dará] a obediência dos povos.",
+    "Ele amarra à videira o seu jumento, e à vinha escolhida o filho da sua jumenta; lava no vinho a sua roupa, e no sangue das uvas o seu manto.",
+    "Os olhos [são] mais vermelhos que o vinho, e os dentes mais brancos que o leite.",
+    "Zevulun morará à beira dos mares; ele [será] porto de navios, e o seu limite [chegará] até Tsidon.",
+    "Yissachar é um jumento forte, deitado entre os currais.",
+    "Viu que o descanso era bom e que a terra era agradável; inclinou o ombro para carregar e se tornou servo de tributo.",
+    "Dan julgará o seu povo, como uma das tribos de Israel.",
+    "Dan será uma serpente no caminho, uma víbora na trilha, que morde os calcanhares do cavalo, e o seu cavaleiro cai para trás.",
+    "Pela Tua salvação espero, ó Eterno!"
+   ],
+   "explicacao": "Quarta-feira: 4ª aliyá de Vayechi, as bênçãos de Yaakov aos filhos. Reuven, Shimon e Levi recebem repreensões; Yehudá recebe a realeza ('não se afastará o cetro de Yehudá') — o mesmo Yehudá que vimos se oferecer no lugar de Biniamin. A tradição entende 'até que venha Shiló' como alusão ao Mashiach, descendente de Yehudá."
+  }
+ ]
+}

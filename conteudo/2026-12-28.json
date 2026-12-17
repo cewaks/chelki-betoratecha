@@ -1,0 +1,153 @@
+{
+ "data": "2026-12-28",
+ "parasha": {
+  "en": "Shemot",
+  "he": "שמות"
+ },
+ "blocos": [
+  {
+   "id": "mishna",
+   "titulo": "Mishná",
+   "tituloHe": "משנה",
+   "avanco": {
+    "texto": "Meguilá · cap. 4 de 4",
+    "pct": 84.8
+   },
+   "ref": "Mishnah Megillah 4:4-5",
+   "heRef": "משנה מגילה ד׳:ד׳-ה׳",
+   "he": [
+    "הַקּוֹרֵא בַּתּוֹרָה לֹא יִפְחֹת מִשְּׁלֹשָׁה פְסוּקִים. לֹא יִקְרָא לַמְּתֻרְגְּמָן יוֹתֵר מִפָּסוּק אֶחָד, וּבַנָּבִיא שְׁלֹשָׁה. הָיוּ שְׁלָשְׁתָּן שָׁלֹשׁ פָּרָשִׁיּוֹת, קוֹרִין אֶחָד אֶחָד. מְדַלְּגִין בַּנָּבִיא וְאֵין מְדַלְּגִין בַּתּוֹרָה. וְעַד כַּמָּה הוּא מְדַלֵּג, עַד כְּדֵי שֶׁלֹּא יִפְסֹק הַמְּתֻרְגְּמָן:",
+    "הַמַּפְטִיר בַּנָּבִיא, הוּא פּוֹרֵס עַל שְׁמַע, וְהוּא עוֹבֵר לִפְנֵי הַתֵּבָה, וְהוּא נוֹשֵׂא אֶת כַּפָּיו. וְאִם הָיָה קָטָן, אָבִיו אוֹ רַבּוֹ עוֹבְרִין עַל יָדוֹ:"
+   ],
+   "fonte": {
+    "he": "Torat Emet 357",
+    "heLicenca": "CC-BY-NC",
+    "en": "Mishnah Yomit by Dr. Joshua Kulp",
+    "enLicenca": "CC-BY"
+   },
+   "pt": [
+    "Quem lê na Torá não lê menos de três versículos. Não lê ao tradutor mais de um versículo [de cada vez], e no Profeta, três. Se os três forem três parágrafos [diferentes], lê um por um. Pula-se no Profeta, mas não se pula na Torá. E até quanto pula? Até o ponto em que o tradutor não tenha de parar.",
+    "Quem lê a haftará do Profeta é quem faz o 'porés' do Shemá, passa diante da arca e ergue as mãos [se for cohen]. E se for menor, o seu pai ou o seu mestre passam [diante da arca] no seu lugar."
+   ],
+   "explicacao": "Detalhes da leitura pública: cada pessoa que sobe lê pelo menos três versículos, e antigamente um tradutor (meturguemán) traduzia a leitura para o aramaico, versículo por versículo, para todos entenderem — no Profeta, de três em três. Na Torá não se pula de um trecho a outro, para não confundir o público. E quem lê a haftará recebia a honra de conduzir as rezas."
+  },
+  {
+   "id": "guemara",
+   "titulo": "Guemará",
+   "tituloHe": "גמרא",
+   "avanco": {
+    "texto": "Berachot · daf 4 de 64",
+    "pct": 4
+   },
+   "ref": "Berakhot 3b:33-4a:7",
+   "heRef": "ברכות ג׳ ב:ל״ג-ד׳ א:ז׳",
+   "he": [
+    "״בְּנָיָהוּ בֶּן יְהוֹיָדָע״ זֶה סַנְהֶדְרִין, ״וְאֶבְיָתָר״ אֵלּוּ אוּרִים וְתוּמִּים.",
+    "וְכֵן הוּא אוֹמֵר: ״וּבְנָיָהוּ בֶּן יְהוֹיָדָע עַל הַכְּרֵתִי וְעַל הַפְּלֵתִי״. וְלָמָּה נִקְרָא שְׁמָם ״כְּרֵתִי״ וּ״פְלֵתִי״? ״כְּרֵתִי״ שֶׁכּוֹרְתִים דִּבְרֵיהֶם, ״פְּלֵתִי״ שֶׁמּוּפְלָאִים בְּדִבְרֵיהֶם. וְאַחַר כָּךְ ״שַׂר צָבָא לַמֶּלֶךְ יוֹאָב״.",
+    "אָמַר רַב יִצְחָק בַּר אַדָּא, וְאָמְרִי לַהּ אָמַר רַב יִצְחָק בְּרֵיהּ דְּרַב אִידִי: מַאי קְרָא ״עוּרָה כְבוֹדִי עוּרָה הַנֵּבֶל וְכִנּוֹר אָעִירָה שָּׁחַר״.",
+    "רַבִּי זֵירָא אָמַר: מֹשֶׁה לְעוֹלָם הֲוָה יָדַע, וְדָוִד נָמֵי הֲוָה יָדַע.",
+    "וְכֵיוָן דְּדָוִד הֲוָה יָדַע, כִּנּוֹר לְמָה לֵיהּ? לְאִתְּעוֹרֵי מִשִּׁנְתֵּיהּ.",
+    "וְכֵיוָן דְּמֹשֶׁה הֲוָה יָדַע, לְמָה לֵיהּ לְמֵימַר ״כַּחֲצוֹת״? — מֹשֶׁה קָסָבַר: שֶׁמָּא יִטְעוּ אִצְטַגְנִינֵי פַּרְעֹה, וְיֹאמְרוּ ״מֹשֶׁה בַּדַּאי הוּא״. דְּאָמַר מָר: לַמֵּד לְשׁוֹנְךָ לוֹמַר ״אֵינִי יוֹדֵעַ״, שֶׁמָּא תִּתְבַּדֶּה וְתֵאָחֵז.",
+    "רַב אָשֵׁי אָמַר: בְּפַלְגָא אוּרְתָּא דִתְלֵיסַר נָגְהֵי אַרְבֵּסַר הֲוָה קָאֵי, וְהָכִי קָאָמַר מֹשֶׁה לְיִשְׂרָאֵל, אָמַר הַקָּדוֹשׁ בָּרוּךְ הוּא: לְמָחָר כַּחֲצוֹת הַלַּיְלָה כִּי הָאִידָּנָא אֲנִי יוֹצֵא בְּתוֹךְ מִצְרָיִם."
+   ],
+   "fonte": {
+    "he": "William Davidson Edition - Vocalized Aramaic",
+    "heLicenca": "CC-BY-NC",
+    "en": "William Davidson Edition - English",
+    "enLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "'Benayáhu ben Yehoyadá' — este é o Sanhedrin; 'e Evyatar' — estes são os Urim e Tumim.",
+    "E assim diz [o versículo]: 'E Benayáhu ben Yehoyadá [estava] sobre os keretí e sobre os peletí' (Shmuel II 20:23). E por que se chamam keretí e peletí? Keretí, porque 'cortam' [decidem] as suas palavras; peletí, porque são maravilhosos nas suas palavras. E depois disso, 'o chefe do exército do rei, Yoav'.",
+    "Disse Rav Yitschak bar Adá — e há quem diga Rav Yitschak, filho de Rav Idí: qual é o versículo [da harpa]? 'Desperta, minha glória; desperta, lira e harpa; eu despertarei a alvorada' (Tehilim 57:9).",
+    "Rabi Zera disse: Moshé certamente sabia [a hora da meia-noite], e David também sabia.",
+    "E já que David sabia, para que precisava da harpa? Para despertar do seu sono.",
+    "E já que Moshé sabia, por que disse 'cerca da meia-noite'? Moshé pensou: talvez os astrólogos do Faraó errem e digam 'Moshé é mentiroso'. Pois disse o Mestre: ensina a tua língua a dizer 'não sei', para não seres levado a mentir e ser apanhado.",
+    "Rav Ashi disse: ele estava à meia-noite da noite do treze para o catorze [de Nissan], e assim disse Moshé a Israel: disse o Santo, bendito seja: amanhã, como a meia-noite de agora, Eu sairei pelo meio do Egito."
+   ],
+   "explicacao": "Fecha-se a história de ontem: cada nome do versículo corresponde a uma etapa antes da guerra (conselheiro, Sanhedrin, Urim e Tumim, e só então o general). Depois a Guemará resolve a dúvida da semana passada: Moshé sabia a hora exata, mas disse 'cerca da meia-noite' por prudência — daí o ensinamento 'ensina a tua língua a dizer não sei'. Rav Ashi propõe outra leitura: 'kachatsot' não é 'cerca de', mas 'como esta meia-noite', amanhã à mesma hora."
+  },
+  {
+   "id": "halacha",
+   "titulo": "Halachá",
+   "tituloHe": "הלכה",
+   "subtitulo": "Peninei Halachá",
+   "avanco": {
+    "texto": "Peninei Halachá · Shabat · cap. 1 de 30",
+    "pct": 3.8
+   },
+   "ref": "Peninei Halakhah, Shabbat 1:14",
+   "heRef": "פניני הלכה, שבת א׳:י״ד",
+   "he": [
+    "פתיחה / חומרת עוון חילול שבת",
+    "לאחר שלמדנו על מעלתה העצומה של השבת, אפשר להבין את החומרה המיוחדת של עוון חילול השבת, שקבעה לו התורה את העונש החמור ביותר: אם חילל במזיד ובפני עדים שהתרו בו – מיתה בסקילה, ואם במזיד בלא עדים – כרת, שנאמר (שמות לא, יד): \"וּשְׁמַרְתֶּם אֶת הַשַּׁבָּת כִּי קֹדֶשׁ הִוא לָכֶם מְחַלְלֶיהָ מוֹת יוּמָת כִּי כָּל הָעֹשֶׂה בָהּ מְלָאכָה וְנִכְרְתָה הַנֶּפֶשׁ הַהִוא מִקֶּרֶב עַמֶּיהָ\". אמנם בפועל, כמעט ולא היו מוציאים אדם להורג, כי נדיר מאוד היה שיעמוד אדם בכל התנאים המחייבים הוצאה להורג. ולכן אמרו חכמים (משנה מכות א, י), שסנהדרין שהרגה אדם אחד בשבע שנים נחשבת חבלנית, ורבי אלעזר בן עזריה אמר, שגם אם הרגה אדם אחד בשבעים שנה נחשבת חבלנית.",
+    "עם כל זאת, עובדה היא שאחד משני המקרים היחידים שהוזכרו בתורה, שבהם הוציאו אדם להורג קשור לחילול שבת בפרהסיא. שנאמר (במדבר טו, לב-לו): \"וַיִּהְיוּ בְנֵי יִשְׂרָאֵל בַּמִּדְבָּר וַיִּמְצְאוּ אִישׁ מְקֹשֵׁשׁ עֵצִים בְּיוֹם הַשַּׁבָּת. וַיַּקְרִיבוּ אֹתוֹ הַמֹּצְאִים אֹתוֹ מְקֹשֵׁשׁ עֵצִים אֶל מֹשֶׁה וְאֶל אַהֲרֹן וְאֶל כָּל הָעֵדָה. וַיַּנִּיחוּ אֹתוֹ בַּמִּשְׁמָר כִּי לֹא פֹרַשׁ מַה יֵּעָשֶׂה לוֹ. וַיֹּאמֶר ה' אֶל מֹשֶׁה מוֹת יוּמַת הָאִישׁ רָגוֹם אֹתוֹ בָאֲבָנִים כָּל הָעֵדָה מִחוּץ לַמַּחֲנֶה. וַיֹּצִיאוּ אֹתוֹ כָּל הָעֵדָה אֶל מִחוּץ לַמַּחֲנֶה וַיִּרְגְּמוּ אֹתוֹ בָּאֲבָנִים וַיָּמֹת כַּאֲשֶׁר צִוָּה ה' אֶת מֹשֶׁה\". כפי הנראה באה התורה ללמדנו במעשה זה עד כמה חמורה פגיעתו של מחלל שבת בפרהסיא בערכי האמונה והאומה.",
+    "ועדיין קשה להבין, איך יתכן שמקושש העצים העיז לחלל שבת בפרהסיא? אכן הובא פירוש בדברי חכמים, שאחר חטא המרגלים והגזירה שנגזרה על דור המדבר שלא יכנס לארץ, היו שחשבו שכבר אין יותר חובה לקיים את מצוות התורה, ורצה המקושש ללמד את כולם שצריך להמשיך לקיים את המצוות. ובמין להט דתי מיוחד החליט לחלל שבת בפרהסיא, כדי שיהיו חייבים להוציא אותו להורג, ועל ידי זה יראו כולם עד כמה חמור הדבר (מדרש הובא בתוס' ב\"ב קיט, ב). ויש אומרים שמקושש העצים היה צלפחד, וזכה שבנותיו חיבבו את הארץ וזכו לנחול אותה (שבת צו, ב).",
+    "עוד ביחס לחומרת חילול השבת אמרו בזוהר (ח\"ב קנא, א), שבשעה שיום השבת מתקדש, אש הגיהנם מסתלקת מן הרשעים, חוץ מאותם רשעים שלא שמרו שבת לעולם שנענשים גם בשבת. אמנם מי שחזר בתשובה, וקל וחומר מי שנענש על חטאו כדוגמת מקושש העצים, עוונו מחול והוא אינו נענש עליו בגיהנם."
+   ],
+   "fonte": {
+    "he": "Peninei Halakhah, Yeshivat Har Bracha",
+    "heLicenca": "CC-BY-NC",
+    "en": "Peninei Halakhah, English ed. Yeshivat Har Bracha",
+    "enLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "Introdução / A gravidade da transgressão de profanar o Shabat",
+    "Depois de aprendermos sobre a enorme elevação do Shabat, pode-se entender a gravidade especial da transgressão de profaná-lo, para a qual a Torá fixou a punição mais severa: se profanou de propósito, diante de testemunhas que o advertiram — morte por apedrejamento; e se de propósito, sem testemunhas — karet, como está dito (Shemot 31:14): 'E guardareis o Shabat, porque é santo para vós; quem o profanar certamente morrerá, pois todo aquele que fizer nele melachá, aquela alma será cortada do meio do seu povo.' Porém, na prática, quase não se executava ninguém, porque era muito raro alguém reunir todas as condições que obrigam a execução. Por isso disseram os Sábios (Mishná Makot 1:10) que um Sanhedrin que executa uma pessoa em sete anos é chamado de 'destruidor', e Rabi Elazar ben Azariá disse que mesmo se executou uma pessoa em setenta anos é chamado de destruidor.",
+    "Com tudo isso, é fato que um dos únicos dois casos mencionados na Torá em que se executou alguém está ligado à profanação pública do Shabat, como está dito (Bamidbar 15:32-36): 'E estavam os filhos de Israel no deserto, e encontraram um homem juntando lenha no dia de Shabat. E os que o encontraram juntando lenha o trouxeram a Moshé, a Aharon e a toda a congregação. E o puseram sob guarda, porque não estava explicado o que se faria com ele. E o Eterno disse a Moshé: o homem certamente morrerá; toda a congregação o apedrejará fora do acampamento. E toda a congregação o levou para fora do acampamento, apedrejaram-no e ele morreu, como o Eterno ordenara a Moshé.' Ao que parece, a Torá quis nos ensinar com este episódio quão grave é o dano que quem profana o Shabat em público causa aos valores da fé e da nação.",
+    "E ainda é difícil entender: como o homem que juntava lenha ousou profanar o Shabat em público? De fato, trouxe-se uma explicação nas palavras dos Sábios: depois do pecado dos espiões e do decreto de que a geração do deserto não entraria na Terra, havia quem pensasse que já não havia mais obrigação de cumprir os mandamentos da Torá, e o homem quis ensinar a todos que era preciso continuar a cumprir os mandamentos. E com um tipo especial de fervor religioso decidiu profanar o Shabat em público, para que fossem obrigados a executá-lo, e com isso todos veriam quão grave é a questão (Midrash citado nos Tossafot, Bava Batra 119b). E há quem diga que o homem que juntava lenha era Tselofchad, e mereceu que as suas filhas amassem a Terra e merecessem herdá-la (Shabat 96b).",
+    "Ainda sobre a gravidade da profanação do Shabat, disseram no Zohar (II 151a) que, na hora em que o dia de Shabat é santificado, o fogo do Guehinom se afasta dos maus, exceto aqueles maus que nunca guardaram o Shabat, que são punidos também no Shabat. Porém quem fez teshuvá — e com mais razão quem foi punido pelo seu pecado, como o homem que juntava lenha — tem o pecado perdoado e não é punido por ele no Guehinom."
+   ],
+   "explicacao": "O fim da introdução sobre o valor do Shabat: a sua profanação deliberada é das transgressões mais graves da Torá. Mas o Rav Melamed equilibra: na prática os tribunais quase nunca executavam ninguém, e a teshuvá apaga o pecado. O caso do 'mekoshesh' (quem juntou lenha) é lido pelos Sábios de modo surpreendente — talvez um ato de fervor para mostrar que os mandamentos continuavam valendo."
+  },
+  {
+   "id": "chumash",
+   "titulo": "Chumash",
+   "tituloHe": "חומש",
+   "subtitulo": "2ª aliyá de Shemot",
+   "ref": "Exodus 1:18-2:10",
+   "heRef": "שמות א׳:י״ח-ב׳:י׳",
+   "he": [
+    "וַיִּקְרָא מֶלֶךְ־מִצְרַיִם לַמְיַלְּדֹת וַיֹּאמֶר לָהֶן מַדּוּעַ עֲשִׂיתֶן הַדָּבָר הַזֶּה וַתְּחַיֶּיןָ אֶת־הַיְלָדִים׃",
+    "וַתֹּאמַרְןָ הַמְיַלְּדֹת אֶל־פַּרְעֹה כִּי לֹא כַנָּשִׁים הַמִּצְרִיֹּת הָעִבְרִיֹּת כִּי־חָיוֹת הֵנָּה בְּטֶרֶם תָּבוֹא אֲלֵהֶן הַמְיַלֶּדֶת וְיָלָדוּ׃",
+    "וַיֵּיטֶב אֱלֹהִים לַמְיַלְּדֹת וַיִּרֶב הָעָם וַיַּעַצְמוּ מְאֹד׃",
+    "וַיְהִי כִּי־יָרְאוּ הַמְיַלְּדֹת אֶת־הָאֱלֹהִים וַיַּעַשׂ לָהֶם בָּתִּים׃",
+    "וַיְצַו פַּרְעֹה לְכָל־עַמּוֹ לֵאמֹר כָּל־הַבֵּן הַיִּלּוֹד הַיְאֹרָה תַּשְׁלִיכֻהוּ וְכָל־הַבַּת תְּחַיּוּן׃",
+    "וַיֵּלֶךְ אִישׁ מִבֵּית לֵוִי וַיִּקַּח אֶת־בַּת־לֵוִי׃",
+    "וַתַּהַר הָאִשָּׁה וַתֵּלֶד בֵּן וַתֵּרֶא אֹתוֹ כִּי־טוֹב הוּא וַתִּצְפְּנֵהוּ שְׁלֹשָׁה יְרָחִים׃",
+    "וְלֹא־יָכְלָה עוֹד הַצְּפִינוֹ וַתִּקַּח־לוֹ תֵּבַת גֹּמֶא וַתַּחְמְרָה בַחֵמָר וּבַזָּפֶת וַתָּשֶׂם בָּהּ אֶת־הַיֶּלֶד וַתָּשֶׂם בַּסּוּף עַל־שְׂפַת הַיְאֹר׃",
+    "וַתֵּתַצַּב אֲחֹתוֹ מֵרָחֹק לְדֵעָה מַה־יֵּעָשֶׂה לוֹ׃",
+    "וַתֵּרֶד בַּת־פַּרְעֹה לִרְחֹץ עַל־הַיְאֹר וְנַעֲרֹתֶיהָ הֹלְכֹת עַל־יַד הַיְאֹר וַתֵּרֶא אֶת־הַתֵּבָה בְּתוֹךְ הַסּוּף וַתִּשְׁלַח אֶת־אֲמָתָהּ וַתִּקָּחֶהָ",
+    "וַתִּפְתַּח וַתִּרְאֵהוּ אֶת־הַיֶּלֶד וְהִנֵּה־נַעַר בֹּכֶה וַתַּחְמֹל עָלָיו וַתֹּאמֶר מִיַּלְדֵי הָעִבְרִים זֶה׃",
+    "וַתֹּאמֶר אֲחֹתוֹ אֶל־בַּת־פַּרְעֹה הַאֵלֵךְ וְקָרָאתִי לָךְ אִשָּׁה מֵינֶקֶת מִן הָעִבְרִיֹּת וְתֵינִק לָךְ אֶת־הַיָּלֶד׃",
+    "וַתֹּאמֶר־לָהּ בַּת־פַּרְעֹה לֵכִי וַתֵּלֶךְ הָעַלְמָה וַתִּקְרָא אֶת־אֵם הַיָּלֶד׃",
+    "וַתֹּאמֶר לָהּ בַּת־פַּרְעֹה הֵילִיכִי אֶת־הַיֶּלֶד הַזֶּה וְהֵינִקִהוּ לִי וַאֲנִי אֶתֵּן אֶת־שְׂכָרֵךְ וַתִּקַּח הָאִשָּׁה הַיֶּלֶד וַתְּנִיקֵהוּ׃",
+    "וַיִגְדַּל הַיֶּלֶד וַתְּבִאֵהוּ לְבַת־פַּרְעֹה וַיְהִי־לָהּ לְבֵן וַתִּקְרָא שְׁמוֹ מֹשֶׁה וַתֹּאמֶר כִּי מִן־הַמַּיִם מְשִׁיתִהוּ׃"
+   ],
+   "fonte": {
+    "he": "Tanach with Nikkud",
+    "heLicenca": "Public Domain",
+    "en": "The Contemporary Torah, Jewish Publication Society, 2006",
+    "enLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "E o rei do Egito chamou as parteiras e lhes disse: por que fizestes isto e deixastes viver os meninos?",
+    "E as parteiras disseram ao Faraó: porque as hebreias não são como as mulheres egípcias, pois são vigorosas; antes que a parteira chegue a elas, já deram à luz.",
+    "E Deus fez bem às parteiras; e o povo se multiplicou e se fortaleceu muito.",
+    "E aconteceu que, porque as parteiras temeram a Deus, Ele lhes fez casas.",
+    "E o Faraó ordenou a todo o seu povo, dizendo: todo filho que nascer, lançai-o ao rio; e toda filha, deixai viver.",
+    "E foi um homem da casa de Levi e tomou uma filha de Levi.",
+    "E a mulher concebeu e deu à luz um filho; e viu que ele era bom, e o escondeu três meses.",
+    "E não pôde mais escondê-lo; e tomou para ele um cesto de junco, revestiu-o de betume e de piche, pôs nele o menino e o pôs entre os juncos, à beira do rio.",
+    "E a irmã dele ficou de longe, para saber o que lhe aconteceria.",
+    "E a filha do Faraó desceu para se banhar no rio, e as suas servas andavam à beira do rio; e viu o cesto entre os juncos e mandou a sua serva, e o pegou.",
+    "E abriu e viu o menino, e eis um menino chorando; e teve compaixão dele e disse: este é dos filhos dos hebreus.",
+    "E a irmã dele disse à filha do Faraó: queres que eu vá chamar para ti uma ama das hebreias, para que te amamente o menino?",
+    "E a filha do Faraó lhe disse: vai. E a moça foi e chamou a mãe do menino.",
+    "E a filha do Faraó lhe disse: leva este menino e amamenta-o para mim, e eu te darei o teu salário. E a mulher tomou o menino e o amamentou.",
+    "E o menino cresceu, e ela o trouxe à filha do Faraó, e ele foi para ela como filho; e ela chamou o seu nome Moshé, e disse: porque das águas o tirei."
+   ],
+   "explicacao": "Segunda-feira: 2ª aliyá de Shemot. As parteiras enganam o Faraó, e ele decreta jogar os meninos no Nilo. Nasce Moshé, filho de Amram e Yochéved (que a Torá ainda nem nomeia), escondido no cesto e vigiado pela irmã, Miriam. A ironia: a filha do Faraó salva e cria o futuro redentor, e paga à própria mãe dele para amamentá-lo."
+  }
+ ]
+}

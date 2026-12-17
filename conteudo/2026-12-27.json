@@ -1,0 +1,149 @@
+{
+ "data": "2026-12-27",
+ "parasha": {
+  "en": "Shemot",
+  "he": "שמות"
+ },
+ "blocos": [
+  {
+   "id": "mishna",
+   "titulo": "Mishná",
+   "tituloHe": "משנה",
+   "avanco": {
+    "texto": "Meguilá · cap. 4 de 4",
+    "pct": 78.8
+   },
+   "ref": "Mishnah Megillah 4:2-3",
+   "heRef": "משנה מגילה ד׳:ב׳-ג׳",
+   "he": [
+    "בְּרָאשֵׁי חֳדָשִׁים וּבְחֻלּוֹ שֶׁל מוֹעֵד, קוֹרִין אַרְבָּעָה, אֵין פּוֹחֲתִין מֵהֶן וְאֵין מוֹסִיפִין עֲלֵיהֶן, וְאֵין מַפְטִירִין בַּנָּבִיא. הַפּוֹתֵחַ וְהַחוֹתֵם בַּתּוֹרָה, מְבָרֵךְ לְפָנֶיהָ וּלְאַחֲרֶיהָ. זֶה הַכְּלָל, כָּל שֶׁיֵּשׁ בּוֹ מוּסָף וְאֵינוֹ יוֹם טוֹב, קוֹרִין אַרְבָּעָה. בְּיוֹם טוֹב, חֲמִשָּׁה. בְּיוֹם הַכִּפּוּרִים, שִׁשָּׁה. בְּשַׁבָּת, שִׁבְעָה. אֵין פּוֹחֲתִין מֵהֶן, אֲבָל מוֹסִיפִין עֲלֵיהֶן, וּמַפְטִירִין בַּנָּבִיא. הַפּוֹתֵחַ וְהַחוֹתֵם בַּתּוֹרָה, מְבָרֵךְ לְפָנֶיהָ וּלְאַחֲרֶיהָ:",
+    "אֵין פּוֹרְסִין אֶת שְׁמַע, וְאֵין עוֹבְרִין לִפְנֵי הַתֵּבָה, וְאֵין נוֹשְׂאִין אֶת כַּפֵּיהֶם, וְאֵין קוֹרִין בַּתּוֹרָה, וְאֵין מַפְטִירִין בַּנָּבִיא, וְאֵין עוֹשִׂין מַעֲמָד וּמוֹשָׁב, וְאֵין אוֹמְרִים בִּרְכַּת אֲבֵלִים וְתַנְחוּמֵי אֲבֵלִים וּבִרְכַּת חֲתָנִים, וְאֵין מְזַמְּנִין בַּשֵּׁם, פָּחוֹת מֵעֲשָׂרָה. וּבַקַּרְקָעוֹת, תִּשְׁעָה וְכֹהֵן. וְאָדָם, כַּיּוֹצֵא בָּהֶן:"
+   ],
+   "fonte": {
+    "he": "Torat Emet 357",
+    "heLicenca": "CC-BY-NC",
+    "en": "Mishnah Yomit by Dr. Joshua Kulp",
+    "enLicenca": "CC-BY"
+   },
+   "pt": [
+    "Em Rosh Chodesh e em Chol HaMoed leem quatro [pessoas] — nem menos nem mais —, e não se lê haftará do Profeta. Quem abre e quem fecha a leitura da Torá diz a bênção antes e depois. Esta é a regra: todo dia que tem Mussaf e não é Yom Tov, leem quatro. Em Yom Tov, cinco. Em Yom Kipur, seis. No Shabat, sete; não se diminui, mas pode-se acrescentar, e lê-se a haftará do Profeta. Quem abre e quem fecha a leitura da Torá diz a bênção antes e depois.",
+    "Não se faz o 'porés' do Shemá, não se passa diante da arca [para conduzir a reza], [os cohanim] não erguem as mãos [para a bênção], não se lê na Torá, não se lê a haftará do Profeta, não se fazem as paradas [do cortejo fúnebre], não se diz a bênção dos enlutados, nem o consolo dos enlutados, nem a bênção dos noivos, e não se faz o zimun com o Nome [de Deus] — com menos de dez. E [na avaliação] de terras [consagradas], nove e um cohen; e [na avaliação de] uma pessoa, da mesma forma."
+   ],
+   "explicacao": "A mishná fecha a 'escada' das leituras: quanto mais santo o dia, mais pessoas sobem à Torá — 3 nos dias comuns, 4 em Rosh Chodesh, 5 em Yom Tov, 6 em Yom Kipur e 7 no Shabat. A segunda mishná é a fonte de tudo o que precisa de minyan (dez homens): o Kadish e a Kedushá na repetição da Amidá, a bênção dos cohanim, a leitura da Torá, as bênçãos do casamento e o zimun com o Nome de Deus."
+  },
+  {
+   "id": "guemara",
+   "titulo": "Guemará",
+   "tituloHe": "גמרא",
+   "avanco": {
+    "texto": "Berachot · daf 3 amud b de 64",
+    "pct": 3.2
+   },
+   "ref": "Berakhot 3b:29-32",
+   "heRef": "ברכות ג׳ ב:כ״ט-ל״ב",
+   "he": [
+    "דָּוִד, סִימָנָא הֲוָה לֵיהּ, דְּאָמַר רַב אַחָא בַּר בִּיזְנָא, אָמַר רַבִּי שִׁמְעוֹן חֲסִידָא: כִּנּוֹר הָיָה תָּלוּי לְמַעְלָה מִמִּטָּתוֹ שֶׁל דָּוִד, וְכֵיוָן שֶׁהִגִּיעַ חֲצוֹת לַיְלָה, בָּא רוּחַ צְפוֹנִית וְנוֹשֶׁבֶת בּוֹ וּמְנַגֵּן מֵאֵלָיו, מִיָּד הָיָה עוֹמֵד וְעוֹסֵק בַּתּוֹרָה עַד שֶׁעָלָה עַמּוּד הַשַּׁחַר. כֵּיוָן שֶׁעָלָה עַמּוּד הַשַּׁחַר נִכְנְסוּ חַכְמֵי יִשְׂרָאֵל אֶצְלוֹ. אָמְרוּ לוֹ: אֲדוֹנֵינוּ הַמֶּלֶךְ, עַמְּךָ יִשְׂרָאֵל צְרִיכִין פַּרְנָסָה. אָמַר לָהֶם: לְכוּ וְהִתְפַּרְנְסוּ זֶה מִזֶּה. אָמְרוּ לוֹ: אֵין הַקּוֹמֶץ מַשְׂבִּיעַ אֶת הָאֲרִי, וְאֵין הַבּוֹר מִתְמַלֵּא מֵחוּלְיָתוֹ. אָמַר לָהֶם: לְכוּ וּפִשְׁטוּ יְדֵיכֶם בִּגְדוּד.",
+    "מִיָּד יוֹעֲצִים בַּאֲחִיתוֹפֶל, וְנִמְלָכִין בְּסַנְהֶדְרִין, וְשׁוֹאֲלִין בְּאוּרִים וְתוּמִּים.",
+    "אָמַר רַב יוֹסֵף: מַאי קְרָא? דִּכְתִיב ״וְאַחֲרֵי אֲחִיתֹפֶל בְּנָיָהוּ בֶּן יְהוֹיָדָע וְאֶבְיָתָר וְשַׂר צָבָא לַמֶּלֶךְ יוֹאָב״.",
+    "אֲחִיתוֹפֶל — זֶה יוֹעֵץ, וְכֵן הוּא אוֹמֵר: ״וַעֲצַת אֲחִיתֹפֶל אֲשֶׁר יָעַץ בַּיָּמִים הָהֵם כַּאֲשֶׁר יִשְׁאַל אִישׁ בִּדְבַר הָאֱלֹהִים״."
+   ],
+   "fonte": {
+    "he": "William Davidson Edition - Vocalized Aramaic",
+    "heLicenca": "CC-BY-NC",
+    "en": "William Davidson Edition - English",
+    "enLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "David tinha um sinal. Pois disse Rav Achá bar Bizná em nome de Rabi Shimon Chassidá: uma harpa estava pendurada acima da cama de David; quando chegava a meia-noite, vinha o vento do norte, soprava nela e ela tocava sozinha. Ele logo se levantava e se ocupava da Torá até subir a alvorada. Quando subia a alvorada, os sábios de Israel entravam até ele e lhe diziam: nosso senhor, o rei, o teu povo Israel precisa de sustento. Ele lhes dizia: ide e sustentai-vos uns aos outros. Diziam-lhe: um punhado não sacia o leão, e um poço não se enche com [a água que cai na] sua boca. Ele lhes dizia: ide e estendei as vossas mãos com a tropa.",
+    "Logo se aconselhavam com Achitofel, consultavam o Sanhedrin e perguntavam aos Urim e Tumim.",
+    "Disse Rav Yossef: qual é o versículo? Está escrito: 'E depois de Achitofel, Benayáhu ben Yehoyadá e Evyatar, e o chefe do exército do rei, Yoav' (Divrê HaYamim I 27:34).",
+    "Achitofel — é o conselheiro, e assim diz [o versículo]: 'E o conselho de Achitofel, que aconselhava naqueles dias, era como quem pergunta à palavra de Deus' (Shmuel II 16:23)."
+   ],
+   "explicacao": "Na sexta ficou a pergunta: como David sabia a hora exata da meia-noite? A resposta é a famosa harpa (kinor) pendurada sobre a cama, que tocava sozinha com o vento do norte à meia-noite. Daí vem o costume do Tikun Chatsot, levantar à meia-noite para estudar e lamentar o Templo. A história continua com o rei e os sábios discutindo a economia do país, e a ordem de consulta antes de uma guerra: conselheiro, Sanhedrin e Urim e Tumim."
+  },
+  {
+   "id": "halacha",
+   "titulo": "Halachá",
+   "tituloHe": "הלכה",
+   "subtitulo": "Peninei Halachá",
+   "avanco": {
+    "texto": "Peninei Halachá · Shabat · cap. 1 de 30",
+    "pct": 3.5
+   },
+   "ref": "Peninei Halakhah, Shabbat 1:13",
+   "heRef": "פניני הלכה, שבת א׳:י״ג",
+   "he": [
+    "פתיחה / הגאולה תלויה בשמירת שבת",
+    "למדנו בספר ישעיהו שהגאולה תלויה בעשיית משפט וצדקה ושמירת שבת, שנאמר (ישעיהו נו, א-ח): \"כֹּה אָמַר ה' שִׁמְרוּ מִשְׁפָּט וַעֲשׂוּ צְדָקָה כִּי קְרוֹבָה יְשׁוּעָתִי לָבוֹא וְצִדְקָתִי לְהִגָּלוֹת. אַשְׁרֵי אֱנוֹשׁ יַעֲשֶׂה זֹּאת וּבֶן אָדָם יַחֲזִיק בָּהּ שֹׁמֵר שַׁבָּת מֵחַלְּלוֹ (שלא לחללו) וְשֹׁמֵר יָדוֹ מֵעֲשׂוֹת כָּל רָע. וְאַל יֹאמַר בֶּן הַנֵּכָר הַנִּלְוָה אֶל ה' לֵאמֹר: הַבְדֵּל יַבְדִּילַנִי ה' מֵעַל עַמּוֹ (שלא אזכה בכל הטובה השמורה לישראל בעת גאולתם), וְאַל יֹאמַר הַסָּרִיס הֵן אֲנִי עֵץ יָבֵשׁ (שאין לי בנים ואין לי עתיד). כִּי כֹה אָמַר ה' לַסָּרִיסִים אֲשֶׁר יִשְׁמְרוּ אֶת שַׁבְּתוֹתַי וּבָחֲרוּ בַּאֲשֶׁר חָפָצְתִּי וּמַחֲזִיקִים בִּבְרִיתִי. וְנָתַתִּי לָהֶם בְּבֵיתִי וּבְחוֹמֹתַי יָד וָשֵׁם טוֹב מִבָּנִים וּמִבָּנוֹת, שֵׁם עוֹלָם אֶתֶּן לוֹ אֲשֶׁר לֹא יִכָּרֵת. וּבְנֵי הַנֵּכָר הַנִּלְוִים עַל ה' לְשָׁרְתוֹ וּלְאַהֲבָה אֶת שֵׁם ה' לִהְיוֹת לוֹ לַעֲבָדִים, כָּל שֹׁמֵר שַׁבָּת מֵחַלְּלוֹ וּמַחֲזִיקִים בִּבְרִיתִי (על ידי שמירת השבת יזכו להיות כישראלים גמורים). וַהֲבִיאוֹתִים אֶל הַר קָדְשִׁי וְשִׂמַּחְתִּים בְּבֵית תְּפִלָּתִי עוֹלֹתֵיהֶם וְזִבְחֵיהֶם לְרָצוֹן עַל מִזְבְּחִי, כִּי בֵיתִי בֵּית תְּפִלָּה יִקָּרֵא לְכָל הָעַמִּים. נְאֻם אֲ-דֹנָי אֱלוֹהִים מְקַבֵּץ נִדְחֵי יִשְׂרָאֵל, עוֹד אֲקַבֵּץ עָלָיו לְנִקְבָּצָיו\". למדו מזה חכמים (שבת קיח, ב): \"אלמלי משמרין ישראל שתי שבתות כהלכתן – מיד נגאלים, שנאמר (ישעיהו נו, ד): כֹה אָמַר ה' לַסָּרִיסִים אֲשֶׁר יִשְׁמְרוּ אֶת שַׁבְּתוֹתַי, וכתיב בתריה (וכתוב אחריו): וַהֲבִיאוֹתִים אֶל הַר קָדְשִׁי וגו'\".",
+    "לכאורה יש לשאול, למה אמרו חכמים שאם ישמרו שתי שבתות מיד נגאלים, והלא הנביא הזכיר שהגאולה תלויה גם במשפט וצדקה. ויש לומר, שאם ישמרו שתי שבתות כהלכה מובטח שגם ישמרו משפט וצדקה, כי על ידי שמירת שבת משתחררים מהשעבוד לתאוות הרכוש והממון ומתעלים באמונה, ומתוך כך רוצים לעשות משפט וצדקה בששת ימי המעשה. וכן אמרו (ויק\"ר ג, א): \"אין ישראל נגאלים אלא בזכות שבת, שנאמר (ישעיהו ל, טו): בְּשׁוּבָה וָנַחַת תִּוָּשֵׁעוּן\". ובאמת, גם מתוך שמירת משפט וצדקה יכולים להגיע לגאולה, מפני שעל ידי משפט וצדקה משתחררים מכבלי החומר והתאוות, ומתקנים את ששת ימי המעשה, ומתוך כך יכולים לשמור שבת כראוי ולהתעלות באמונה ודבקות ולזכות בגאולה (עי' ב\"ב י, א; דב\"ר ה, ז).",
+    "עוד אמרו חכמים שעל ידי שמירת שבת זוכים להתיישב בארץ ישראל, וכפי שאמר הקב\"ה לאברהם אבינו (ברא\"ר מו, ט): \"אם מקבלים בניך את השבת – הם נכנסין לארץ, ואם לאו – אינם נכנסין\". והכניסה לארץ היא תחילת הגאולה."
+   ],
+   "fonte": {
+    "he": "Peninei Halakhah, Yeshivat Har Bracha",
+    "heLicenca": "CC-BY-NC",
+    "en": "Peninei Halakhah, English ed. Yeshivat Har Bracha",
+    "enLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "Introdução / A redenção depende da guarda do Shabat",
+    "Aprendemos no livro de Yeshayá que a redenção depende de fazer justiça e caridade e de guardar o Shabat, como está dito (Yeshayá 56:1-8): 'Assim diz o Eterno: guardai o direito e fazei justiça, porque a Minha salvação está próxima de vir e a Minha justiça de se revelar. Feliz o homem que faz isto, e o filho do homem que se apega a isto: que guarda o Shabat para não profaná-lo e guarda a sua mão de fazer todo mal. E não diga o estrangeiro que se juntou ao Eterno: certamente o Eterno me separará do Seu povo (que eu não receba todo o bem guardado para Israel na sua redenção); e não diga o eunuco: eis que sou uma árvore seca (que não tenho filhos nem futuro). Pois assim diz o Eterno aos eunucos que guardam os Meus shabatot, escolhem o que Eu quero e se apegam à Minha aliança: darei a eles, na Minha casa e dentro dos Meus muros, um lugar e um nome melhor que filhos e filhas; um nome eterno lhe darei, que não será cortado. E os estrangeiros que se juntam ao Eterno para servi-Lo e para amar o nome do Eterno, para serem Seus servos — todo o que guarda o Shabat para não profaná-lo e se apega à Minha aliança (por meio da guarda do Shabat merecerão ser como israelitas completos): Eu os trarei ao Meu monte santo e os alegrarei na Minha casa de oração; os seus holocaustos e sacrifícios serão aceitos no Meu altar, pois a Minha casa será chamada casa de oração para todos os povos. Diz o Senhor Deus, que ajunta os dispersos de Israel: ainda ajuntarei a ele outros, além dos já ajuntados.' Disso aprenderam os Sábios (Shabat 118b): 'Se Israel guardasse dois Shabatot como manda a halachá, seria redimido imediatamente, como está dito (Yeshayá 56:4): assim diz o Eterno aos eunucos que guardam os Meus shabatot, e está escrito logo depois: Eu os trarei ao Meu monte santo.'",
+    "Aparentemente é preciso perguntar: por que os Sábios disseram que, se guardarem dois Shabatot, serão redimidos imediatamente, se o profeta mencionou que a redenção depende também do direito e da justiça? E pode-se dizer que, se guardarem dois Shabatot como manda a halachá, é garantido que também guardarão o direito e a justiça, pois pela guarda do Shabat se libertam da escravidão ao desejo de bens e dinheiro e se elevam na fé, e assim querem praticar o direito e a justiça nos seis dias da semana. E assim disseram (Vayikrá Rabá 3:1): 'Israel só será redimido pelo mérito do Shabat, como está dito (Yeshayá 30:15): no retorno e no descanso sereis salvos.' E na verdade, também pela prática do direito e da justiça se pode chegar à redenção, porque pelo direito e pela justiça se libertam das correntes da matéria e dos desejos, e consertam os seis dias da semana, e assim podem guardar o Shabat como se deve, elevar-se na fé e no apego [a Deus] e merecer a redenção (cf. Bava Batra 10a; Devarim Rabá 5:7).",
+    "Disseram ainda os Sábios que pela guarda do Shabat se merece habitar na Terra de Israel, como o Santo, bendito seja, disse a Avraham, nosso pai (Bereshit Rabá 46:9): 'Se os teus filhos aceitarem o Shabat, entrarão na Terra; e se não, não entrarão.' E a entrada na Terra é o começo da redenção."
+   ],
+   "explicacao": "Na sexta vimos que a profanação do Shabat levou à destruição; hoje o lado positivo: a guarda do Shabat traz a redenção. A famosa frase 'se Israel guardasse dois Shabatot, seria redimido' não ignora a justiça social — o Shabat liberta da escravidão ao dinheiro, e quem está livre disso pratica a justiça na semana. E o Shabat também é a condição para viver na Terra de Israel."
+  },
+  {
+   "id": "chumash",
+   "titulo": "Chumash",
+   "tituloHe": "חומש",
+   "subtitulo": "1ª aliyá de Shemot",
+   "ref": "Exodus 1:1-17",
+   "heRef": "שמות א׳:א׳-י״ז",
+   "he": [
+    "וְאֵלֶּה שְׁמוֹת בְּנֵי יִשְׂרָאֵל הַבָּאִים מִצְרָיְמָה אֵת יַעֲקֹב אִישׁ וּבֵיתוֹ בָּאוּ׃",
+    "רְאוּבֵן שִׁמְעוֹן לֵוִי וִיהוּדָה׃",
+    "יִשָּׂשכָר זְבוּלֻן וּבְנְיָמִן׃",
+    "דָּן וְנַפְתָּלִי גָּד וְאָשֵׁר׃",
+    "וַיְהִי כָּל־נֶפֶשׁ יֹצְאֵי יֶרֶךְ־יַעֲקֹב שִׁבְעִים נָפֶשׁ וְיוֹסֵף הָיָה בְמִצְרָיִם׃",
+    "וַיָּמָת יוֹסֵף וְכָל־אֶחָיו וְכֹל הַדּוֹר הַהוּא׃",
+    "וּבְנֵי יִשְׂרָאֵל פָּרוּ וַיִּשְׁרְצוּ וַיִּרְבּוּ וַיַּעַצְמוּ בִּמְאֹד מְאֹד וַתִּמָּלֵא הָאָרֶץ אֹתָם׃",
+    "וַיָּקָם מֶלֶךְ־חָדָשׁ עַל־מִצְרָיִם אֲשֶׁר לֹא־יָדַע אֶת־יוֹסֵף׃",
+    "וַיֹּאמֶר אֶל־עַמּוֹ הִנֵּה עַם בְּנֵי יִשְׂרָאֵל רַב וְעָצוּם מִמֶּנּוּ׃",
+    "הָבָה נִתְחַכְּמָה לוֹ פֶּן־יִרְבֶּה וְהָיָה כִּי־תִקְרֶאנָה מִלְחָמָה וְנוֹסַף גַּם־הוּא עַל־שֹׂנְאֵינוּ וְנִלְחַם־בָּנוּ וְעָלָה מִן־הָאָרֶץ׃",
+    "וַיָּשִׂימוּ עָלָיו שָׂרֵי מִסִּים לְמַעַן עַנֹּתוֹ בְּסִבְלֹתָם וַיִּבֶן עָרֵי מִסְכְּנוֹת לְפַרְעֹה אֶת־פִּתֹם וְאֶת־רַעַמְסֵס׃",
+    "וְכַאֲשֶׁר יְעַנּוּ אֹתוֹ כֵּן יִרְבֶּה וְכֵן יִפְרֹץ וַיָּקֻצוּ מִפְּנֵי בְּנֵי יִשְׂרָאֵל׃",
+    "וַיַּעֲבִדוּ מִצְרַיִם אֶת־בְּנֵי יִשְׂרָאֵל בְּפָרֶךְ׃",
+    "וַיְמָרְרוּ אֶת־חַיֵּיהֶם בַּעֲבֹדָה קָשָׁה בְּחֹמֶר וּבִלְבֵנִים וּבְכָל־עֲבֹדָה בַּשָּׂדֶה אֵת כָּל־עֲבֹדָתָם אֲשֶׁר־עָבְדוּ בָהֶם בְּפָרֶךְ׃",
+    "וַיֹּאמֶר מֶלֶךְ מִצְרַיִם לַמְיַלְּדֹת הָעִבְרִיֹּת אֲשֶׁר שֵׁם הָאַחַת שִׁפְרָה וְשֵׁם הַשֵּׁנִית פּוּעָה׃",
+    "וַיֹּאמֶר בְּיַלֶּדְכֶן אֶת־הָעִבְרִיּוֹת וּרְאִיתֶן עַל־הָאָבְנָיִם אִם־בֵּן הוּא וַהֲמִתֶּן אֹתוֹ וְאִם־בַּת הִיא וָחָיָה׃",
+    "וַתִּירֶאןָ הַמְיַלְּדֹת אֶת־הָאֱלֹהִים וְלֹא עָשׂוּ כַּאֲשֶׁר דִּבֶּר אֲלֵיהֶן מֶלֶךְ מִצְרָיִם וַתְּחַיֶּיןָ אֶת־הַיְלָדִים׃"
+   ],
+   "fonte": {
+    "he": "Tanach with Nikkud",
+    "heLicenca": "Public Domain",
+    "en": "The Contemporary Torah, Jewish Publication Society, 2006",
+    "enLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "E estes são os nomes dos filhos de Israel que vieram ao Egito; com Yaakov vieram, cada um com a sua casa:",
+    "Reuven, Shimon, Levi e Yehudá;",
+    "Yissachar, Zevulun e Biniamin;",
+    "Dan e Naftali, Gad e Asher.",
+    "E todas as almas que saíram da coxa de Yaakov eram setenta almas; e Yossef já estava no Egito.",
+    "E morreu Yossef, e todos os seus irmãos, e toda aquela geração.",
+    "E os filhos de Israel frutificaram, pulularam, multiplicaram-se e se fortaleceram muitíssimo, e a terra se encheu deles.",
+    "E levantou-se um novo rei sobre o Egito, que não conhecera Yossef.",
+    "E disse ao seu povo: eis que o povo dos filhos de Israel é mais numeroso e mais forte do que nós.",
+    "Vamos agir com esperteza contra ele, para que não se multiplique; e, se acontecer uma guerra, também ele se juntará aos nossos inimigos, lutará contra nós e subirá da terra.",
+    "E puseram sobre ele chefes de trabalhos forçados, para oprimi-lo com as suas cargas; e construiu cidades-armazém para o Faraó: Pitom e Ramsés.",
+    "Mas quanto mais o oprimiam, mais ele se multiplicava e mais se espalhava; e [os egípcios] se aborreceram dos filhos de Israel.",
+    "E o Egito fez os filhos de Israel trabalharem com dureza.",
+    "E amarguraram as suas vidas com trabalho duro, com barro e com tijolos, e com todo trabalho no campo — todo o trabalho que os faziam trabalhar com dureza.",
+    "E o rei do Egito falou às parteiras hebreias, das quais o nome de uma era Shifrá e o nome da outra, Puá,",
+    "e disse: quando fizerdes o parto das hebreias e olhardes sobre o assento [de parto]: se for menino, matai-o; e se for menina, que viva.",
+    "Mas as parteiras temeram a Deus e não fizeram como lhes falara o rei do Egito, e deixaram viver os meninos."
+   ],
+   "explicacao": "Domingo: começa o livro de Shemot, 1ª aliyá. A família de setenta almas vira um povo — e um 'novo rei, que não conhecera Yossef', transforma a gratidão em medo e o medo em escravidão. As heroínas da aliyá são as parteiras Shifrá e Puá, que 'temeram a Deus' e desafiaram o Faraó: o primeiro ato de resistência moral da história do povo."
+  }
+ ]
+}
