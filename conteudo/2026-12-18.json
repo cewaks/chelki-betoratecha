@@ -67,7 +67,17 @@
     "O que pensa Rabi Eliézer? Se pensa que a noite tem três vigílias, que diga 'até quatro horas'; e se pensa que a noite tem quatro vigílias, que diga 'até três horas'!",
     "Na verdade, ele pensa que a noite tem três vigílias, e nos ensina isto: que há vigílias no céu e há vigílias na terra. Pois foi ensinado [numa baraita]: Rabi Eliézer diz: a noite tem três vigílias, e em cada vigília o Santo, bendito seja, está sentado e ruge como um leão, como está dito: 'O Eterno ruge do alto, e da Sua santa morada faz ouvir a Sua voz; ruge com força sobre a Sua morada' (Yirmeyáhu 25:30)."
    ],
-   "explicacao": "Resposta à pergunta de ontem: Rabi Meir segue Rabi Yossé, para quem o crepúsculo dura um piscar de olhos, então a imersão dos cohanim já está praticamente na noite. A Guemará resolve as contradições internas e passa à segunda parte da mishná: por que Rabi Eliézer fala em 'vigílias' em vez de horas? Porque as vigílias da noite correspondem a vigílias no céu, nas quais Deus 'ruge' pela destruição do Templo — e a discussão continua com os sinais que marcam cada vigília."
+   "explicacao": "Resposta à pergunta de ontem: Rabi Meir segue Rabi Yossé, para quem o crepúsculo dura um piscar de olhos, então a imersão dos cohanim já está praticamente na noite. A Guemará resolve as contradições internas e passa à segunda parte da mishná: por que Rabi Eliézer fala em 'vigílias' em vez de horas? Porque as vigílias da noite correspondem a vigílias no céu, nas quais Deus 'ruge' pela destruição do Templo — e a discussão continua com os sinais que marcam cada vigília.",
+   "ptExp": [
+    "A objeção de Rabi Yehudá parece correta: como Rabi Meir responde? A resposta depende de uma discussão básica sobre o 'bein hashemashot', o crepúsculo depois do pôr do sol, que não é nem dia nem noite. Para Rabi Yehudá ele dura bastante tempo depois do pôr do sol; para Rabi Yossé é brevíssimo e acontece logo antes da saída das estrelas, que marca o começo da noite.",
+    "Rabi Meir responde: 'Você acha que eu falo do crepúsculo segundo a sua opinião? Eu falo do crepúsculo de Rabi Yossé.' Para Rabi Yossé o crepúsculo é um piscar de olhos — a noite entra e o dia sai num instante. Assim, os cohanim fazem a imersão nos momentos logo antes da saída das estrelas, que já contam como noite.",
+    "Há uma contradição nas opiniões atribuídas a Rabi Meir: numa baraita ele diz 'quando os cohanim fazem a imersão', e na Tosefta 'quando as pessoas sentam para comer na véspera de Shabat'. Resposta: são dois alunos de Rabi Meir, que transmitiram a opinião do mestre de formas diferentes.",
+    "O mesmo problema com Rabi Eliézer: na Mishná ele parece dizer que o Shemá começa na saída das estrelas ('quando os cohanim entram para comer terumá'), e na baraita, ao pôr do sol ('quando o dia se santifica na véspera de Shabat').",
+    "Duas respostas possíveis: ou são dois alunos com versões diferentes da opinião de Rabi Eliézer; ou a primeira parte da Mishná (o começo do horário) não é de Rabi Eliézer — só a segunda parte, 'até o fim da primeira vigília', é dele.",
+    "Rabi Eliézer diz que o Shemá da noite vale 'até o fim da primeira vigília'. As vigílias aparecem na Bíblia como partes da noite, mas é preciso saber: a noite se divide em três ou em quatro vigílias? E por que ele usou uma medida tão pouco precisa, em vez de uma hora definida?",
+    "Se ele pensa que a noite tem três vigílias, que dissesse claramente 'até a quarta hora' (12 horas ÷ 3). Se pensa que tem quatro, que dissesse 'até a terceira hora'.",
+    "Resposta: ele pensa que são três vigílias, e falou em 'vigílias' para ensinar algo a mais: há vigílias no céu como há vigílias na terra. Numa baraita, Rabi Eliézer diz que a cada vigília o Santo, bendito seja, 'se senta e ruge como um leão' pela destruição do Templo, como está em Yirmiyáhu 25:30: 'O Eterno ruge (yishag) do alto… ruge, ruge (shaog yishag) sobre a Sua morada' — três vezes a palavra 'rugir', uma para cada vigília."
+   ]
   },
   {
    "id": "halacha",
@@ -106,9 +116,9 @@
    "id": "chumash",
    "titulo": "Chumash",
    "tituloHe": "חומש",
-   "subtitulo": "6ª aliyá de Vayigash",
-   "ref": "Genesis 46:28-47:10",
-   "heRef": "בראשית מ״ו:כ״ח-מ״ז:י׳",
+   "subtitulo": "6ª e 7ª aliyá de Vayigash",
+   "ref": "Genesis 46:28-47:27",
+   "heRef": "בראשית מ״ו:כ״ח-מ״ז:כ״ז",
    "he": [
     "וְאֶת־יְהוּדָה שָׁלַח לְפָנָיו אֶל־יוֹסֵף לְהוֹרֹת לְפָנָיו גֹּשְׁנָה וַיָּבֹאוּ אַרְצָה גֹּשֶׁן׃",
     "וַיֶּאְסֹר יוֹסֵף מֶרְכַּבְתּוֹ וַיַּעַל לִקְרַאת־יִשְׂרָאֵל אָבִיו גֹּשְׁנָה וַיֵּרָא אֵלָיו וַיִּפֹּל עַל־צַוָּארָיו וַיֵּבְךְּ עַל־צַוָּארָיו עוֹד׃",
@@ -126,7 +136,24 @@
     "וַיָּבֵא יוֹסֵף אֶת־יַעֲקֹב אָבִיו וַיַּעֲמִדֵהוּ לִפְנֵי פַרְעֹה וַיְבָרֶךְ יַעֲקֹב אֶת־פַּרְעֹה׃",
     "וַיֹּאמֶר פַּרְעֹה אֶל־יַעֲקֹב כַּמָּה יְמֵי שְׁנֵי חַיֶּיךָ׃",
     "וַיֹּאמֶר יַעֲקֹב אֶל־פַּרְעֹה יְמֵי שְׁנֵי מְגוּרַי שְׁלֹשִׁים וּמְאַת שָׁנָה מְעַט וְרָעִים הָיוּ יְמֵי שְׁנֵי חַיַּי וְלֹא הִשִּׂיגוּ אֶת־יְמֵי שְׁנֵי חַיֵּי אֲבֹתַי בִּימֵי מְגוּרֵיהֶם׃",
-    "וַיְבָרֶךְ יַעֲקֹב אֶת־פַּרְעֹה וַיֵּצֵא מִלִּפְנֵי פַרְעֹה׃"
+    "וַיְבָרֶךְ יַעֲקֹב אֶת־פַּרְעֹה וַיֵּצֵא מִלִּפְנֵי פַרְעֹה׃",
+    "וַיּוֹשֵׁב יוֹסֵף אֶת־אָבִיו וְאֶת־אֶחָיו וַיִּתֵּן לָהֶם אֲחֻזָּה בְּאֶרֶץ מִצְרַיִם בְּמֵיטַב הָאָרֶץ בְּאֶרֶץ רַעְמְסֵס כַּאֲשֶׁר צִוָּה פַרְעֹה׃",
+    "וַיְכַלְכֵּל יוֹסֵף אֶת־אָבִיו וְאֶת־אֶחָיו וְאֵת כָּל־בֵּית אָבִיו לֶחֶם לְפִי הַטָּף׃",
+    "וְלֶחֶם אֵין בְּכָל־הָאָרֶץ כִּי־כָבֵד הָרָעָב מְאֹד וַתֵּלַהּ אֶרֶץ מִצְרַיִם וְאֶרֶץ כְּנַעַן מִפְּנֵי הָרָעָב׃",
+    "וַיְלַקֵּט יוֹסֵף אֶת־כָּל־הַכֶּסֶף הַנִּמְצָא בְאֶרֶץ־מִצְרַיִם וּבְאֶרֶץ כְּנַעַן בַּשֶּׁבֶר אֲשֶׁר־הֵם שֹׁבְרִים וַיָּבֵא יוֹסֵף אֶת־הַכֶּסֶף בֵּיתָה פַרְעֹה׃",
+    "וַיִּתֹּם הַכֶּסֶף מֵאֶרֶץ מִצְרַיִם וּמֵאֶרֶץ כְּנַעַן וַיָּבֹאוּ כָל־מִצְרַיִם אֶל־יוֹסֵף לֵאמֹר הָבָה־לָּנוּ לֶחֶם וְלָמָּה נָמוּת נֶגְדֶּךָ כִּי אָפֵס כָּסֶף׃",
+    "וַיֹּאמֶר יוֹסֵף הָבוּ מִקְנֵיכֶם וְאֶתְּנָה לָכֶם בְּמִקְנֵיכֶם אִם־אָפֵס כָּסֶף׃",
+    "וַיָּבִיאוּ אֶת־מִקְנֵיהֶם אֶל־יוֹסֵף וַיִּתֵּן לָהֶם יוֹסֵף לֶחֶם בַּסּוּסִים וּבְמִקְנֵה הַצֹּאן וּבְמִקְנֵה הַבָּקָר וּבַחֲמֹרִים וַיְנַהֲלֵם בַּלֶּחֶם בְּכָל־מִקְנֵהֶם בַּשָּׁנָה הַהִוא׃",
+    "וַתִּתֹּם הַשָּׁנָה הַהִוא וַיָּבֹאוּ אֵלָיו בַּשָּׁנָה הַשֵּׁנִית וַיֹּאמְרוּ לוֹ לֹא־נְכַחֵד מֵאֲדֹנִי כִּי אִם־תַּם הַכֶּסֶף וּמִקְנֵה הַבְּהֵמָה אֶל־אֲדֹנִי לֹא נִשְׁאַר לִפְנֵי אֲדֹנִי בִּלְתִּי אִם־גְּוִיָּתֵנוּ וְאַדְמָתֵנוּ׃",
+    "לָמָּה נָמוּת לְעֵינֶיךָ גַּם־אֲנַחְנוּ גַּם אַדְמָתֵנוּ קְנֵה־אֹתָנוּ וְאֶת־אַדְמָתֵנוּ בַּלָּחֶם וְנִהְיֶה אֲנַחְנוּ וְאַדְמָתֵנוּ עֲבָדִים לְפַרְעֹה וְתֶן־זֶרַע וְנִחְיֶה וְלֹא נָמוּת וְהָאֲדָמָה לֹא תֵשָׁם׃",
+    "וַיִּקֶן יוֹסֵף אֶת־כָּל־אַדְמַת מִצְרַיִם לְפַרְעֹה כִּי־מָכְרוּ מִצְרַיִם אִישׁ שָׂדֵהוּ כִּי־חָזַק עֲלֵהֶם הָרָעָב וַתְּהִי הָאָרֶץ לְפַרְעֹה׃",
+    "וְאֶת־הָעָם הֶעֱבִיר אֹתוֹ לֶעָרִים מִקְצֵה גְבוּל־מִצְרַיִם וְעַד־קָצֵהוּ׃",
+    "רַק אַדְמַת הַכֹּהֲנִים לֹא קָנָה כִּי חֹק לַכֹּהֲנִים מֵאֵת פַּרְעֹה וְאָכְלוּ אֶת־חֻקָּם אֲשֶׁר נָתַן לָהֶם פַּרְעֹה עַל־כֵּן לֹא מָכְרוּ אֶת־אַדְמָתָם׃",
+    "וַיֹּאמֶר יוֹסֵף אֶל־הָעָם הֵן קָנִיתִי אֶתְכֶם הַיּוֹם וְאֶת־אַדְמַתְכֶם לְפַרְעֹה הֵא־לָכֶם זֶרַע וּזְרַעְתֶּם אֶת־הָאֲדָמָה׃",
+    "וְהָיָה בַּתְּבוּאֹת וּנְתַתֶּם חֲמִישִׁית לְפַרְעֹה וְאַרְבַּע הַיָּדֹת יִהְיֶה לָכֶם לְזֶרַע הַשָּׂדֶה וּלְאָכְלְכֶם וְלַאֲשֶׁר בְּבָתֵּיכֶם וְלֶאֱכֹל לְטַפְּכֶם׃",
+    "וַיֹּאמְרוּ הֶחֱיִתָנוּ נִמְצָא־חֵן בְּעֵינֵי אֲדֹנִי וְהָיִינוּ עֲבָדִים לְפַרְעֹה׃",
+    "וַיָּשֶׂם אֹתָהּ יוֹסֵף לְחֹק עַד־הַיּוֹם הַזֶּה עַל־אַדְמַת מִצְרַיִם לְפַרְעֹה לַחֹמֶשׁ רַק אַדְמַת הַכֹּהֲנִים לְבַדָּם לֹא הָיְתָה לְפַרְעֹה׃",
+    "וַיֵּשֶׁב יִשְׂרָאֵל בְּאֶרֶץ מִצְרַיִם בְּאֶרֶץ גֹּשֶׁן וַיֵּאָחֲזוּ בָהּ וַיִּפְרוּ וַיִּרְבּוּ מְאֹד׃"
    ],
    "fonte": {
     "he": "Tanach with Nikkud",
@@ -151,9 +178,26 @@
     "E Yossef trouxe Yaakov, seu pai, e o apresentou ao Faraó; e Yaakov abençoou o Faraó.",
     "E o Faraó disse a Yaakov: quantos são os dias dos anos da tua vida?",
     "E Yaakov disse ao Faraó: os dias dos anos das minhas peregrinações são cento e trinta anos; poucos e maus foram os dias dos anos da minha vida, e não alcançaram os dias dos anos da vida dos meus pais nos dias das suas peregrinações.",
-    "E Yaakov abençoou o Faraó e saiu da presença do Faraó."
+    "E Yaakov abençoou o Faraó e saiu da presença do Faraó.",
+    "E Yossef estabeleceu o seu pai e os seus irmãos, e lhes deu propriedade na terra do Egito, no melhor da terra, na terra de Ramsés, como o Faraó ordenara.",
+    "E Yossef sustentou o seu pai, os seus irmãos e toda a casa de seu pai com pão, conforme [o número] das crianças.",
+    "E não havia pão em toda a terra, pois a fome era muito pesada; e a terra do Egito e a terra de Canaã desfaleciam por causa da fome.",
+    "E Yossef recolheu todo o dinheiro que se achava na terra do Egito e na terra de Canaã, pelo cereal que eles compravam; e Yossef trouxe o dinheiro à casa do Faraó.",
+    "E acabou o dinheiro da terra do Egito e da terra de Canaã, e todo o Egito veio a Yossef, dizendo: dá-nos pão! Por que haveríamos de morrer diante de ti? Pois o dinheiro acabou.",
+    "E Yossef disse: trazei o vosso gado, e eu vos darei [pão] pelo vosso gado, se o dinheiro acabou.",
+    "E trouxeram o seu gado a Yossef, e Yossef lhes deu pão pelos cavalos, pelos rebanhos de ovelhas, pelos rebanhos de bois e pelos jumentos; e os sustentou com pão por todo o seu gado naquele ano.",
+    "E aquele ano terminou, e vieram a ele no segundo ano e lhe disseram: não esconderemos do meu senhor que, acabado o dinheiro e passado o gado ao meu senhor, nada restou diante do meu senhor senão os nossos corpos e a nossa terra.",
+    "Por que haveríamos de morrer diante dos teus olhos, tanto nós como a nossa terra? Compra-nos, a nós e à nossa terra, por pão, e seremos nós e a nossa terra servos do Faraó; e dá semente, para que vivamos e não morramos, e a terra não fique desolada.",
+    "E Yossef comprou toda a terra do Egito para o Faraó, pois os egípcios venderam cada um o seu campo, porque a fome se agravou sobre eles; e a terra passou a ser do Faraó.",
+    "E quanto ao povo, ele o transferiu de cidade em cidade, de uma ponta à outra da fronteira do Egito.",
+    "Só a terra dos sacerdotes ele não comprou, pois os sacerdotes tinham uma porção fixa do Faraó, e comiam a porção que o Faraó lhes dava; por isso não venderam a sua terra.",
+    "E Yossef disse ao povo: eis que hoje vos comprei, a vós e à vossa terra, para o Faraó; aqui tendes semente, e semeai a terra.",
+    "E nas colheitas dareis um quinto ao Faraó, e quatro partes serão vossas, para semente do campo e para o vosso sustento, e para os que estão nas vossas casas, e para o sustento das vossas crianças.",
+    "E disseram: tu nos salvaste a vida! Achemos graça aos olhos do meu senhor, e seremos servos do Faraó.",
+    "E Yossef fez disso uma lei, até o dia de hoje, sobre a terra do Egito: [dar] ao Faraó o quinto; só a terra dos sacerdotes, somente ela, não passou a ser do Faraó.",
+    "E Israel habitou na terra do Egito, na terra de Goshen; e nela se estabeleceram, e frutificaram e se multiplicaram muito."
    ],
-   "explicacao": "Sexta-feira: 6ª aliyá de Vayiguash. Depois de 22 anos, Yaakov e Yossef se reencontram em Goshen. Yossef orienta os irmãos a se apresentarem como pastores, para que a família fique separada em Goshen, longe do centro egípcio. Diante do Faraó, Yaakov resume a vida como 'peregrinação' de anos 'poucos e maus' — e mesmo assim é ele quem abençoa o rei."
+   "explicacao": "Sexta-feira: 6ª e 7ª aliyá de Vayiguash, fechando a parashá antes do Shabat. Depois de 22 anos, Yaakov e Yossef se reencontram em Goshen, e Yaakov abençoa o Faraó. Na 7ª aliyá, Yossef administra a fome com sabedoria: o povo egípcio vende as terras ao Faraó e passa a pagar um quinto da colheita, enquanto a família de Israel se fixa em Goshen e 'frutificou e se multiplicou muito' — o começo do povo."
   }
  ]
 }

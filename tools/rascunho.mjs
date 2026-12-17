@@ -6,7 +6,7 @@
 //   mishna   — Mishná em sequência própria, 2 mishnayot por dia, começando em Meguilá 1:1 (desde 13/12)
 //   guemara  — Guemará em sequência própria a partir de Berachot 2a (~PALAVRAS_GUEMARA palavras/dia)
 //   halacha  — Peninei Halachá em sequência, 1 seção por dia, começando em Shabat 1:1
-//   chumash  — aliyá do dia da parashá, calendário de Israel (domingo = 1ª ... sexta = 6ª)
+//   chumash  — aliyá do dia da parashá, calendário de Israel (domingo = 1ª ... quinta = 5ª; sexta = 6ª e 7ª)
 // No Shabat não há estudo: nenhum arquivo é gerado e as leituras em sequência continuam no domingo.
 // A posição das leituras em sequência fica em tools/plano.json (uma entrada por data, para ser reprodutível).
 import { writeFile, readFile, mkdir } from 'node:fs/promises';
@@ -183,7 +183,12 @@ async function dia(plano, data) {
   const parasha = item('Parashat Hashavua');
   const pos = await posicoes(plano, data);
   const alia = diaDaSemana(data);                         // 0 = domingo
-  const aliaRef = parasha?.extraDetails?.aliyot?.[alia];
+  const aliyot = parasha?.extraDetails?.aliyot || [];
+  let aliaRef = aliyot[alia], aliaNome = `${alia + 1}ª aliyá`;
+  if (alia === 5 && aliyot[6]) {                          // sexta-feira: 6ª e 7ª aliyá, para fechar a parashá antes do Shabat
+    aliaRef = `${aliyot[5].split('-')[0]}-${aliyot[6].split('-').pop().split(' ').pop()}`;
+    aliaNome = '6ª e 7ª aliyá';
+  }
 
   const hal = await texto(`${pos.halacha.livro} ${pos.halacha.cap}:${pos.halacha.sec}`, VERSOES.halacha);
   const blocos = [
@@ -192,7 +197,15 @@ async function dia(plano, data) {
     { id: 'halacha', titulo: 'Halachá', tituloHe: 'הלכה', subtitulo: 'Peninei Halachá', avanco: await avancoPeninei(pos.halacha), ...hal },
   ];
   if (aliaRef) blocos.push({ id: 'chumash', titulo: 'Chumash', tituloHe: 'חומש',
-    subtitulo: `${alia + 1}ª aliyá de ${parasha.displayValue.en}`, ...(await texto(aliaRef, VERSOES.chumash)) });
+    subtitulo: `${aliaNome} de ${parasha.displayValue.en}`, ...(await texto(aliaRef, VERSOES.chumash)) });
+
+  // comentário do Rav Steinsaltz (hebraico), trecho por trecho — base para a "explicação do trecho"
+  const g = blocos.find(b => b.id === 'guemara');
+  try {
+    const st = await getJSON(`${API}/v3/texts/${encodeURIComponent('Steinsaltz on ' + g.ref)}`);
+    const v = st.versions?.find(x => x.language === 'he');
+    if (v) g.steinsaltz = achata(v.text).map(limpa);
+  } catch (e) { console.error('Steinsaltz indisponível para', g.ref); }
 
   return {
     data,

@@ -14,6 +14,11 @@ for (const [data, blocos] of Object.entries(pt)) {
     if (!t) throw new Error(`${data}: falta ${b.id}`);
     if (t.pt.length !== b.he.length) throw new Error(`${data} ${b.id}: ${t.pt.length} segmentos em pt, ${b.he.length} em he`);
     b.pt = t.pt; b.explicacao = t.explicacao;
+    if (t.ptExp) {
+      if (t.ptExp.length !== b.he.length) throw new Error(`${data} ${b.id}: ${t.ptExp.length} explicações de trecho, ${b.he.length} segmentos`);
+      b.ptExp = t.ptExp;
+    }
+    delete b.steinsaltz; // só referência para a tradução
     delete b.en; // inglês só serve de referência para a tradução
   }
   await writeFile(`${RAIZ}conteudo/${data}.json`, JSON.stringify(r, null, 1));

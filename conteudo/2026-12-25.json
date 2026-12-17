@@ -65,7 +65,16 @@
     "E David sabia quando era meia-noite? Nem Moshé, nosso mestre, sabia, pois está escrito: 'Cerca da meia-noite Eu sairei pelo meio do Egito' (Shemot 11:4).",
     "O que é 'cerca da meia-noite'? Se disser que foi o Santo, bendito seja, que disse 'cerca da meia-noite' — há dúvida diante do Céu?! Mas [Deus] lhe disse 'à meia-noite', e ele veio e disse 'cerca da meia-noite' — logo, ele [Moshé] tinha dúvida. E David sabia?!"
    ],
-   "explicacao": "Ontem vimos que David 'nunca dormia além da meia-noite'; hoje a Guemará mostra como ele usava a noite: primeiro um sono leve, 'como um cavalo', e depois o estudo e os cânticos. A palavra 'neshef' pode ser tanto o anoitecer quanto o amanhecer — os dois momentos de passagem. Fica a pergunta: como David sabia a hora exata da meia-noite, se até Moshé disse 'cerca da meia-noite'? No domingo vem a resposta, com a famosa harpa de David."
+   "explicacao": "Ontem vimos que David 'nunca dormia além da meia-noite'; hoje a Guemará mostra como ele usava a noite: primeiro um sono leve, 'como um cavalo', e depois o estudo e os cânticos. A palavra 'neshef' pode ser tanto o anoitecer quanto o amanhecer — os dois momentos de passagem. Fica a pergunta: como David sabia a hora exata da meia-noite, se até Moshé disse 'cerca da meia-noite'? No domingo vem a resposta, com a famosa harpa de David.",
+   "ptExp": [
+    "Outra resposta, de Rabi Zera: até a meia-noite David cochilava 'como um cavalo' — que dorme leve, sem sono profundo —, e da meia-noite em diante se fortalecia 'como um leão'. Rav Ashi explica diferente: até a meia-noite ele estudava Torá ('antecipei-me no neshef… esperei pela Tua palavra'), e da meia-noite em diante dizia cânticos e louvores ('à meia-noite me levanto para Te agradecer').",
+    "Até aqui supôs-se que 'neshef' é o anoitecer. Mas não é a manhã? Está escrito que David feriu os amalequitas 'desde o neshef até a tarde do dia seguinte' (Shmuel I 30:17) — parece 'da manhã até a noite'.",
+    "Resposta: não, ali significa de um anoitecer até o anoitecer seguinte.",
+    "Objeção: se fosse assim, o versículo diria 'do neshef ao neshef' ou 'da tarde à tarde'; por que usaria duas palavras diferentes para a mesma coisa?",
+    "Ravá resolve: há dois 'neshef'. A palavra vem da raiz aramaica de 'passar': 'nashaf' a noite e vem o dia (o amanhecer), 'nashaf' o dia e vem a noite (o anoitecer). Neshef é o momento de passagem — pode ser de manhã ou de tarde.",
+    "Ainda se supõe que David se levantava exatamente à meia-noite. Mas como ele sabia a hora exata? Nem Moshé sabia, pois disse ao Faraó: 'Cerca da meia-noite Eu sairei pelo meio do Egito' (Shemot 11:4) — 'cerca de' indica aproximação.",
+    "E quem disse 'cerca da meia-noite'? Se foi Deus, há dúvida diante do Céu?! Então Deus disse 'à meia-noite', e Moshé, ao transmitir ao Faraó, disse 'cerca da meia-noite' — sinal de que o próprio Moshé não sabia o momento exato. E David, que é menor que Moshé, saberia?"
+   ]
   },
   {
    "id": "halacha",
@@ -100,9 +109,9 @@
    "id": "chumash",
    "titulo": "Chumash",
    "tituloHe": "חומש",
-   "subtitulo": "6ª aliyá de Vayechi",
-   "ref": "Genesis 49:27-50:20",
-   "heRef": "בראשית מ״ט:כ״ז-נ׳:כ׳",
+   "subtitulo": "6ª e 7ª aliyá de Vayechi",
+   "ref": "Genesis 49:27-50:26",
+   "heRef": "בראשית מ״ט:כ״ז-נ׳:כ״ו",
    "he": [
     "בִּנְיָמִין זְאֵב יִטְרָף בַּבֹּקֶר יֹאכַל עַד וְלָעֶרֶב יְחַלֵּק שָׁלָל׃",
     "כָּל־אֵלֶּה שִׁבְטֵי יִשְׂרָאֵל שְׁנֵים עָשָׂר וְזֹאת אֲשֶׁר־דִּבֶּר לָהֶם אֲבִיהֶם וַיְבָרֶךְ אוֹתָם אִישׁ אֲשֶׁר כְּבִרְכָתוֹ בֵּרַךְ אֹתָם׃",
@@ -130,7 +139,13 @@
     "כֹּה־תֹאמְרוּ לְיוֹסֵף אָנָּא שָׂא נָא פֶּשַׁע אַחֶיךָ וְחַטָּאתָם כִּי־רָעָה גְמָלוּךָ וְעַתָּה שָׂא נָא לְפֶשַׁע עַבְדֵי אֱלֹהֵי אָבִיךָ וַיֵּבְךְּ יוֹסֵף בְּדַבְּרָם אֵלָיו׃",
     "וַיֵּלְכוּ גַּם־אֶחָיו וַיִּפְּלוּ לְפָנָיו וַיֹּאמְרוּ הִנֶּנּוּ לְךָ לַעֲבָדִים׃",
     "וַיֹּאמֶר אֲלֵהֶם יוֹסֵף אַל־תִּירָאוּ כִּי הֲתַחַת אֱלֹהִים אָנִי׃",
-    "וְאַתֶּם חֲשַׁבְתֶּם עָלַי רָעָה אֱלֹהִים חֲשָׁבָהּ לְטֹבָה לְמַעַן עֲשֹׂה כַּיּוֹם הַזֶּה לְהַחֲיֹת עַם־רָב׃"
+    "וְאַתֶּם חֲשַׁבְתֶּם עָלַי רָעָה אֱלֹהִים חֲשָׁבָהּ לְטֹבָה לְמַעַן עֲשֹׂה כַּיּוֹם הַזֶּה לְהַחֲיֹת עַם־רָב׃",
+    "וְעַתָּה אַל־תִּירָאוּ אָנֹכִי אֲכַלְכֵּל אֶתְכֶם וְאֶת־טַפְּכֶם וַיְנַחֵם אוֹתָם וַיְדַבֵּר עַל־לִבָּם׃",
+    "וַיֵּשֶׁב יוֹסֵף בְּמִצְרַיִם הוּא וּבֵית אָבִיו וַיְחִי יוֹסֵף מֵאָה וָעֶשֶׂר שָׁנִים׃",
+    "וַיַּרְא יוֹסֵף לְאֶפְרַיִם בְּנֵי שִׁלֵּשִׁים גַּם בְּנֵי מָכִיר בֶּן־מְנַשֶּׁה יֻלְּדוּ עַל־בִּרְכֵּי יוֹסֵף׃",
+    "וַיֹּאמֶר יוֹסֵף אֶל־אֶחָיו אָנֹכִי מֵת וֵאלֹהִים פָּקֹד יִפְקֹד אֶתְכֶם וְהֶעֱלָה אֶתְכֶם מִן־הָאָרֶץ הַזֹּאת אֶל־הָאָרֶץ אֲשֶׁר נִשְׁבַּע לְאַבְרָהָם לְיִצְחָק וּלְיַעֲקֹב׃",
+    "וַיַּשְׁבַּע יוֹסֵף אֶת־בְּנֵי יִשְׂרָאֵל לֵאמֹר פָּקֹד יִפְקֹד אֱלֹהִים אֶתְכֶם וְהַעֲלִתֶם אֶת־עַצְמֹתַי מִזֶּה׃",
+    "וַיָּמָת יוֹסֵף בֶּן־מֵאָה וָעֶשֶׂר שָׁנִים וַיַּחַנְטוּ אֹתוֹ וַיִּישֶׂם בָּאָרוֹן בְּמִצְרָיִם׃"
    ],
    "fonte": {
     "he": "Tanach with Nikkud",
@@ -165,9 +180,15 @@
     "assim direis a Yossef: perdoa, por favor, a transgressão dos teus irmãos e o seu pecado, pois te fizeram mal. E agora perdoa, por favor, a transgressão dos servos do Deus do teu pai. E Yossef chorou quando lhe falaram.",
     "E foram também os seus irmãos, caíram diante dele e disseram: eis-nos aqui como teus escravos.",
     "E Yossef lhes disse: não temais, pois acaso estou eu no lugar de Deus?",
-    "Vós pensastes mal contra mim; Deus o pensou para o bem, para fazer como neste dia: manter vivo um povo numeroso."
+    "Vós pensastes mal contra mim; Deus o pensou para o bem, para fazer como neste dia: manter vivo um povo numeroso.",
+    "E agora não temais: eu vos sustentarei, a vós e às vossas crianças. E os consolou e falou ao coração deles.",
+    "E Yossef habitou no Egito, ele e a casa do seu pai; e Yossef viveu cento e dez anos.",
+    "E Yossef viu de Efraim filhos da terceira geração; também os filhos de Machir, filho de Menashé, nasceram sobre os joelhos de Yossef.",
+    "E Yossef disse aos seus irmãos: eu morro; e Deus certamente vos lembrará e vos fará subir desta terra à terra que jurou a Avraham, a Yitschak e a Yaakov.",
+    "E Yossef fez os filhos de Israel jurarem, dizendo: Deus certamente vos lembrará, e fareis subir os meus ossos daqui.",
+    "E Yossef morreu com cento e dez anos; e o embalsamaram, e ele foi posto num caixão no Egito."
    ],
-   "explicacao": "Sexta-feira: 6ª aliyá de Vayechi. Morre Yaakov e é levado para a Me'arat HaMachpelá, em Chevron, com um cortejo enorme. Depois, os irmãos têm medo de que Yossef se vingue — e ele chora: 'vós pensastes o mal, Deus o pensou para o bem'. A 7ª aliyá, que fecha o livro de Bereshit, é lida no Shabat, e por isso não entra no nosso estudo."
+   "explicacao": "Sexta-feira: 6ª e 7ª aliyá de Vayechi, que fecham o livro de Bereshit. Morre Yaakov e é levado à Me'arat HaMachpelá; os irmãos temem a vingança de Yossef, e ele responde: 'vós pensastes o mal, Deus o pensou para o bem'. No fim, Yossef morre aos 110 anos e faz os irmãos jurarem levar os seus ossos para a Terra de Israel — a promessa da redenção. Ao terminar um livro da Torá diz-se: Chazak, chazak venitchazek!"
   }
  ]
 }
