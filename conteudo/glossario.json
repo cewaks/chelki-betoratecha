@@ -556,5 +556,25 @@
   "he": "שכינה",
   "alias": [],
   "def": "A Presença Divina que 'repousa' no mundo, especialmente no Templo e no povo de Israel."
+ },
+ {
+  "termo": "talmud Torá",
+  "he": "תלמוד תורה",
+  "alias": [
+   "estudo de Torá"
+  ],
+  "def": "O mandamento de estudar a Torá — saber os mandamentos e as ideias da Torá e continuar se ocupando dela todos os dias."
+ },
+ {
+  "termo": "Sifrê",
+  "he": "ספרי",
+  "alias": [],
+  "def": "Midrash dos tanaim sobre os livros de Bamidbar e Devarim, com interpretações das leis."
+ },
+ {
+  "termo": "Likutim",
+  "he": "ליקוטים",
+  "alias": [],
+  "def": "'Coletâneas': volumes do Peninei Halachá que reúnem vários assuntos, como estudo de Torá, sinagoga, tsitsit, tefilin e mezuzá."
  }
 ]

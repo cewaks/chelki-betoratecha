@@ -281,9 +281,9 @@
     "seg": 33
    },
    "halacha": {
-    "livro": "Peninei Halakhah, Shabbat",
+    "livro": "Peninei Halakhah, Likkutim I",
     "cap": 1,
-    "sec": 13
+    "sec": 1
    }
   },
   "2026-12-28": {
@@ -303,10 +303,17 @@
     "seg": 8
    },
    "halacha": {
-    "livro": "Peninei Halakhah, Shabbat",
+    "livro": "Peninei Halakhah, Likkutim I",
     "cap": 1,
-    "sec": 14
+    "sec": 2
    }
+  }
+ },
+ "pausados": {
+  "Peninei Halakhah, Shabbat": {
+   "cap": 1,
+   "sec": 13,
+   "nota": "parou em 1:12 (25/12/2026); 1:13 e 1:14 já traduzidos em tools/reserva.json"
   }
  }
 }

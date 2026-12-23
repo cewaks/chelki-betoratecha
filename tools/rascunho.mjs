@@ -116,7 +116,7 @@ async function proximaSecao(pos) {
 }
 
 // ---- avanço nas leituras em sequência ----
-const NOME_PT = { 'Mishnah Megillah': 'Meguilá', 'Mishnah Rosh Hashanah': 'Rosh Hashaná', 'Mishnah Sukkah': 'Sucá', 'Mishnah Taanit': 'Taanit', 'Berakhot': 'Berachot', 'Shabbat': 'Shabat', 'Eruvin': 'Eruvin', 'Pesachim': 'Pessachim', 'Peninei Halakhah, Shabbat': 'Shabat' };
+const NOME_PT = { 'Mishnah Megillah': 'Meguilá', 'Mishnah Rosh Hashanah': 'Rosh Hashaná', 'Mishnah Sukkah': 'Sucá', 'Mishnah Taanit': 'Taanit', 'Berakhot': 'Berachot', 'Shabbat': 'Shabat', 'Eruvin': 'Eruvin', 'Pesachim': 'Pessachim', 'Peninei Halakhah, Shabbat': 'Shabat', 'Peninei Halakhah, Likkutim I': 'Likutim I' };
 const cacheForma = {};
 async function forma(livro) {
   if (!cacheForma[livro]) cacheForma[livro] = (await getJSON(`${API}/shape/${encodeURIComponent(livro)}`))[0];

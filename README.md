@@ -7,7 +7,7 @@ PWA pessoal de estudo diário (~10 min), no espírito do "ותן חלקנו": um
 |---|---|---|
 | Mishná | Mishná em sequência própria (Seder Moed) | 2 mishnayot/dia; ordem em `TRATADOS_MISHNA` no rascunho.mjs: Meguilá → Rosh Hashaná |
 | Guemará | Talmud Bavli em sequência própria | começa em Berachot 2a, ~120 palavras/dia, continua de onde parou |
-| Halachá | Peninei Halachá (Rav Eliezer Melamed) | 1 seção por dia, começa em Shabat 1:1 |
+| Halachá | Peninei Halachá (Rav Eliezer Melamed) | 1 seção por dia. 13–25/12: Shabat 1:1–1:12 (pausado; retomar em 1:13 — já traduzido na reserva). Desde 27/12: Likutim I 1:1 (sem tradução inglesa na Sefaria: traduzir do hebraico) |
 | Chumash | aliyá do dia da parashá | domingo = 1ª … quinta = 5ª, sexta = 6ª + 7ª (calendário de Israel) |
 
 Guemará: além da tradução, cada trecho tem `ptExp` (explicação do trecho, a partir do comentário do Rav Steinsaltz — campo `steinsaltz` do rascunho — e da edição William Davidson). Rezas antes/depois do estudo: Berachot 28b.
