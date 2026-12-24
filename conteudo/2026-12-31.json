@@ -1,0 +1,177 @@
+{
+ "data": "2026-12-31",
+ "parasha": {
+  "en": "Shemot",
+  "he": "שמות"
+ },
+ "blocos": [
+  {
+   "id": "mishna",
+   "titulo": "Mishná",
+   "tituloHe": "משנה",
+   "avanco": {
+    "texto": "Meguilá · cap. 4 de 4",
+    "pct": 100
+   },
+   "ref": "Mishnah Megillah 4:10",
+   "heRef": "משנה מגילה ד׳:י׳",
+   "he": [
+    "מַעֲשֵׂה רְאוּבֵן (בראשית לה), נִקְרָא וְלֹא מִתַּרְגֵּם. מַעֲשֵׂה תָמָר (בראשית לח), נִקְרָא וּמִתַּרְגֵּם. מַעֲשֵׂה עֵגֶל הָרִאשׁוֹן (שמות לב), נִקְרָא וּמִתַּרְגֵּם. וְהַשֵּׁנִי (שם), נִקְרָא וְלֹא מִתַּרְגֵּם. בִּרְכַּת כֹּהֲנִים (במדבר ו), מַעֲשֵׂה דָּוִד (שמואל ב י״א:כ״ז) וְאַמְנוֹן (שמואל ב יג), לֹא נִקְרָאִין וְלֹא מִתַּרְגְּמִין. אֵין מַפְטִירִין בַּמֶּרְכָּבָה (יחזקאל א), וְרַבִּי יְהוּדָה מַתִּיר. רַבִּי אֱלִיעֶזֶר אוֹמֵר, אֵין מַפְטִירִין בְּהוֹדַע אֶת יְרוּשָׁלַיִם (יחזקאל ט״ז:ב׳):"
+   ],
+   "fonte": {
+    "he": "Torat Emet 357",
+    "heLicenca": "CC-BY-NC",
+    "en": "Mishnah Yomit by Dr. Joshua Kulp",
+    "enLicenca": "CC-BY"
+   },
+   "pt": [
+    "O episódio de Reuven (Bereshit 35) é lido e não é traduzido. O episódio de Tamar (Bereshit 38) é lido e traduzido. O primeiro relato do bezerro [de ouro] (Shemot 32) é lido e traduzido; o segundo é lido e não traduzido. A bênção dos cohanim (Bamidbar 6), o episódio de David (Shmuel II 11) e o de Amnon (Shmuel II 13) não são lidos nem traduzidos. Não se lê como haftará [o capítulo da] Merkavá (Yechezkel 1), e Rabi Yehudá permite. Rabi Eliézer diz: não se lê como haftará 'faz conhecer a Jerusalém [as suas abominações]' (Yechezkel 16)."
+   ],
+   "explicacao": "Siyum! Terminamos o tratado Meguilá. A última mishná trata de passagens delicadas na leitura pública: algumas se leem mas não se traduzem para o povo, para não envergonhar grandes figuras ou causar má impressão. Na versão mais conhecida da Mishná (e na prática), a bênção dos cohanim e os episódios de David e Amnon 'são lidos e não traduzidos'. É costume, ao terminar um tratado, dizer o 'Hadran': 'voltaremos a ti, tratado Meguilá'. A partir de amanhã, Rosh Hashaná."
+  },
+  {
+   "id": "guemara",
+   "titulo": "Guemará",
+   "tituloHe": "גמרא",
+   "avanco": {
+    "texto": "Berachot · daf 4 amud b de 64",
+    "pct": 4.8
+   },
+   "ref": "Berakhot 4a:18-4b:2",
+   "heRef": "ברכות ד׳ א:י״ח-ד׳ ב:ב׳",
+   "he": [
+    "״עַד יַעֲבֹר עַמְּךָ ה׳״ — זוֹ בִּיאָה רִאשׁוֹנָה, ״עַד יַעֲבֹר עַם זוּ קָנִיתָ״ — זוֹ בִּיאָה שְׁנִיָּה. מִכָּאן אָמְרוּ חֲכָמִים: רְאוּיִם הָיוּ יִשְׂרָאֵל לֵיעָשׂוֹת לָהֶם נֵס בִּימֵי עֶזְרָא כְּדֶרֶךְ שֶׁנַּעֲשָׂה לָהֶם בִּימֵי יְהוֹשֻׁעַ בִּן נוּן. אֶלָּא שֶׁגָּרַם הַחֵטְא.",
+    "וַחֲכָמִים אוֹמְרִים עַד חֲצוֹת: חֲכָמִים כְּמַאן סְבִירָא לְהוּ, אִי כְּרַבִּי אֱלִיעֶזֶר סְבִירָא לְהוּ — לֵימְרוּ כְּרַבִּי אֱלִיעֶזֶר.",
+    "וְאִי כְּרַבָּן גַּמְלִיאֵל סְבִירָא לְהוּ — לֵימְרוּ כְּרַבָּן גַּמְלִיאֵל.",
+    "לְעוֹלָם כְּרַבָּן גַּמְלִיאֵל סְבִירָא לְהוּ, וְהָא דְּקָא אָמְרִי ״עַד חֲצוֹת״, כְּדֵי לְהַרְחִיק אֶת הָאָדָם מִן הָעֲבֵירָה. כִּדְתַנְיָא, חֲכָמִים עָשׂוּ סְיָיג לְדִבְרֵיהֶם, כְּדֵי שֶׁלֹּא יְהֵא אָדָם בָּא מִן הַשָּׂדֶה בָּעֶרֶב, וְאוֹמֵר: ״אֵלֵךְ לְבֵיתִי וְאוֹכַל קִימְעָא וְאֶשְׁתֶּה קִימְעָא, וְאִישַׁן קִימְעָא, וְאַחַר כָּךְ אֶקְרָא קְרִיאַת שְׁמַע וְאֶתְפַּלֵּל״, וְחוֹטַפְתּוֹ שֵׁינָה וְנִמְצָא יָשֵׁן כָּל הַלַּיְלָה. אֲבָל אָדָם בָּא מִן הַשָּׂדֶה בָּעֶרֶב, נִכְנָס לְבֵית הַכְּנֶסֶת, אִם רָגִיל לִקְרוֹת — קוֹרֵא. וְאִם רָגִיל לִשְׁנוֹת — שׁוֹנֶה, וְקוֹרֵא קְרִיאַת שְׁמַע וּמִתְפַּלֵּל, וְאוֹכֵל פִּתּוֹ וּמְבָרֵךְ."
+   ],
+   "fonte": {
+    "he": "William Davidson Edition - Vocalized Aramaic",
+    "heLicenca": "CC-BY-NC",
+    "en": "William Davidson Edition - English",
+    "enLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "'Até que passe o Teu povo, ó Eterno' — esta é a primeira entrada [na terra]; 'até que passe este povo que adquiriste' — esta é a segunda entrada. Daqui disseram os Sábios: Israel merecia que lhe fosse feito um milagre nos dias de Ezrá, como foi feito nos dias de Yehoshua bin Nun; mas o pecado causou [que não fosse].",
+    "'E os Sábios dizem: até a meia-noite.' Os Sábios pensam como quem? Se pensam como Rabi Eliézer, que digam como Rabi Eliézer!",
+    "E se pensam como Raban Gamliel, que digam como Raban Gamliel!",
+    "Na verdade pensam como Raban Gamliel, e o que dizem 'até a meia-noite' é para afastar a pessoa da transgressão. Como foi ensinado: os Sábios fizeram uma cerca para as suas palavras, para que a pessoa não chegue do campo à noite e diga: 'vou para casa, como um pouco, bebo um pouco, durmo um pouco, e depois recito o Shemá e rezo' — e o sono a apanhe e ela acabe dormindo a noite toda. Mas a pessoa chega do campo à noite, entra na sinagoga: se está acostumada a ler [a Bíblia], lê; se está acostumada a estudar [Mishná], estuda; e recita o Shemá, reza, come o seu pão e faz a bênção."
+   ],
+   "explicacao": "A Guemará fecha a discussão do Cântico do Mar e volta à Mishná do primeiro dia: por que os Sábios dizem 'até a meia-noite' se pela Torá o Shemá vale a noite toda? É uma 'cerca' contra a procrastinação: quem deixa para depois acaba dormindo. A baraita desenha um hábito saudável — chegar do trabalho, passar na sinagoga, estudar um pouco, rezar, e só depois jantar.",
+   "ptExp": [
+    "Conclusão do versículo de ontem: o Cântico do Mar repete 'até que passe' duas vezes, aludindo a duas entradas na Terra de Israel — a de Yehoshua, com milagres (o Yarden se abriu), e a volta do exílio da Babilônia com Ezrá. Os Sábios aprendem: o povo merecia milagres também na época de Ezrá, mas os pecados fizeram com que a volta fosse sem milagres, sob o domínio da Pérsia. É a prova de que o pecado pode anular uma promessa — por isso David e Yaakov temiam.",
+    "De volta à Mishná: os Sábios dizem que o Shemá da noite vale 'até a meia-noite'. Como eles entendem 'ao te deitares'? Se é como Rabi Eliézer (a hora em que as pessoas vão dormir), deveriam dizer, como ele, 'até o fim da primeira vigília'.",
+    "E se entendem como Raban Gamliel ('ao te deitares' é a noite inteira, o tempo em que se está deitado), deveriam dizer, como ele, 'até o amanhecer'.",
+    "Resposta: os Sábios concordam com Raban Gamliel que pela Torá vale a noite toda, mas fixaram a meia-noite como uma 'cerca' (seyag), para que ninguém deixe para depois e acabe dormindo. A baraita descreve o trabalhador que chega cansado do campo e pensa 'vou comer, beber, dormir um pouco e depois recito o Shemá' — e o sono o vence. Por isso, o certo é ir direto à sinagoga, estudar conforme o seu nível (Bíblia ou Mishná), recitar o Shemá, rezar, e só então ir comer em casa com o coração tranquilo."
+   ]
+  },
+  {
+   "id": "halacha",
+   "titulo": "Halachá",
+   "tituloHe": "הלכה",
+   "subtitulo": "Peninei Halachá",
+   "avanco": {
+    "texto": "Peninei Halachá · Likutim I · cap. 1 de 11",
+    "pct": 3.5
+   },
+   "ref": "Peninei Halakhah, Likkutim I 1:5",
+   "heRef": "פניני הלכה, ליקוטים א א׳:ה׳",
+   "he": [
+    "הלכות תלמוד תורה / חלוקת הלימוד למקרא משנה ותלמוד",
+    "התורה כידוע כוללת בתוכה תחומים רבים ושונים, ושאלה יסודית בהלכות תלמוד תורה היא, כיצד הוא סדר הלימוד הנכון.",
+    "בתלמוד מסכת קידושין (ל, א), מובאת הדרכה יסודית לזה, וכך לשונה: \"אמר רב ספרא משום רבי יהושע בן חנניא: לעולם ישלש אדם שנותיו, שליש במקרא, שליש במשנה, שליש בתלמוד\".",
+    "החלק הראשון הוא המקרא שכולל את כל ספרי התנ\"ך. החלק השני נקרא משנה, ובו נכללות המשניות, הברייתות וההלכות הפסוקות, וכן פירושי חז\"ל ודרשותיהם על הפסוקים. בעבר לימוד המשניות והברייתות אכן היה כולל בתוכו את כל פסקי ההלכות, אבל כיום עיקר לימוד ההלכה יכול להילמד מספרים שנתחברו לאחר חתימת התלמוד אשר כוללים בהם את בירורי ההלכה של האמוראים וגדולי הראשונים, כגון 'שולחן- ערוך' וספרי הלכה אחרים שמסכמים בקיצור את ההלכות, ולכן עיקר לימוד החלק הנקרא משנה צריך להיעשות כיום בספרי הלכה למעשה.",
+    "החלק השלישי נקרא תלמוד, ומשמעותו הבנת הטעמים והסברות של ההלכות הפסוקות המבוארות במשנה ובספרי ההלכה, כפי שהם מבוארים בתלמוד ובספרי הראשונים והאחרונים. ב'שולחן-ערוך-הרב' (הל' ת\"ת פ\"ב ה\"א) מבואר שהדרך הטובה ללימוד זה היא על ידי לימוד גמרא עם פירוש הרא\"ש, או 'טור' עם פירוש ה'בית-יוסף'. שבפירוש הרא\"ש וב'בית-יוסף' מובאים טעמי ההלכה באופן מספיק, וכך יוכל הלומד להקיף בנקל את כל ההלכות המעשיות שבתורה עם טעמיהן. עוד חשוב להוסיף שגם העיון בסוגיות האמונה וסתרי תורה כלול בחלק התלמוד.",
+    "לאחר שביררנו מהם שלושת החלקים נחזור לחלוקת שעות הלימוד.",
+    "הרמב\"ם וה'שולחן-ערוך' פסקו, שיש לחלק את שעות הלימוד היומיות לשלושה חלקים שווים, שליש למקרא, שליש למשנה והלכה, ושליש ללימוד טעמי ההלכה וסברותיה. ואע\"פ שמשך הזמן שצריך ללימוד תנ\"ך מועט מהזמן הנצרך ללימוד המשנה וההלכה, ותחום ההלכה קטן בהרבה מתחום התלמוד והעיון, מכל מקום בתחילת הלימוד צריך אדם לחלק את זמנו לשלושת תחומי הלימוד בחלוקה שווה. אבל לאחר שידע את התנ\"ך יוכל להקדיש לו פחות זמן, וכן לאחר שידע את ההלכה למעשה, יוכל להקדיש לה פחות זמן, ואז עיקר לימודו יופנה לתלמוד שהוא העיון בטעמי ההלכה והאגדה.",
+    "ולדעת הר\"ן, אין כוונת חז\"ל לומר לנו שצריך לחלק את הלימוד לשלושה חלקים שווים, אלא כבר מתחילת הלימוד יש להקדיש להלכה יותר זמן מאשר לתנ\"ך, ולתלמוד שהוא טעמי ההלכה יותר זמן מאשר ללימוד פסקי ההלכה. ועיקר הדרכת חז\"ל באה לומר שבכל יום צריכים לעסוק בכל שלושת התחומים, אלא שלכל תחום יש להקדיש זמן ראוי לפי גודלו וכמותו.",
+    "ולדעת רבנו תם, הלומד כיום תלמוד בבלי יוצא ידי חובת לימוד שלושת התחומים, שהתלמוד הבבלי כולל הכל, שמובאים בו פסוקים מן התנ\"ך, משניות והלכות, וכמובן טעמים וסברות.",
+    "הנוהגים כדעת רבנו תם יש להם על מה לסמוך (רמ\"א וש\"ך יו\"ד רמו, ה). אבל רוב הפוסקים סוברים שיש להקדיש זמן מיוחד הן לתנ\"ך והן להלכה, וכן פסקו הרמב\"ם (הל' ת\"ת א, יא) וה'שולחן- ערוך' (יו\"ד רמו, ד) והב\"ח ו'שולחן-ערוך-הרב' (הל' ת\"ת פ\"ב ה\"ב)."
+   ],
+   "fonte": {
+    "he": "Peninei Halakhah, Yeshivat Har Bracha",
+    "heLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "Leis do estudo de Torá / A divisão do estudo em Mikrá, Mishná e Talmud",
+    "A Torá, como se sabe, inclui muitas áreas diferentes, e uma pergunta fundamental nas leis do estudo de Torá é qual a ordem correta do estudo.",
+    "No Talmud, tratado Kidushin (30a), aparece uma orientação fundamental para isso, nestas palavras: 'Disse Rav Safra em nome de Rabi Yehoshua ben Chananyá: a pessoa deve sempre dividir os seus anos em três: um terço no Mikrá, um terço na Mishná e um terço no Talmud.'",
+    "A primeira parte é o Mikrá, que inclui todos os livros do Tanach. A segunda parte se chama Mishná, e nela estão incluídas as mishnayot, as baraitot e as leis já decididas, e também as explicações e interpretações dos Sábios sobre os versículos. No passado, o estudo das mishnayot e das baraitot de fato incluía todas as decisões de halachá; mas hoje o principal do estudo da halachá pode ser feito em livros compostos depois do fechamento do Talmud, que incluem os esclarecimentos de halachá dos amoraim e dos grandes rishonim, como o 'Shulchan Aruch' e outros livros de halachá que resumem as leis. Por isso, o principal do estudo da parte chamada Mishná deve ser feito hoje em livros de halachá prática.",
+    "A terceira parte se chama Talmud, e significa entender as razões e os raciocínios das leis decididas que estão explicadas na Mishná e nos livros de halachá, como estão explicados no Talmud e nos livros dos rishonim e dos acharonim. No 'Shulchan Aruch HaRav' (Leis do estudo de Torá 2:1) está explicado que o bom caminho para esse estudo é estudar Guemará com o comentário do Rosh, ou o 'Tur' com o comentário do 'Beit Yossef'. Pois no comentário do Rosh e no 'Beit Yossef' as razões da halachá são trazidas de modo suficiente, e assim o estudante pode abranger facilmente todas as leis práticas da Torá com as suas razões. É importante acrescentar que também o aprofundamento nas questões de fé e nos segredos da Torá está incluído na parte do Talmud.",
+    "Depois de esclarecer quais são as três partes, voltemos à divisão das horas de estudo.",
+    "O Rambam e o 'Shulchan Aruch' decidiram que se devem dividir as horas diárias de estudo em três partes iguais: um terço para o Mikrá, um terço para a Mishná e a halachá, e um terço para o estudo das razões e dos raciocínios da halachá. E embora o tempo necessário para estudar o Tanach seja menor que o necessário para estudar a Mishná e a halachá, e a área da halachá seja muito menor que a área do Talmud e do aprofundamento, mesmo assim, no começo do estudo, a pessoa deve dividir o seu tempo entre as três áreas em partes iguais. Mas depois de conhecer o Tanach, poderá dedicar-lhe menos tempo, e da mesma forma, depois de conhecer a halachá prática, poderá dedicar-lhe menos tempo, e então o principal do seu estudo se voltará para o Talmud, que é o aprofundamento nas razões da halachá e da agadá.",
+    "Segundo o Ran, os nossos Sábios não quiseram dizer que é preciso dividir o estudo em três partes iguais; desde o começo do estudo deve-se dedicar mais tempo à halachá do que ao Tanach, e ao Talmud, que são as razões da halachá, mais tempo do que ao estudo das decisões de halachá. O principal da orientação dos Sábios é dizer que todo dia é preciso se ocupar das três áreas, só que a cada área deve-se dedicar o tempo adequado ao seu tamanho e volume.",
+    "Segundo Rabeinu Tam, quem estuda hoje o Talmud Bavli cumpre a obrigação de estudar as três áreas, pois o Talmud Bavli inclui tudo: nele aparecem versículos do Tanach, mishnayot e leis, e naturalmente razões e raciocínios.",
+    "Os que seguem a opinião de Rabeinu Tam têm em que se apoiar (Rema e Shach, Yorê Deá 246:5). Mas a maioria dos legisladores pensa que é preciso dedicar um tempo especial tanto ao Tanach quanto à halachá, e assim decidiram o Rambam (Leis do estudo de Torá 1:11), o 'Shulchan Aruch' (Yorê Deá 246:4), o Bach e o 'Shulchan Aruch HaRav' (Leis do estudo de Torá 2:2)."
+   ],
+   "explicacao": "A famosa divisão do Talmud: um terço de Mikrá (Tanach), um terço de Mishná (hoje, halachá prática) e um terço de Talmud (as razões e o aprofundamento). Há três leituras: partes iguais no começo (Rambam e Shulchan Aruch), proporcional ao tamanho de cada área (Ran), ou o Talmud Bavli já inclui tudo (Rabeinu Tam). O nosso programa diário segue bem a orientação da maioria: Chumash, Mishná, halachá e Guemará, um pouco de cada todos os dias."
+  },
+  {
+   "id": "chumash",
+   "titulo": "Chumash",
+   "tituloHe": "חומש",
+   "subtitulo": "5ª aliyá de Shemot",
+   "ref": "Exodus 3:16-4:17",
+   "heRef": "שמות ג׳:ט״ז-ד׳:י״ז",
+   "he": [
+    "לֵךְ וְאָסַפְתָּ אֶת־זִקְנֵי יִשְׂרָאֵל וְאָמַרְתָּ אֲלֵהֶם יְהוָה אֱלֹהֵי אֲבֹתֵיכֶם נִרְאָה אֵלַי אֱלֹהֵי אַבְרָהָם יִצְחָק וְיַעֲקֹב לֵאמֹר פָּקֹד פָּקַדְתִּי אֶתְכֶם וְאֶת־הֶעָשׂוּי לָכֶם בְּמִצְרָיִם׃",
+    "וָאֹמַר אַעֲלֶה אֶתְכֶם מֵעֳנִי מִצְרַיִם אֶל־אֶרֶץ הַכְּנַעֲנִי וְהַחִתִּי וְהָאֱמֹרִי וְהַפְּרִזִּי וְהַחִוִּי וְהַיְבוּסִי אֶל־אֶרֶץ זָבַת חָלָב וּדְבָשׁ׃",
+    "וְשָׁמְעוּ לְקֹלֶךָ וּבָאתָ אַתָּה וְזִקְנֵי יִשְׂרָאֵל אֶל־מֶלֶךְ מִצְרַיִם וַאֲמַרְתֶּם אֵלָיו יְהוָה אֱלֹהֵי הָעִבְרִיִּים נִקְרָה עָלֵינוּ וְעַתָּה נֵלֲכָה־נָּא דֶּרֶךְ שְׁלֹשֶׁת יָמִים בַּמִּדְבָּר וְנִזְבְּחָה לַיהוָה אֱלֹהֵינוּ׃",
+    "וַאֲנִי יָדַעְתִּי כִּי לֹא־יִתֵּן אֶתְכֶם מֶלֶךְ מִצְרַיִם לַהֲלֹךְ וְלֹא בְּיָד חֲזָקָה׃",
+    "וְשָׁלַחְתִּי אֶת־יָדִי וְהִכֵּיתִי אֶת־מִצְרַיִם בְּכֹל נִפְלְאֹתַי אֲשֶׁר אֶעֱשֶׂה בְּקִרְבּוֹ וְאַחֲרֵי־כֵן יְשַׁלַּח אֶתְכֶם׃",
+    "וְנָתַתִּי אֶת־חֵן הָעָם־הַזֶּה בְּעֵינֵי מִצְרָיִם וְהָיָה כִּי תֵלֵכוּן לֹא תֵלְכוּ רֵיקָם׃",
+    "וְשָׁאֲלָה אִשָּׁה מִשְּׁכֶנְתָּהּ וּמִגָּרַת בֵּיתָהּ כְּלֵי־כֶסֶף וּכְלֵי זָהָב וּשְׂמָלֹת וְשַׂמְתֶּם עַל־בְּנֵיכֶם וְעַל־בְּנֹתֵיכֶם וְנִצַּלְתֶּם אֶת־מִצְרָיִם׃",
+    "וַיַּעַן מֹשֶׁה וַיֹּאמֶר וְהֵן לֹא־יַאֲמִינוּ לִי וְלֹא יִשְׁמְעוּ בְּקֹלִי כִּי יֹאמְרוּ לֹא־נִרְאָה אֵלֶיךָ יְהוָה׃",
+    "וַיֹּאמֶר אֵלָיו יְהוָה מזה [מַה־] [זֶּה] בְיָדֶךָ וַיֹּאמֶר מַטֶּה׃",
+    "וַיֹּאמֶר הַשְׁלִיכֵהוּ אַרְצָה וַיַּשְׁלִיכֵהוּ אַרְצָה וַיְהִי לְנָחָשׁ וַיָּנָס מֹשֶׁה מִפָּנָיו׃",
+    "וַיֹּאמֶר יְהוָה אֶל־מֹשֶׁה שְׁלַח יָדְךָ וֶאֱחֹז בִּזְנָבוֹ וַיִּשְׁלַח יָדוֹ וַיַּחֲזֶק בּוֹ וַיְהִי לְמַטֶּה בְּכַפּוֹ׃",
+    "לְמַעַן יַאֲמִינוּ כִּי־נִרְאָה אֵלֶיךָ יְהוָה אֱלֹהֵי אֲבֹתָם אֱלֹהֵי אַבְרָהָם אֱלֹהֵי יִצְחָק וֵאלֹהֵי יַעֲקֹב׃",
+    "וַיֹּאמֶר יְהוָה לוֹ עוֹד הָבֵא־נָא יָדְךָ בְּחֵיקֶךָ וַיָּבֵא יָדוֹ בְּחֵיקוֹ וַיּוֹצִאָהּ וְהִנֵּה יָדוֹ מְצֹרַעַת כַּשָּׁלֶג׃",
+    "וַיֹּאמֶר הָשֵׁב יָדְךָ אֶל־חֵיקֶךָ וַיָּשֶׁב יָדוֹ אֶל־חֵיקוֹ וַיּוֹצִאָהּ מֵחֵיקוֹ וְהִנֵּה־שָׁבָה כִּבְשָׂרוֹ׃",
+    "וְהָיָה אִם־לֹא יַאֲמִינוּ לָךְ וְלֹא יִשְׁמְעוּ לְקֹל הָאֹת הָרִאשׁוֹן וְהֶאֱמִינוּ לְקֹל הָאֹת הָאַחֲרוֹן׃",
+    "וְהָיָה אִם־לֹא יַאֲמִינוּ גַּם לִשְׁנֵי הָאֹתוֹת הָאֵלֶּה וְלֹא יִשְׁמְעוּן לְקֹלֶךָ וְלָקַחְתָּ מִמֵּימֵי הַיְאֹר וְשָׁפַכְתָּ הַיַּבָּשָׁה וְהָיוּ הַמַּיִם אֲשֶׁר תִּקַּח מִן־הַיְאֹר וְהָיוּ לְדָם בַּיַּבָּשֶׁת׃",
+    "וַיֹּאמֶר מֹשֶׁה אֶל־יְהוָה בִּי אֲדֹנָי לֹא אִישׁ דְּבָרִים אָנֹכִי גַּם מִתְּמוֹל גַּם מִשִּׁלְשֹׁם גַּם מֵאָז דַּבֶּרְךָ אֶל־עַבְדֶּךָ כִּי כְבַד־פֶּה וּכְבַד לָשׁוֹן אָנֹכִי׃",
+    "וַיֹּאמֶר יְהוָה אֵלָיו מִי שָׂם פֶּה לָאָדָם אוֹ מִי־יָשׂוּם אִלֵּם אוֹ חֵרֵשׁ אוֹ פִקֵּחַ אוֹ עִוֵּר הֲלֹא אָנֹכִי יְהוָה׃",
+    "וְעַתָּה לֵךְ וְאָנֹכִי אֶהְיֶה עִם־פִּיךָ וְהוֹרֵיתִיךָ אֲשֶׁר תְּדַבֵּר׃",
+    "וַיֹּאמֶר בִּי אֲדֹנָי שְׁלַח־נָא בְּיַד־תִּשְׁלָח׃",
+    "וַיִּחַר־אַף יְהוָה בְּמֹשֶׁה וַיֹּאמֶר הֲלֹא אַהֲרֹן אָחִיךָ הַלֵּוִי יָדַעְתִּי כִּי־דַבֵּר יְדַבֵּר הוּא וְגַם הִנֵּה־הוּא יֹצֵא לִקְרָאתֶךָ וְרָאֲךָ וְשָׂמַח בְּלִבּוֹ׃",
+    "וְדִבַּרְתָּ אֵלָיו וְשַׂמְתָּ אֶת־הַדְּבָרִים בְּפִיו וְאָנֹכִי אֶהְיֶה עִם־פִּיךָ וְעִם־פִּיהוּ וְהוֹרֵיתִי אֶתְכֶם אֵת אֲשֶׁר תַּעֲשׂוּן׃",
+    "וְדִבֶּר־הוּא לְךָ אֶל־הָעָם וְהָיָה הוּא יִהְיֶה־לְּךָ לְפֶה וְאַתָּה תִּהְיֶה־לּוֹ לֵאלֹהִים׃",
+    "וְאֶת־הַמַּטֶּה הַזֶּה תִּקַּח בְּיָדֶךָ אֲשֶׁר תַּעֲשֶׂה־בּוֹ אֶת־הָאֹתֹת׃"
+   ],
+   "fonte": {
+    "he": "Tanach with Nikkud",
+    "heLicenca": "Public Domain",
+    "en": "The Contemporary Torah, Jewish Publication Society, 2006",
+    "enLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "Vai, reúne os anciãos de Israel e dize-lhes: o Eterno, o Deus dos vossos pais, me apareceu, o Deus de Avraham, de Yitschak e de Yaakov, dizendo: certamente vos lembrei, e ao que vos é feito no Egito.",
+    "E disse: farei vos subir da aflição do Egito para a terra do cananeu, do hitita, do emorita, do perizeu, do hiveu e do jebuseu, para uma terra que mana leite e mel.",
+    "E eles ouvirão a tua voz; e irás, tu e os anciãos de Israel, ao rei do Egito, e lhe direis: o Eterno, o Deus dos hebreus, Se encontrou conosco; e agora, deixa-nos ir caminho de três dias pelo deserto, para sacrificarmos ao Eterno, nosso Deus.",
+    "E Eu sei que o rei do Egito não vos deixará ir, a não ser por mão forte.",
+    "E estenderei a Minha mão e ferirei o Egito com todas as Minhas maravilhas que farei no meio dele; e depois disso vos deixará ir.",
+    "E darei a este povo graça aos olhos do Egito; e acontecerá que, quando fordes, não ireis de mãos vazias.",
+    "E cada mulher pedirá à sua vizinha e à que mora na sua casa objetos de prata, objetos de ouro e roupas, e os poreis sobre os vossos filhos e as vossas filhas; e esvaziareis o Egito.",
+    "E Moshé respondeu e disse: mas eles não acreditarão em mim nem ouvirão a minha voz, pois dirão: o Eterno não te apareceu.",
+    "E o Eterno lhe disse: o que é isso na tua mão? E ele disse: um cajado.",
+    "E disse: lança-o à terra. E ele o lançou à terra, e se tornou uma serpente; e Moshé fugiu dela.",
+    "E o Eterno disse a Moshé: estende a tua mão e pega-a pela cauda. E ele estendeu a mão, segurou-a, e ela se tornou um cajado na sua palma —",
+    "para que creiam que te apareceu o Eterno, o Deus dos seus pais, o Deus de Avraham, o Deus de Yitschak e o Deus de Yaakov.",
+    "E o Eterno lhe disse ainda: põe, por favor, a tua mão no teu peito. E ele pôs a mão no peito e a tirou, e eis que a sua mão estava com tsaraat, branca como a neve.",
+    "E disse: volta a tua mão ao teu peito. E ele voltou a mão ao peito, tirou-a do peito, e eis que tinha voltado a ser como a sua carne.",
+    "E será que, se não acreditarem em ti e não ouvirem a voz do primeiro sinal, acreditarão na voz do último sinal.",
+    "E será que, se não acreditarem também nestes dois sinais e não ouvirem a tua voz, tomarás das águas do rio e as derramarás na terra seca; e as águas que tomares do rio se tornarão sangue na terra seca.",
+    "E Moshé disse ao Eterno: por favor, meu Senhor, não sou homem de palavras, nem de ontem, nem de anteontem, nem desde que falaste ao Teu servo, pois sou pesado de boca e pesado de língua.",
+    "E o Eterno lhe disse: quem pôs a boca no homem? Ou quem faz o mudo, ou o surdo, ou o que vê, ou o cego? Não sou Eu, o Eterno?",
+    "E agora vai, e Eu estarei com a tua boca e te ensinarei o que hás de falar.",
+    "E ele disse: por favor, meu Senhor, envia por meio de quem quiseres enviar.",
+    "E a ira do Eterno se acendeu contra Moshé, e disse: não está aí Aharon, teu irmão, o levita? Sei que ele certamente falará; e eis que ele sai ao teu encontro, e te verá e se alegrará no seu coração.",
+    "E falarás a ele e porás as palavras na sua boca; e Eu estarei com a tua boca e com a boca dele, e vos ensinarei o que fareis.",
+    "E ele falará por ti ao povo; e ele será para ti como boca, e tu serás para ele como mestre (Elohim).",
+    "E este cajado tomarás na tua mão, com o qual farás os sinais."
+   ],
+   "explicacao": "Quinta-feira: 5ª aliyá de Shemot. Deus dá a Moshé três sinais para convencer o povo — o cajado que vira serpente, a mão com tsaraat e a água que vira sangue — e Moshé insiste que não é 'homem de palavras'. A resposta divina vale para qualquer um que se sente incapaz: 'quem pôs a boca no homem? Eu estarei com a tua boca.' E Aharon, o irmão mais velho, vai ao encontro dele sem inveja, 'alegrando-se no coração'."
+  }
+ ]
+}

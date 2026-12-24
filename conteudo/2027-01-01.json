@@ -1,0 +1,216 @@
+{
+ "data": "2027-01-01",
+ "parasha": {
+  "en": "Shemot",
+  "he": "שמות"
+ },
+ "blocos": [
+  {
+   "id": "mishna",
+   "titulo": "Mishná",
+   "tituloHe": "משנה",
+   "avanco": {
+    "texto": "Rosh Hashaná · cap. 1 de 4",
+    "pct": 5.7
+   },
+   "ref": "Mishnah Rosh Hashanah 1:1-2",
+   "heRef": "משנה ראש השנה א׳:א׳-ב׳",
+   "he": [
+    "אַרְבָּעָה רָאשֵׁי שָׁנִים הֵם. בְּאֶחָד בְּנִיסָן רֹאשׁ הַשָּׁנָה לַמְּלָכִים וְלָרְגָלִים. בְּאֶחָד בֶּאֱלוּל רֹאשׁ הַשָּׁנָה לְמַעְשַׂר בְּהֵמָה. רַבִּי אֶלְעָזָר וְרַבִּי שִׁמְעוֹן אוֹמְרִים, בְּאֶחָד בְּתִשְׁרֵי. בְּאֶחָד בְּתִשְׁרֵי רֹאשׁ הַשָּׁנָה לַשָּׁנִים וְלַשְּׁמִטִּין וְלַיּוֹבְלוֹת, לַנְּטִיעָה וְלַיְרָקוֹת. בְּאֶחָד בִּשְׁבָט, רֹאשׁ הַשָּׁנָה לָאִילָן, כְּדִבְרֵי בֵית שַׁמַּאי. בֵּית הִלֵּל אוֹמְרִים, בַּחֲמִשָּׁה עָשָׂר בּוֹ:",
+    "בְּאַרְבָּעָה פְרָקִים הָעוֹלָם נִדּוֹן, בְּפֶסַח עַל הַתְּבוּאָה, בַּעֲצֶרֶת עַל פֵּרוֹת הָאִילָן, בְּרֹאשׁ הַשָּׁנָה כָּל בָּאֵי הָעוֹלָם עוֹבְרִין לְפָנָיו כִּבְנֵי מָרוֹן, שֶׁנֶּאֱמַר (תהלים לג) הַיּוֹצֵר יַחַד לִבָּם, הַמֵּבִין אֶל כָּל מַעֲשֵׂיהֶם. וּבֶחָג נִדּוֹנִין עַל הַמָּיִם:"
+   ],
+   "fonte": {
+    "he": "Torat Emet 357",
+    "heLicenca": "CC-BY-NC",
+    "en": "Mishnah Yomit by Dr. Joshua Kulp",
+    "enLicenca": "CC-BY"
+   },
+   "pt": [
+    "Há quatro anos-novos. No primeiro de Nissan é o ano-novo dos reis e das festas. No primeiro de Elul é o ano-novo do dízimo dos animais; Rabi Elazar e Rabi Shimon dizem: no primeiro de Tishrei. No primeiro de Tishrei é o ano-novo para os anos, para os anos de shemitá e de jubileu, para o plantio e para as verduras. No primeiro de Shevat é o ano-novo das árvores, segundo Beit Shamai; Beit Hilel diz: no dia quinze dele.",
+    "Em quatro épocas o mundo é julgado: em Pessach, sobre os cereais; em Shavuot, sobre os frutos das árvores; em Rosh Hashaná, todos os que vieram ao mundo passam diante d'Ele como ovelhas [em fila] (kivnê maron), como está dito (Tehilim 33:15): 'Ele que forma juntos o coração deles, que entende todas as suas obras'; e em Sucot são julgados sobre a água [a chuva]."
+   ],
+   "explicacao": "Começamos o tratado Rosh Hashaná! A primeira mishná surpreende: não há um ano-novo só, mas quatro — cada um para uma área da lei (o reinado dos reis, o dízimo dos animais, os anos e a shemitá, as árvores). O de 15 de Shevat, segundo Beit Hilel, é o Tu Bishvat, que vem daqui a poucas semanas. E a segunda mishná fala dos quatro julgamentos do ano; em Rosh Hashaná cada pessoa passa diante de Deus individualmente, 'como ovelhas que passam uma a uma'."
+  },
+  {
+   "id": "guemara",
+   "titulo": "Guemará",
+   "tituloHe": "גמרא",
+   "avanco": {
+    "texto": "Berachot · daf 4 amud b de 64",
+    "pct": 4.8
+   },
+   "ref": "Berakhot 4b:3-11",
+   "heRef": "ברכות ד׳ ב:ג׳-י״א",
+   "he": [
+    "וְכָל הָעוֹבֵר עַל דִּבְרֵי חֲכָמִים חַיָּיב מִיתָה.",
+    "מַאי שְׁנָא בְּכָל דּוּכְתָּא דְּלָא קָתָנֵי ״חַיָּיב מִיתָה״, וּמַאי שְׁנָא הָכָא דְּקָתָנֵי ״חַיָּיב מִיתָה״?",
+    "אִיבָּעֵית אֵימָא מִשּׁוּם דְּאִיכָּא אוֹנֶס שֵׁינָה. וְאִיבָּעֵית אֵימָא: לְאַפּוֹקֵי מִמַּאן דְּאָמַר ״תְּפִלַּת עַרְבִית רְשׁוּת״, קָא מַשְׁמַע לָן דְּחוֹבָה.",
+    "אָמַר מָר, קוֹרֵא קְרִיאַת שְׁמַע וּמִתְפַּלֵּל. מְסַיַּיע לֵיהּ לְרַבִּי יוֹחָנָן. דְּאָמַר רַבִּי יוֹחָנָן: אֵיזֶהוּ בֶּן הָעוֹלָם הַבָּא — זֶה הַסּוֹמֵךְ גְּאוּלָּה לִתְפִלָּה שֶׁל עַרְבִית. רַבִּי יְהוֹשֻׁעַ בֶּן לֵוִי אוֹמֵר: תְּפִלּוֹת בָּאֶמְצַע תִּקְּנוּם.",
+    "בְּמַאי קָא מִפַּלְּגִי?",
+    "אִי בָּעֵית אֵימָא קְרָא, אִי בָּעֵית אֵימָא סְבָרָא.",
+    "אִי בָּעֵית אֵימָא סְבָרָא.",
+    "דְּרַבִּי יוֹחָנָן סָבַר גְּאוּלָּה מֵאוּרְתָּא נָמֵי הָוֵי, אֶלָּא גְּאוּלָּה מְעַלַּיְיתָא לָא הָוְיָא אֶלָּא עַד צַפְרָא. וְרַבִּי יְהוֹשֻׁעַ בֶּן לֵוִי סָבַר כֵּיוָן דְּלָא הָוְיָא אֶלָּא מִצַּפְרָא — לָא הָוְיָא גְּאוּלָּה מְעַלַּיְיתָא.",
+    "וְאִיבָּעֵית אֵימָא קְרָא, וּשְׁנֵיהֶם מִקְרָא אֶחָד דָּרְשׁוּ, דִּכְתִיב ״בְּשָׁכְבְּךָ וּבְקוּמֶךָ״."
+   ],
+   "fonte": {
+    "he": "William Davidson Edition - Vocalized Aramaic",
+    "heLicenca": "CC-BY-NC",
+    "en": "William Davidson Edition - English",
+    "enLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "E todo aquele que transgride as palavras dos Sábios é culpado de morte.",
+    "Por que em todos os lugares não se ensina 'é culpado de morte', e aqui se ensina 'é culpado de morte'?",
+    "Se quiser, diga: porque há o perigo [natural] do sono. E se quiser, diga: para excluir quem diz que a reza da noite (arvit) é opcional — [a baraita] nos ensina que é obrigatória.",
+    "Disse o Mestre: 'recita o Shemá e reza'. Isso apoia Rabi Yochanan, pois disse Rabi Yochanan: quem é filho do Mundo Vindouro? Aquele que junta a [bênção da] redenção à reza da noite. Rabi Yehoshua ben Levi diz: as rezas foram instituídas no meio.",
+    "Em que eles discordam?",
+    "Se quiser, diga [que discordam sobre] um versículo; se quiser, diga [que discordam sobre] um raciocínio.",
+    "Se quiser, diga [que é] um raciocínio:",
+    "Rabi Yochanan pensa que houve redenção também à noite, mas a redenção completa só foi pela manhã; e Rabi Yehoshua ben Levi pensa que, já que [a saída] só foi pela manhã, [a da noite] não foi uma redenção completa.",
+    "E se quiser, diga [que é] um versículo, e os dois interpretaram o mesmo versículo, como está escrito: 'ao te deitares e ao te levantares'."
+   ],
+   "explicacao": "A cerca do 'até a meia-noite' vem com uma advertência forte, porque o cansaço da noite é traiçoeiro e porque a reza de arvit é obrigatória. Depois surge uma discussão importante para a reza de cada dia: juntar a 'redenção' (a bênção depois do Shemá) à Amidá. Rabi Yochanan diz que isso vale também à noite, porque a redenção do Egito começou de noite — e é assim que rezamos até hoje.",
+   "ptExp": [
+    "A baraita de ontem (do trabalhador que vai direto à sinagoga) termina com uma frase forte: quem transgride as palavras dos Sábios 'é culpado de morte' — uma expressão de gravidade, não uma pena de tribunal.",
+    "A Guemará estranha: em tantas outras leis dos Sábios não se usa essa linguagem; por que justamente aqui, no horário do Shemá da noite?",
+    "Duas respostas: primeira, porque o cansaço do fim do dia é uma tentação real — quem deixa para depois quase certamente vai dormir, e por isso a advertência precisa ser forte. Segunda, para rejeitar a opinião de que a reza da noite (arvit) é opcional: a baraita insiste que ela é obrigatória.",
+    "A baraita dizia que a pessoa 'recita o Shemá e reza' — à noite, como de manhã, o Shemá vem antes da Amidá. Isso apoia Rabi Yochanan, que diz que tem lugar no Mundo Vindouro quem junta a bênção da redenção ('Gaal Israel', depois do Shemá) à Amidá da noite. Rabi Yehoshua ben Levi pensa diferente: as rezas foram postas 'no meio' entre os dois Shemá — de manhã o Shemá vem antes da Amidá, e à noite a Amidá vem antes do Shemá.",
+    "Qual é a base da discussão?",
+    "Pode ser uma diferença de raciocínio, ou uma diferença na leitura de um versículo.",
+    "A explicação pelo raciocínio: a bênção depois do Shemá fala da redenção do Egito. A pergunta é se essa redenção já começou à noite (e então faz sentido juntá-la à reza da noite) ou só de dia.",
+    "Rabi Yochanan pensa que a redenção começou já à noite (a praga dos primogênitos, quando o Faraó os mandou sair), embora a saída completa tenha sido de manhã — por isso junta-se a redenção à reza também à noite. Rabi Yehoshua ben Levi pensa que, como a saída real só aconteceu de manhã, a da noite não foi uma redenção completa, e não é preciso juntar.",
+    "A explicação pelo versículo: os dois aprendem do mesmo 'ao te deitares e ao te levantares', que compara o Shemá da noite ao da manhã — e cada um tira daí uma comparação diferente (a Guemará vai explicar no próximo trecho). Na prática, segue-se Rabi Yochanan: à noite também se diz o Shemá e logo depois a Amidá."
+   ]
+  },
+  {
+   "id": "halacha",
+   "titulo": "Halachá",
+   "tituloHe": "הלכה",
+   "subtitulo": "Peninei Halachá",
+   "avanco": {
+    "texto": "Peninei Halachá · Likutim I · cap. 1 de 11",
+    "pct": 4.2
+   },
+   "ref": "Peninei Halakhah, Likkutim I 1:6",
+   "heRef": "פניני הלכה, ליקוטים א א׳:ו׳",
+   "he": [
+    "הלכות תלמוד תורה / לימוד תורה מול מצוות אחרות",
+    "שאלה עקרונית שפעמים רבות מתעוררת – כאשר עומדות לפני האדם האפשרות ללמוד תורה או לקיים מצווה אחרת, מה עדיף שיעשה.",
+    "מצד אחד ידוע שמצוות תלמוד תורה היא המצווה החשובה שבכל המצוות, אולם מן הצד השני כל מגמתה של התורה להדריך את חיינו בעולם הזה, ולשם כך ניתנו כל המצוות. ואמרו חז\"ל שתכלית החכמה והלימוד היא תשובה ומעשים טובים, ואם אינו מתכוון לקיים את המצוות הכתובות בתורה, לשם מה כל הלימוד? וכן אמרו חז\"ל, שהלומד ואינו מקיים את המצוות מוטב היה לו שלא ילמד כלל, והתורה נהפכת לו לסם המוות, ועונשו גדול יותר מעונשו של מי שלא למד ולא מקיים מצוות (ברכות יז, א. יומא עב, ב).",
+    "ולכן הכלל היסודי בעניין זה הוא, שמצווה שאי אפשר לעשותה על ידי אחרים, מבטלים תלמוד תורה כדי לקיימה, ומצווה שאפשר לעשותה על ידי אחרים, אין מבטלים תלמוד תורה כדי לקיימה (מו\"ק ט, א). ונבאר יותר:",
+    "כל מצווה שעל פי התורה ישנו חיוב אישי על כל יהודי לקיימה, גם מי שעוסק בלימוד תורה מחויב להפסיק מלימודו כדי לקיימה. למשל, כל לומדי התורה מחויבים להפסיק מלימודם כדי לקיים את מצוות הנחת תפילין, קריאת שמע, נטילת לולב וכדומה. וכן כאשר ההורים זקוקים לעזרה אישית מבנם, עליו להפסיק מלימודו ולעזור להם.",
+    "אבל ישנן מצוות שאינן מוטלות על כל אדם באופן אישי, ולגביהן הדין תלוי בשאלה האם יש מישהו אחר שיכול לקיימן או אין. למשל, כשצריך לתת הלוואה לחבר, ואין שם אדם אחר שיכול להלוות לו, צריך הלומד להפסיק מלימודו ולתת לו הלוואה. וכן כשצריך להשתתף בלוויית המת, ואין שם מספיק אנשים שישתתפו בהלוויה ויכבדו את המת כראוי, עליו להפסיק את לימודו וללוות את המת. אבל אם יש שם מספיק אנשים, מוטב שימשיך ללמוד.",
+    "וכן הדין לגבי מי שצריך לבקש עזרה מחבירו, שמתחילה עליו לפנות למי שאינו לומד תורה באותה שעה, כדי שלא לגרום לביטול הלימוד, ורק אם לא מצא, יפנה אל לומדי התורה."
+   ],
+   "fonte": {
+    "he": "Peninei Halakhah, Yeshivat Har Bracha",
+    "heLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "Leis do estudo de Torá / O estudo de Torá diante de outros mandamentos",
+    "Uma pergunta de princípio que surge muitas vezes: quando a pessoa tem diante de si a possibilidade de estudar Torá ou de cumprir outro mandamento, o que é preferível fazer?",
+    "Por um lado, sabe-se que o mandamento do estudo de Torá é o mais importante de todos os mandamentos. Por outro lado, todo o propósito da Torá é orientar a nossa vida neste mundo, e para isso foram dados todos os mandamentos. E disseram os nossos Sábios que o objetivo da sabedoria e do estudo é a teshuvá e as boas ações; e se a pessoa não pretende cumprir os mandamentos escritos na Torá, para que todo o estudo? E disseram ainda os nossos Sábios que quem estuda e não cumpre os mandamentos, melhor seria para ele não estudar nada, e a Torá se torna para ele veneno mortal, e a sua punição é maior que a de quem não estudou e não cumpre os mandamentos (Berachot 17a; Yomá 72b).",
+    "Por isso, a regra fundamental neste assunto é: um mandamento que não pode ser feito por outros, interrompe-se o estudo de Torá para cumpri-lo; e um mandamento que pode ser feito por outros, não se interrompe o estudo de Torá para cumpri-lo (Moed Katan 9a). Expliquemos mais:",
+    "Todo mandamento que, pela Torá, é uma obrigação pessoal de cada judeu — também quem se ocupa do estudo de Torá é obrigado a interromper o seu estudo para cumpri-lo. Por exemplo, todos os que estudam Torá são obrigados a interromper o estudo para cumprir o mandamento de pôr tefilin, recitar o Shemá, tomar o lulav e semelhantes. E também quando os pais precisam da ajuda pessoal do filho, ele deve interromper o estudo e ajudá-los.",
+    "Mas há mandamentos que não cabem a cada pessoa individualmente, e sobre eles a lei depende de haver ou não outra pessoa que possa cumpri-los. Por exemplo, quando é preciso emprestar dinheiro a um companheiro e não há ali outra pessoa que possa emprestar-lhe, o estudante deve interromper o estudo e emprestar. E também quando é preciso participar do enterro de um morto e não há ali pessoas suficientes para participar e honrar o morto como se deve, ele deve interromper o estudo e acompanhar o morto. Mas se há ali pessoas suficientes, é melhor que continue a estudar.",
+    "E a mesma lei vale para quem precisa pedir ajuda a um companheiro: primeiro deve se dirigir a quem não está estudando Torá naquele momento, para não causar a interrupção do estudo; e só se não encontrar, dirija-se aos que estudam Torá."
+   ],
+   "explicacao": "Estudar ou fazer uma mitsvá? A regra do Talmud é clara: se a mitsvá só pode ser feita por mim (tefilin, Shemá, ajudar os meus pais), paro de estudar; se outros podem fazê-la, continuo estudando. O estudo não é fuga da vida: 'o objetivo da sabedoria é a teshuvá e as boas ações'. E um detalhe delicado: quem precisa de ajuda deve primeiro procurar alguém que não está estudando."
+  },
+  {
+   "id": "chumash",
+   "titulo": "Chumash",
+   "tituloHe": "חומש",
+   "subtitulo": "6ª e 7ª aliyá de Shemot",
+   "ref": "Exodus 4:18-6:1",
+   "heRef": "שמות ד׳:י״ח-ו׳:א׳",
+   "he": [
+    "וַיֵּלֶךְ מֹשֶׁה וַיָּשָׁב אֶל־יֶתֶר חֹתְנוֹ וַיֹּאמֶר לוֹ אֵלְכָה נָּא וְאָשׁוּבָה אֶל־אַחַי אֲשֶׁר־בְּמִצְרַיִם וְאֶרְאֶה הַעוֹדָם חַיִּים וַיֹּאמֶר יִתְרוֹ לְמֹשֶׁה לֵךְ לְשָׁלוֹם׃",
+    "וַיֹּאמֶר יְהוָה אֶל־מֹשֶׁה בְּמִדְיָן לֵךְ שֻׁב מִצְרָיִם כִּי־מֵתוּ כָּל־הָאֲנָשִׁים הַמְבַקְשִׁים אֶת־נַפְשֶׁךָ׃",
+    "וַיִּקַּח מֹשֶׁה אֶת־אִשְׁתּוֹ וְאֶת־בָּנָיו וַיַּרְכִּבֵם עַל־הַחֲמֹר וַיָּשָׁב אַרְצָה מִצְרָיִם וַיִּקַּח מֹשֶׁה אֶת־מַטֵּה הָאֱלֹהִים בְּיָדוֹ׃",
+    "וַיֹּאמֶר יְהוָה אֶל־מֹשֶׁה בְּלֶכְתְּךָ לָשׁוּב מִצְרַיְמָה רְאֵה כָּל־הַמֹּפְתִים אֲשֶׁר־שַׂמְתִּי בְיָדֶךָ וַעֲשִׂיתָם לִפְנֵי פַרְעֹה וַאֲנִי אֲחַזֵּק אֶת־לִבּוֹ וְלֹא יְשַׁלַּח אֶת־הָעָם׃",
+    "וְאָמַרְתָּ אֶל־פַּרְעֹה כֹּה אָמַר יְהוָה בְּנִי בְכֹרִי יִשְׂרָאֵל׃",
+    "וָאֹמַר אֵלֶיךָ שַׁלַּח אֶת־בְּנִי וְיַעַבְדֵנִי וַתְּמָאֵן לְשַׁלְּחוֹ הִנֵּה אָנֹכִי הֹרֵג אֶת־בִּנְךָ בְּכֹרֶךָ׃",
+    "וַיְהִי בַדֶּרֶךְ בַּמָּלוֹן וַיִּפְגְּשֵׁהוּ יְהוָה וַיְבַקֵּשׁ הֲמִיתוֹ׃",
+    "וַתִּקַּח צִפֹּרָה צֹר וַתִּכְרֹת אֶת־עָרְלַת בְּנָהּ וַתַּגַּע לְרַגְלָיו וַתֹּאמֶר כִּי חֲתַן־דָּמִים אַתָּה לִי׃",
+    "וַיִּרֶף מִמֶּנּוּ אָז אָמְרָה חֲתַן דָּמִים לַמּוּלֹת׃",
+    "וַיֹּאמֶר יְהוָה אֶל־אַהֲרֹן לֵךְ לִקְרַאת מֹשֶׁה הַמִּדְבָּרָה וַיֵּלֶךְ וַיִּפְגְּשֵׁהוּ בְּהַר הָאֱלֹהִים וַיִּשַּׁק־לוֹ׃",
+    "וַיַּגֵּד מֹשֶׁה לְאַהֲרֹן אֵת כָּל־דִּבְרֵי יְהוָה אֲשֶׁר שְׁלָחוֹ וְאֵת כָּל־הָאֹתֹת אֲשֶׁר צִוָּהוּ׃",
+    "וַיֵּלֶךְ מֹשֶׁה וְאַהֲרֹן וַיַּאַסְפוּ אֶת־כָּל־זִקְנֵי בְּנֵי יִשְׂרָאֵל׃",
+    "וַיְדַבֵּר אַהֲרֹן אֵת כָּל־הַדְּבָרִים אֲשֶׁר־דִּבֶּר יְהוָה אֶל־מֹשֶׁה וַיַּעַשׂ הָאֹתֹת לְעֵינֵי הָעָם׃",
+    "וַיַּאֲמֵן הָעָם וַיִּשְׁמְעוּ כִּי־פָקַד יְהוָה אֶת־בְּנֵי יִשְׂרָאֵל וְכִי רָאָה אֶת־עָנְיָם וַיִּקְּדוּ וַיִּשְׁתַּחֲוּוּ׃",
+    "וְאַחַר בָּאוּ מֹשֶׁה וְאַהֲרֹן וַיֹּאמְרוּ אֶל־פַּרְעֹה כֹּה־אָמַר יְהוָה אֱלֹהֵי יִשְׂרָאֵל שַׁלַּח אֶת־עַמִּי וְיָחֹגּוּ לִי בַּמִּדְבָּר׃",
+    "וַיֹּאמֶר פַּרְעֹה מִי יְהוָה אֲשֶׁר אֶשְׁמַע בְּקֹלוֹ לְשַׁלַּח אֶת־יִשְׂרָאֵל לֹא יָדַעְתִּי אֶת־יְהוָה וְגַם אֶת־יִשְׂרָאֵל לֹא אֲשַׁלֵּחַ׃",
+    "וַיֹּאמְרוּ אֱלֹהֵי הָעִבְרִים נִקְרָא עָלֵינוּ נֵלֲכָה נָּא דֶּרֶךְ שְׁלֹשֶׁת יָמִים בַּמִּדְבָּר וְנִזְבְּחָה לַיהוָה אֱלֹהֵינוּ פֶּן־יִפְגָּעֵנוּ בַּדֶּבֶר אוֹ בֶחָרֶב׃",
+    "וַיֹּאמֶר אֲלֵהֶם מֶלֶךְ מִצְרַיִם לָמָּה מֹשֶׁה וְאַהֲרֹן תַּפְרִיעוּ אֶת־הָעָם מִמַּעֲשָׂיו לְכוּ לְסִבְלֹתֵיכֶם׃",
+    "וַיֹּאמֶר פַּרְעֹה הֵן־רַבִּים עַתָּה עַם הָאָרֶץ וְהִשְׁבַּתֶּם אֹתָם מִסִּבְלֹתָם׃",
+    "וַיְצַו פַּרְעֹה בַּיּוֹם הַהוּא אֶת־הַנֹּגְשִׂים בָּעָם וְאֶת־שֹׁטְרָיו לֵאמֹר׃",
+    "לֹא תֹאסִפוּן לָתֵת תֶּבֶן לָעָם לִלְבֹּן הַלְּבֵנִים כִּתְמוֹל שִׁלְשֹׁם הֵם יֵלְכוּ וְקֹשְׁשׁוּ לָהֶם תֶּבֶן׃",
+    "וְאֶת־מַתְכֹּנֶת הַלְּבֵנִים אֲשֶׁר הֵם עֹשִׂים תְּמוֹל שִׁלְשֹׁם תָּשִׂימוּ עֲלֵיהֶם לֹא תִגְרְעוּ מִמֶּנּוּ כִּי־נִרְפִּים הֵם עַל־כֵּן הֵם צֹעֲקִים לֵאמֹר נֵלְכָה נִזְבְּחָה לֵאלֹהֵינוּ׃",
+    "תִּכְבַּד הָעֲבֹדָה עַל־הָאֲנָשִׁים וְיַעֲשׂוּ־בָהּ וְאַל־יִשְׁעוּ בְּדִבְרֵי־שָׁקֶר׃",
+    "וַיֵּצְאוּ נֹגְשֵׂי הָעָם וְשֹׁטְרָיו וַיֹּאמְרוּ אֶל־הָעָם לֵאמֹר כֹּה אָמַר פַּרְעֹה אֵינֶנִּי נֹתֵן לָכֶם תֶּבֶן׃",
+    "אַתֶּם לְכוּ קְחוּ לָכֶם תֶּבֶן מֵאֲשֶׁר תִּמְצָאוּ כִּי אֵין נִגְרָע מֵעֲבֹדַתְכֶם דָּבָר׃",
+    "וַיָּפֶץ הָעָם בְּכָל־אֶרֶץ מִצְרָיִם לְקֹשֵׁשׁ קַשׁ לַתֶּבֶן׃",
+    "וְהַנֹּגְשִׂים אָצִים לֵאמֹר כַּלּוּ מַעֲשֵׂיכֶם דְּבַר־יוֹם בְּיוֹמוֹ כַּאֲשֶׁר בִּהְיוֹת הַתֶּבֶן׃",
+    "וַיֻּכּוּ שֹׁטְרֵי בְּנֵי יִשְׂרָאֵל אֲשֶׁר־שָׂמוּ עֲלֵהֶם נֹגְשֵׂי פַרְעֹה לֵאמֹר מַדּוּעַ לֹא כִלִּיתֶם חָקְכֶם לִלְבֹּן כִּתְמוֹל שִׁלְשֹׁם גַּם־תְּמוֹל גַּם־הַיּוֹם׃",
+    "וַיָּבֹאוּ שֹׁטְרֵי בְּנֵי יִשְׂרָאֵל וַיִּצְעֲקוּ אֶל־פַּרְעֹה לֵאמֹר לָמָּה תַעֲשֶׂה כֹה לַעֲבָדֶיךָ׃",
+    "תֶּבֶן אֵין נִתָּן לַעֲבָדֶיךָ וּלְבֵנִים אֹמְרִים לָנוּ עֲשׂוּ וְהִנֵּה עֲבָדֶיךָ מֻכִּים וְחָטָאת עַמֶּךָ׃",
+    "וַיֹּאמֶר נִרְפִּים אַתֶּם נִרְפִּים עַל־כֵּן אַתֶּם אֹמְרִים נֵלְכָה נִזְבְּחָה לַיהוָה׃",
+    "וְעַתָּה לְכוּ עִבְדוּ וְתֶבֶן לֹא־יִנָּתֵן לָכֶם וְתֹכֶן לְבֵנִים תִּתֵּנּוּ׃",
+    "וַיִּרְאוּ שֹׁטְרֵי בְנֵי־יִשְׂרָאֵל אֹתָם בְּרָע לֵאמֹר לֹא־תִגְרְעוּ מִלִּבְנֵיכֶם דְּבַר־יוֹם בְּיוֹמוֹ׃",
+    "וַיִּפְגְּעוּ אֶת־מֹשֶׁה וְאֶת־אַהֲרֹן נִצָּבִים לִקְרָאתָם בְּצֵאתָם מֵאֵת פַּרְעֹה׃",
+    "וַיֹּאמְרוּ אֲלֵהֶם יֵרֶא יְהוָה עֲלֵיכֶם וְיִשְׁפֹּט אֲשֶׁר הִבְאַשְׁתֶּם אֶת־רֵיחֵנוּ בְּעֵינֵי פַרְעֹה וּבְעֵינֵי עֲבָדָיו לָתֶת־חֶרֶב בְּיָדָם לְהָרְגֵנוּ׃",
+    "וַיָּשָׁב מֹשֶׁה אֶל־יְהוָה וַיֹּאמַר אֲדֹנָי לָמָה הֲרֵעֹתָה לָעָם הַזֶּה לָמָּה זֶּה שְׁלַחְתָּנִי׃",
+    "וּמֵאָז בָּאתִי אֶל־פַּרְעֹה לְדַבֵּר בִּשְׁמֶךָ הֵרַע לָעָם הַזֶּה וְהַצֵּל לֹא־הִצַּלְתָּ אֶת־עַמֶּךָ׃",
+    "וַיֹּאמֶר יְהוָה אֶל־מֹשֶׁה עַתָּה תִרְאֶה אֲשֶׁר אֶעֱשֶׂה לְפַרְעֹה כִּי בְיָד חֲזָקָה יְשַׁלְּחֵם וּבְיָד חֲזָקָה יְגָרְשֵׁם מֵאַרְצוֹ׃"
+   ],
+   "fonte": {
+    "he": "Tanach with Nikkud",
+    "heLicenca": "Public Domain",
+    "en": "The Contemporary Torah, Jewish Publication Society, 2006",
+    "enLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "E Moshé foi e voltou a Yéter, o seu sogro, e lhe disse: deixa-me ir e voltar aos meus irmãos que estão no Egito, e verei se ainda estão vivos. E Yitró disse a Moshé: vai em paz.",
+    "E o Eterno disse a Moshé em Midian: vai, volta ao Egito, pois morreram todos os homens que buscavam a tua vida.",
+    "E Moshé tomou a sua mulher e os seus filhos, montou-os no jumento e voltou à terra do Egito; e Moshé tomou o cajado de Deus na sua mão.",
+    "E o Eterno disse a Moshé: quando fores voltar ao Egito, vê todos os prodígios que pus na tua mão e faze-os diante do Faraó; e Eu endurecerei o seu coração, e ele não deixará o povo ir.",
+    "E dirás ao Faraó: assim diz o Eterno: Israel é o Meu filho, o Meu primogênito.",
+    "E Eu te disse: deixa ir o Meu filho para que Me sirva; e recusaste deixá-lo ir. Eis que Eu mato o teu filho, o teu primogênito.",
+    "E aconteceu no caminho, na hospedaria, que o Eterno o encontrou e quis matá-lo.",
+    "E Tsipporá tomou uma pedra afiada, cortou o prepúcio do seu filho, tocou-o nos pés dele e disse: tu és para mim um noivo de sangue.",
+    "E Ele o deixou. Então ela disse: noivo de sangue, por causa da circuncisão.",
+    "E o Eterno disse a Aharon: vai ao encontro de Moshé no deserto. E ele foi, encontrou-o no monte de Deus e o beijou.",
+    "E Moshé contou a Aharon todas as palavras do Eterno, que o enviara, e todos os sinais que lhe ordenara.",
+    "E Moshé e Aharon foram e reuniram todos os anciãos dos filhos de Israel.",
+    "E Aharon falou todas as palavras que o Eterno falara a Moshé, e fez os sinais aos olhos do povo.",
+    "E o povo acreditou; e ouviram que o Eterno lembrara os filhos de Israel e vira a sua aflição, e se inclinaram e se prostraram.",
+    "E depois Moshé e Aharon vieram e disseram ao Faraó: assim diz o Eterno, o Deus de Israel: deixa ir o Meu povo, para que Me façam uma festa no deserto.",
+    "E o Faraó disse: quem é o Eterno, para que eu ouça a Sua voz e deixe Israel ir? Não conheço o Eterno, e também Israel não deixarei ir.",
+    "E disseram: o Deus dos hebreus Se encontrou conosco; deixa-nos ir caminho de três dias pelo deserto e sacrificar ao Eterno, nosso Deus, para que não nos atinja com peste ou com espada.",
+    "E o rei do Egito lhes disse: por que, Moshé e Aharon, distraís o povo das suas obras? Ide às vossas cargas!",
+    "E o Faraó disse: eis que agora o povo da terra é numeroso, e vós os fazeis descansar das suas cargas!",
+    "E o Faraó ordenou naquele dia aos opressores do povo e aos seus capatazes, dizendo:",
+    "não continueis a dar palha ao povo para fazer os tijolos, como ontem e anteontem; que eles vão e juntem palha para si.",
+    "E a mesma quantidade de tijolos que faziam ontem e anteontem, impondes a eles; não diminuais dela, pois são preguiçosos; por isso clamam, dizendo: vamos sacrificar ao nosso Deus.",
+    "Que o trabalho pese sobre os homens, e que se ocupem dele, e não deem atenção a palavras falsas.",
+    "E os opressores do povo e os seus capatazes saíram e disseram ao povo: assim diz o Faraó: não vos dou palha.",
+    "Vós, ide e tomai palha onde encontrardes, pois nada será diminuído do vosso trabalho.",
+    "E o povo se espalhou por toda a terra do Egito para juntar restolho para a palha.",
+    "E os opressores apressavam, dizendo: terminai as vossas obras, a tarefa de cada dia no seu dia, como quando havia palha.",
+    "E os capatazes dos filhos de Israel, que os opressores do Faraó tinham posto sobre eles, foram espancados, dizendo: por que não terminastes a vossa cota de fazer tijolos, como ontem e anteontem, nem ontem nem hoje?",
+    "E os capatazes dos filhos de Israel vieram e clamaram ao Faraó, dizendo: por que fazes assim aos teus servos?",
+    "Palha não se dá aos teus servos, e tijolos nos dizem: fazei! E eis que os teus servos são espancados, e a culpa é do teu povo.",
+    "E ele disse: preguiçosos sois, preguiçosos! Por isso dizeis: vamos sacrificar ao Eterno.",
+    "E agora ide, trabalhai; e palha não vos será dada, e a quantidade de tijolos entregareis.",
+    "E os capatazes dos filhos de Israel se viram em mal, dizendo: não diminuireis dos vossos tijolos, a tarefa de cada dia no seu dia.",
+    "E encontraram Moshé e Aharon, que estavam esperando por eles, quando saíam de diante do Faraó.",
+    "E lhes disseram: que o Eterno vos veja e julgue, pois fizestes o nosso cheiro feder aos olhos do Faraó e aos olhos dos seus servos, pondo uma espada na mão deles para nos matar.",
+    "E Moshé voltou ao Eterno e disse: meu Senhor, por que fizeste mal a este povo? Por que me enviaste?",
+    "Desde que vim ao Faraó para falar em Teu nome, ele fez mal a este povo; e salvar, não salvaste o Teu povo.",
+    "E o Eterno disse a Moshé: agora verás o que farei ao Faraó, pois com mão forte os deixará ir, e com mão forte os expulsará da sua terra."
+   ],
+   "explicacao": "Sexta-feira: 6ª e 7ª aliyá de Shemot, fechando a parashá. Moshé volta ao Egito com o cajado, Aharon o encontra com um beijo, e o povo acredita. Mas o primeiro encontro com o Faraó dá errado: 'quem é o Eterno?' — e o trabalho piora, sem palha para os tijolos. A parashá termina com a pergunta dura de Moshé, 'por que fizeste mal a este povo?', e a promessa: 'agora verás'. Às vezes a redenção começa com as coisas piorando."
+  }
+ ]
+}

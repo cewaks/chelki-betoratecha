@@ -1,0 +1,169 @@
+{
+ "data": "2027-01-04",
+ "parasha": {
+  "en": "Vaera",
+  "he": "וארא"
+ },
+ "blocos": [
+  {
+   "id": "mishna",
+   "titulo": "Mishná",
+   "tituloHe": "משנה",
+   "avanco": {
+    "texto": "Rosh Hashaná · cap. 1 de 4",
+    "pct": 17.1
+   },
+   "ref": "Mishnah Rosh Hashanah 1:5-6",
+   "heRef": "משנה ראש השנה א׳:ה׳-ו׳",
+   "he": [
+    "בֵּין שֶׁנִּרְאָה בַעֲלִיל בֵּין שֶׁלֹּא נִרְאָה בַעֲלִיל, מְחַלְּלִין עָלָיו אֶת הַשַּׁבָּת, רַבִּי יוֹסֵי אוֹמֵר, אִם נִרְאָה בַעֲלִיל, אֵין מְחַלְּלִין עָלָיו אֶת הַשַּׁבָּת:",
+    "מַעֲשֶׂה שֶׁעָבְרוּ יוֹתֵר מֵאַרְבָּעִים זוּג, וְעִכְּבָן רַבִּי עֲקִיבָא בְלוּד. שָׁלַח לוֹ רַבָּן גַּמְלִיאֵל, אִם מְעַכֵּב אַתָּה אֶת הָרַבִּים, נִמְצֵאתָ מַכְשִׁילָן לֶעָתִיד לָבֹא:"
+   ],
+   "fonte": {
+    "he": "Torat Emet 357",
+    "heLicenca": "CC-BY-NC",
+    "en": "Mishnah Yomit by Dr. Joshua Kulp",
+    "enLicenca": "CC-BY"
+   },
+   "pt": [
+    "Quer [a lua nova] tenha sido vista claramente, quer não tenha sido vista claramente, profana-se o Shabat por causa dela. Rabi Yossé diz: se foi vista claramente, não se profana o Shabat por causa dela.",
+    "Aconteceu que passaram mais de quarenta pares [de testemunhas], e Rabi Akiva os deteve em Lod. Raban Gamliel mandou lhe dizer: se impedes o público, acabarás fazendo-o tropeçar no futuro."
+   ],
+   "explicacao": "Ontem vimos que as testemunhas da lua nova podem viajar no Shabat em Nissan e Tishrei. Hoje: mesmo que a lua tenha sido vista claramente por todos (e o tribunal com certeza vai saber), elas vêm assim mesmo; Rabi Yossé discorda. E a história: Rabi Akiva quis poupar o Shabat e segurou dezenas de testemunhas em Lod, achando que já não precisavam delas. Raban Gamliel avisou: se hoje as mandares de volta, amanhã não virão quando forem necessárias."
+  },
+  {
+   "id": "guemara",
+   "titulo": "Guemará",
+   "tituloHe": "גמרא",
+   "avanco": {
+    "texto": "Berachot · daf 4 amud b de 64",
+    "pct": 4.8
+   },
+   "ref": "Berakhot 4b:16-23",
+   "heRef": "ברכות ד׳ ב:ט״ז-כ״ג",
+   "he": [
+    "אָמַר רַבִּי אֶלְעָזָר, אָמַר רַבִּי אֲבִינָא: כָּל הָאוֹמֵר ״תְּהִלָּה לְדָוִד״ בְּכָל יוֹם שָׁלֹשׁ פְּעָמִים — מוּבְטָח לוֹ שֶׁהוּא בֶּן הָעוֹלָם הַבָּא.",
+    "מַאי טַעְמָא?",
+    "אִילֵּימָא מִשּׁוּם דְּאָתְיָא בְּאָלֶף בֵּית, נֵימָא ״אַשְׁרֵי תְמִימֵי דָרֶךְ״ דְּאָתְיָא בִּתְמָנְיָא אַפִּין.",
+    "אֶלָּא מִשּׁוּם דְּאִית בֵּיהּ ״פּוֹתֵחַ אֶת יָדֶךָ״, נֵימָא ״הַלֵּל הַגָּדוֹל״ דִּכְתִיב בֵּיהּ ״נֹתֵן לֶחֶם לְכָל בָּשָׂר״.",
+    "אֶלָּא מִשּׁוּם דְּאִית בֵּיהּ תַּרְתֵּי.",
+    "אָמַר רַבִּי יוֹחָנָן: מִפְּנֵי מָה לֹא נֶאֱמַר נוּן בְּ״אַשְׁרֵי״ — מִפְּנֵי שֶׁיֵּשׁ בָּהּ מַפַּלְתָּן שֶׁל שׂוֹנְאֵי יִשְׂרָאֵל, דִּכְתִיב: ״נָפְלָה לֹא תוֹסִיף קוּם בְּתוּלַת יִשְׂרָאֵל״.",
+    "בְּמַעְרְבָא מְתָרְצִי לַהּ הָכִי: ״נָפְלָה וְלֹא תּוֹסִיף לִנְפּוֹל עוֹד, קוּם בְּתוּלַת יִשְׂרָאֵל״. אָמַר רַב נַחְמָן בַּר יִצְחָק: אֲפִילּוּ הָכִי, חָזַר דָּוִד וּסְמָכָן בְּרוּחַ הַקֹּדֶשׁ, שֶׁנֶּאֱמַר ״סוֹמֵךְ ה׳ לְכָל הַנֹּפְלִים״.",
+    "אָמַר רַבִּי אֶלְעָזָר בַּר אֲבִינָא: גָּדוֹל מַה שֶּׁנֶּאֱמַר בְּמִיכָאֵל יוֹתֵר מִמַּה שֶּׁנֶּאֱמַר בְּגַבְרִיאֵל, דְּאִילּוּ בְּמִיכָאֵל כְּתִיב: ״וַיָּעׇף אֵלַי אֶחָד מִן הַשְּׂרָפִים״. וְאִילּוּ גַּבֵּי גַבְרִיאֵל כְּתִיב: ״וְהָאִישׁ גַּבְרִיאֵל אֲשֶׁר רָאִיתִי בֶחָזוֹן בַּתְּחִלָּה מֻעָף בִּיעָף וְגוֹ׳״."
+   ],
+   "fonte": {
+    "he": "William Davidson Edition - Vocalized Aramaic",
+    "heLicenca": "CC-BY-NC",
+    "en": "William Davidson Edition - English",
+    "enLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "Disse Rabi Elazar, disse Rabi Avina: todo aquele que diz 'Tehilá leDavid' três vezes por dia tem a garantia de que é filho do Mundo Vindouro.",
+    "Qual é a razão?",
+    "Se disseres que é porque está em ordem alfabética, que diga 'Ashrei temimê dárech' (Tehilim 119), que está em ordem alfabética oito vezes!",
+    "Mas [se é] porque tem 'Abres a Tua mão', que diga o Halel Hagadol (Tehilim 136), em que está escrito 'que dá pão a toda carne'!",
+    "Mas é porque tem as duas coisas.",
+    "Disse Rabi Yochanan: por que não há [verso com] nun no 'Ashrei'? Porque nele está a queda dos inimigos de Israel, como está escrito: 'Caiu (nafelá), não voltará a se levantar, a virgem de Israel' (Amós 5:2).",
+    "No Ocidente [na Terra de Israel] explicavam assim: 'caiu, e não voltará a cair; levanta-te, virgem de Israel'. Disse Rav Nachman bar Yitschak: mesmo assim, David voltou e os amparou com o espírito santo, como está dito: 'o Eterno ampara (somech) todos os que caem' (Tehilim 145:14).",
+    "Disse Rabi Elazar bar Avina: maior é o que foi dito sobre Michael do que o que foi dito sobre Gavriel. Pois sobre Michael está escrito: 'e voou até mim um dos serafins' (Yeshayahu 6:6), enquanto sobre Gavriel está escrito: 'e o homem Gavriel, que eu tinha visto na visão no começo, voando em voo (muaf biaf)' (Daniel 9:21)."
+   ],
+   "explicacao": "O Ashrei, que dizemos três vezes por dia, ganha aqui o seu sentido: une a ordem alfabética completa (louvamos a Deus 'de alef a tav') e a confiança de que Ele sustenta toda a criação. O detalhe da letra que falta é bonito: David evita mencionar a queda de Israel e logo em seguida escreve 'o Eterno ampara todos os que caem'.",
+   "ptExp": [
+    "Assim como ontem Rabi Yochanan prometeu o Mundo Vindouro a quem junta a redenção à reza, aqui vem outra promessa parecida: quem diz 'Tehilá leDavid' (Tehilim 145, o 'Ashrei') três vezes por dia. É por isso que o Ashrei é dito duas vezes no shacharit e uma vez no minchá.",
+    "Por que justamente esse salmo?",
+    "Se fosse por estar em ordem alfabética, o Tehilim 119 seria melhor: cada letra do alef-bet aparece ali em oito versos seguidos.",
+    "Se fosse por falar do sustento — 'abres a Tua mão e satisfazes todo ser vivo' —, o 'Halel Hagadol' (Tehilim 136) também diz 'que dá pão a toda carne', e tem muitos outros louvores.",
+    "Resposta: o Ashrei é especial porque tem as duas coisas juntas — a ordem alfabética completa e o louvor a Deus que sustenta todas as criaturas.",
+    "Rabi Yochanan observa que no Ashrei falta o verso com a letra nun. O motivo: a palavra com nun lembraria o versículo de Amós 'caiu (nafelá) e não voltará a se levantar, a virgem de Israel', que fala de uma queda de Israel (a Guemará diz 'os inimigos de Israel' por eufemismo, para não falar mal do próprio povo).",
+    "Na Terra de Israel liam aquele versículo de Amós com outra pontuação, para que fosse uma consolação: 'caiu e não voltará a cair; levanta-te, virgem de Israel'. E Rav Nachman bar Yitschak acrescenta: David, com o espírito santo, previu aquela queda e logo no verso seguinte, com a letra samech, escreveu 'o Eterno ampara todos os que caem' — o remédio vem antes da doença.",
+    "Por associação, outro ensino do mesmo Rabi Elazar: o anjo Michael é maior que Gavriel. Sobre Michael (identificado pelos Sábios com o 'serafim' de Yeshayahu) se diz 'voou' uma vez, isto é, chegou num só voo; sobre Gavriel se diz 'muaf biaf', 'voando em voo', duas palavras — sinal de que ele precisou de dois voos para cumprir a missão."
+   ]
+  },
+  {
+   "id": "halacha",
+   "titulo": "Halachá",
+   "tituloHe": "הלכה",
+   "subtitulo": "Peninei Halachá",
+   "avanco": {
+    "texto": "Peninei Halachá · Likutim I · cap. 1 de 11",
+    "pct": 5.6
+   },
+   "ref": "Peninei Halakhah, Likkutim I 1:8",
+   "heRef": "פניני הלכה, ליקוטים א א׳:ח׳",
+   "he": [
+    "הלכות תלמוד תורה / תלמוד תורה ונישואין",
+    "בהלכה הקודמת למדנו כלל יסודי: אף שקיום המצוות דוחה את מצוות תלמוד תורה, מכל מקום כאשר קיום המצווה יגרום לאדם שלא לדעת את יסודות התורה, אזי מצוות הלימוד גוברת, שזהו חיוב גדול על כל יהודי לדעת את יסודות התורה.",
+    "זאת הסיבה לדחיית גיל הנישואין. לולי כן היה צריך להינשא בגיל שלוש עשרה, שהרי בגיל שלוש עשרה הבן מתחייב במצוות, ויש מצווה להינשא. אולם מאחר שבגילאים הללו צריך הנער ללמוד את יסודות התורה, ועל ידי כך לבנות את אישיותו, נדחה גיל הנישואין.",
+    "כדי להגיע לרמה הבסיסית של ידיעת התורה, הדריכו אותנו חכמים במסכת אבות (ה, כא) ללמוד תורה עד גיל עשרים. עד גיל עשר היו מסיימים את לימוד המקרא, עד לגיל חמש עשרה סיימו את לימוד המשנה, ההלכות ומדרשי חז\"ל, ועד לגיל עשרים סיימו את לימוד טעמי ההלכה ורעיונות האמונה והמוסר. ולכן הורו חז\"ל שבין גיל שמונה עשרה לעשרים ראוי להינשא, שאז הבחור כבר קרוב לידיעת כל יסודות התורה, והוא יכול לצאת מבית המדרש ולקבל על עצמו את עול המשפחה. ואף זה שיקדים ויתחתן מיד בגיל שמונה עשרה, יוכל לסיים את חוק לימודיו, שכן עול המשפחה בשנתיים הראשונות אינו מכביד כל כך.",
+    "ולאחר שלמד את כל יסודות התורה, מצווה עליו להינשא, ולא יאמר ברצוני להמשיך ולהתעלות בתורה, שכן רק מצוות ידיעת יסודות התורה דוחה את הנישואין ולא מצוות לימוד תורה.",
+    "כיום עקב כמה גורמים גיל הנישואין התאחר בכמה שנים. אחת הסיבות לכך היא, שבעקבות חיבורי הראשונים והאחרונים, סוגיות ההלכה התרבו והתפרטו, ובפועל לוקח כיום זמן רב יותר ללמוד את יסודות התורה. ולכן ההמלצה לרוב הבחורים לאחר את הנישואין לאחר גיל עשרים.",
+    "אבל מי שמרגיש בעצמו שיצרו גובר עליו, ומחשבות זרות מטרידות את דעתו, מוטב שיקדים את גיל הנישואין ולאחר נישואיו ימשיך ללמוד תורה. ומסתבר שלאותו אדם הלימוד יארך יותר שנים, שכן יצטרך להקדיש כמה שעות למשפחתו ולפרנסתה, ולא יוכל להפנות את כל שעותיו ללימוד. מכל מקום במשך כמה שנים נוספות יוכל להשלים את חוק לימודיו עד שידע את כל יסודות התורה וההלכה.",
+    "וכן מי שיודע שהנישואין לא יפריעו לו להשיג את הרמה היסודית של ידיעת התורה, כגון שהוא ממשפחה עשירה, או שבשעות ספורות יכול להתפרנס כראוי, מוטב שיינשא בתוך שנות לימודיו, שכן לכתחילה עדיף להתחתן מוקדם יותר, ורק כדי ללמוד ולדעת את התורה המליצו לדחות את הנישואין (עיין קידושין כט, ב; שו\"ע יו\"ד רמו, ב; ועיין שו\"ע הרב הל' ת\"ת פ\"ג ה\"א וקונטרס אחרון שם)."
+   ],
+   "fonte": {
+    "he": "Peninei Halakhah, Yeshivat Har Bracha",
+    "heLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "Leis do estudo de Torá / O estudo de Torá e o casamento",
+    "Na lei anterior aprendemos uma regra fundamental: embora o cumprimento dos mandamentos afaste o mandamento do estudo de Torá, mesmo assim, quando o cumprimento do mandamento vai fazer a pessoa não conhecer os fundamentos da Torá, o mandamento do estudo prevalece, pois é uma grande obrigação de todo judeu conhecer os fundamentos da Torá.",
+    "Esta é a razão de adiar a idade do casamento. Se não fosse por isso, seria preciso casar aos treze anos, pois aos treze anos o rapaz passa a ser obrigado nos mandamentos, e há o mandamento de casar. Porém, como nessas idades o jovem precisa estudar os fundamentos da Torá e, por meio disso, construir a sua personalidade, a idade do casamento é adiada.",
+    "Para chegar ao nível básico de conhecimento da Torá, os Sábios nos orientaram, no tratado Avot (5:21), a estudar Torá até os vinte anos: até os dez anos terminavam o estudo do Mikrá, até os quinze terminavam o estudo da Mishná, das leis e dos midrashim dos Sábios, e até os vinte terminavam o estudo das razões da halachá e das ideias da fé e da moral. Por isso os Sábios ensinaram que entre os dezoito e os vinte anos é adequado casar, pois então o rapaz já está perto de conhecer todos os fundamentos da Torá e pode sair do beit midrash e assumir o jugo da família. E mesmo quem casar mais cedo, logo aos dezoito, poderá terminar o seu programa de estudo, porque o peso da família nos dois primeiros anos não é tão grande.",
+    "E depois de estudar todos os fundamentos da Torá, ele tem o mandamento de casar, e não diga 'quero continuar e me elevar na Torá', pois só o mandamento de conhecer os fundamentos da Torá afasta o casamento, e não o mandamento do estudo de Torá.",
+    "Hoje, por vários fatores, a idade do casamento atrasou alguns anos. Uma das razões é que, por causa das obras dos rishonim e dos acharonim, as questões de halachá se multiplicaram e se detalharam, e na prática hoje leva mais tempo estudar os fundamentos da Torá. Por isso a recomendação para a maioria dos rapazes é adiar o casamento para depois dos vinte anos.",
+    "Mas quem sente que o seu instinto o domina e que pensamentos estranhos perturbam a sua mente, é melhor que antecipe a idade do casamento e, depois de casado, continue a estudar Torá. E é provável que, para essa pessoa, o estudo leve mais anos, pois terá de dedicar algumas horas à família e ao seu sustento e não poderá voltar todas as suas horas para o estudo. Em todo caso, ao longo de alguns anos a mais poderá completar o seu programa de estudo até conhecer todos os fundamentos da Torá e da halachá.",
+    "E também quem sabe que o casamento não vai impedi-lo de alcançar o nível básico de conhecimento da Torá — por exemplo, se é de família rica, ou se em poucas horas consegue se sustentar adequadamente — é melhor que case durante os anos de estudo, pois a princípio é preferível casar mais cedo, e só para estudar e conhecer a Torá recomendaram adiar o casamento (veja Kidushin 29b; Shulchan Aruch, Yorê Deá 246:2; e Shulchan Aruch HaRav, Leis do estudo de Torá 3:1 e o Kuntres Acharon ali)."
+   ],
+   "explicacao": "Ontem: o conhecimento dos fundamentos da Torá tem prioridade nos anos de formação. Hoje, a aplicação mais concreta: a idade do casamento. Pela regra das mitsvot, seria aos treze; os Sábios recomendam entre dezoito e vinte, depois de adquirir a base. Hoje, por haver mais material, costuma ser um pouco mais tarde — mas quem sente que precisa casar antes, ou pode estudar mesmo casado, deve casar mais cedo. Um equilíbrio realista entre ideal e vida."
+  },
+  {
+   "id": "chumash",
+   "titulo": "Chumash",
+   "tituloHe": "חומש",
+   "subtitulo": "2ª aliyá de Vaera",
+   "ref": "Exodus 6:14-28",
+   "heRef": "שמות ו׳:י״ד-כ״ח",
+   "he": [
+    "אֵלֶּה רָאשֵׁי בֵית־אֲבֹתָם בְּנֵי רְאוּבֵן בְּכֹר יִשְׂרָאֵל חֲנוֹךְ וּפַלּוּא חֶצְרוֹן וְכַרְמִי אֵלֶּה מִשְׁפְּחֹת רְאוּבֵן׃",
+    "וּבְנֵי שִׁמְעוֹן יְמוּאֵל וְיָמִין וְאֹהַד וְיָכִין וְצֹחַר וְשָׁאוּל בֶּן־הַכְּנַעֲנִית אֵלֶּה מִשְׁפְּחֹת שִׁמְעוֹן׃",
+    "וְאֵלֶּה שְׁמוֹת בְּנֵי־לֵוִי לְתֹלְדֹתָם גֵּרְשׁוֹן וּקְהָת וּמְרָרִי וּשְׁנֵי חַיֵּי לֵוִי שֶׁבַע וּשְׁלֹשִׁים וּמְאַת שָׁנָה׃",
+    "בְּנֵי גֵרְשׁוֹן לִבְנִי וְשִׁמְעִי לְמִשְׁפְּחֹתָם׃",
+    "וּבְנֵי קְהָת עַמְרָם וְיִצְהָר וְחֶבְרוֹן וְעֻזִּיאֵל וּשְׁנֵי חַיֵּי קְהָת שָׁלֹשׁ וּשְׁלֹשִׁים וּמְאַת שָׁנָה׃",
+    "וּבְנֵי מְרָרִי מַחְלִי וּמוּשִׁי אֵלֶּה מִשְׁפְּחֹת הַלֵּוִי לְתֹלְדֹתָם׃",
+    "וַיִּקַּח עַמְרָם אֶת־יוֹכֶבֶד דֹּדָתוֹ לוֹ לְאִשָּׁה וַתֵּלֶד לוֹ אֶת־אַהֲרֹן וְאֶת־מֹשֶׁה וּשְׁנֵי חַיֵּי עַמְרָם שֶׁבַע וּשְׁלֹשִׁים וּמְאַת שָׁנָה׃",
+    "וּבְנֵי יִצְהָר קֹרַח וָנֶפֶג וְזִכְרִי׃",
+    "וּבְנֵי עֻזִּיאֵל מִישָׁאֵל וְאֶלְצָפָן וְסִתְרִי׃",
+    "וַיִּקַּח אַהֲרֹן אֶת־אֱלִישֶׁבַע בַּת־עַמִּינָדָב אֲחוֹת נַחְשׁוֹן לוֹ לְאִשָּׁה וַתֵּלֶד לוֹ אֶת־נָדָב וְאֶת־אֲבִיהוּא אֶת־אֶלְעָזָר וְאֶת־אִיתָמָר׃",
+    "וּבְנֵי קֹרַח אַסִּיר וְאֶלְקָנָה וַאֲבִיאָסָף אֵלֶּה מִשְׁפְּחֹת הַקָּרְחִי׃",
+    "וְאֶלְעָזָר בֶּן־אַהֲרֹן לָקַח־לוֹ מִבְּנוֹת פּוּטִיאֵל לוֹ לְאִשָּׁה וַתֵּלֶד לוֹ אֶת־פִּינְחָס אֵלֶּה רָאשֵׁי אֲבוֹת הַלְוִיִּם לְמִשְׁפְּחֹתָם׃",
+    "הוּא אַהֲרֹן וּמֹשֶׁה אֲשֶׁר אָמַר יְהוָה לָהֶם הוֹצִיאוּ אֶת־בְּנֵי יִשְׂרָאֵל מֵאֶרֶץ מִצְרַיִם עַל־צִבְאֹתָם׃",
+    "הֵם הַמְדַבְּרִים אֶל־פַּרְעֹה מֶלֶךְ־מִצְרַיִם לְהוֹצִיא אֶת־בְּנֵי־יִשְׂרָאֵל מִמִּצְרָיִם הוּא מֹשֶׁה וְאַהֲרֹן׃",
+    "וַיְהִי בְּיוֹם דִּבֶּר יְהוָה אֶל־מֹשֶׁה בְּאֶרֶץ מִצְרָיִם׃"
+   ],
+   "fonte": {
+    "he": "Tanach with Nikkud",
+    "heLicenca": "Public Domain",
+    "en": "The Contemporary Torah, Jewish Publication Society, 2006",
+    "enLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "Estes são os chefes das casas dos seus pais: os filhos de Reuven, primogênito de Israel: Chanoch e Palu, Chetsron e Carmi; estas são as famílias de Reuven.",
+    "E os filhos de Shimon: Yemuel, Yamin, Ohad, Yachin, Tsochar e Shaul, filho da cananeia; estas são as famílias de Shimon.",
+    "E estes são os nomes dos filhos de Levi, segundo as suas gerações: Guershon, Kehat e Merari; e os anos da vida de Levi foram cento e trinta e sete anos.",
+    "Os filhos de Guershon: Livni e Shimi, segundo as suas famílias.",
+    "E os filhos de Kehat: Amram, Yitshar, Chevron e Uziel; e os anos da vida de Kehat foram cento e trinta e três anos.",
+    "E os filhos de Merari: Machli e Mushi. Estas são as famílias do levita, segundo as suas gerações.",
+    "E Amram tomou Yochéved, a sua tia, por mulher, e ela lhe deu à luz Aharon e Moshé; e os anos da vida de Amram foram cento e trinta e sete anos.",
+    "E os filhos de Yitshar: Kórach, Néfeg e Zichri.",
+    "E os filhos de Uziel: Mishael, Eltsafan e Sitri.",
+    "E Aharon tomou Elisheva, filha de Aminadav, irmã de Nachshon, por mulher, e ela lhe deu à luz Nadav e Avihu, Elazar e Itamar.",
+    "E os filhos de Kórach: Assir, Elcaná e Aviassaf; estas são as famílias dos korachitas.",
+    "E Elazar, filho de Aharon, tomou para si uma das filhas de Putiel por mulher, e ela lhe deu à luz Pinechas. Estes são os chefes das casas dos pais dos levitas, segundo as suas famílias.",
+    "Estes são Aharon e Moshé, a quem o Eterno disse: tirai os filhos de Israel da terra do Egito, segundo as suas legiões.",
+    "Eles são os que falaram ao Faraó, rei do Egito, para tirar os filhos de Israel do Egito; estes são Moshé e Aharon.",
+    "E aconteceu no dia em que o Eterno falou a Moshé na terra do Egito,"
+   ],
+   "explicacao": "Segunda-feira: 2ª aliyá de Vaerá. Logo depois de Moshé dizer 'como o Faraó me ouvirá?', a Torá para e traz a genealogia de Reuven, Shimon e Levi, até chegar a Amram, Aharon e Moshé. A mensagem: os líderes da redenção vêm de uma família real, com pais e avós — não são figuras míticas. E 'estes são Aharon e Moshé… estes são Moshé e Aharon': a ordem se inverte para mostrar que os dois irmãos têm o mesmo valor."
+  }
+ ]
+}

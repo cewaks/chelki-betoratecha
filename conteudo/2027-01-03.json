@@ -1,0 +1,145 @@
+{
+ "data": "2027-01-03",
+ "parasha": {
+  "en": "Vaera",
+  "he": "וארא"
+ },
+ "blocos": [
+  {
+   "id": "mishna",
+   "titulo": "Mishná",
+   "tituloHe": "משנה",
+   "avanco": {
+    "texto": "Rosh Hashaná · cap. 1 de 4",
+    "pct": 11.4
+   },
+   "ref": "Mishnah Rosh Hashanah 1:3-4",
+   "heRef": "משנה ראש השנה א׳:ג׳-ד׳",
+   "he": [
+    "עַל שִׁשָּׁה חֳדָשִׁים הַשְּׁלוּחִין יוֹצְאִין, עַל נִיסָן מִפְּנֵי הַפֶּסַח, עַל אָב מִפְּנֵי הַתַּעֲנִית, עַל אֱלוּל מִפְּנֵי רֹאשׁ הַשָּׁנָה, עַל תִּשְׁרֵי מִפְּנֵי תַקָּנַת הַמּוֹעֲדוֹת, עַל כִּסְלֵו מִפְּנֵי חֲנֻכָּה, וְעַל אֲדָר מִפְּנֵי הַפּוּרִים. וּכְשֶׁהָיָה בֵית הַמִּקְדָּשׁ קַיָּם, יוֹצְאִין אַף עַל אִיָּר מִפְּנֵי פֶסַח קָטָן:",
+    "עַל שְׁנֵי חֳדָשִׁים מְחַלְּלִין אֶת הַשַּׁבָּת, עַל נִיסָן וְעַל תִּשְׁרֵי, שֶׁבָּהֶן הַשְּׁלוּחִין יוֹצְאִין לְסוּרְיָא, וּבָהֶן מְתַקְּנִין אֶת הַמּוֹעֲדוֹת. וּכְשֶׁהָיָה בֵית הַמִּקְדָּשׁ קַיָּם, מְחַלְּלִין אַף עַל כֻּלָּן מִפְּנֵי תַקָּנַת הַקָּרְבָּן:"
+   ],
+   "fonte": {
+    "he": "Torat Emet 357",
+    "heLicenca": "CC-BY-NC",
+    "en": "Mishnah Yomit by Dr. Joshua Kulp",
+    "enLicenca": "CC-BY"
+   },
+   "pt": [
+    "Por seis meses os mensageiros saem: por Nissan, por causa de Pessach; por Av, por causa do jejum; por Elul, por causa de Rosh Hashaná; por Tishrei, para fixar as festas; por Kislev, por causa de Chanucá; e por Adar, por causa de Purim. E quando o Templo existia, saíam também por Iyar, por causa do Pessach Katan (o segundo Pessach).",
+    "Por dois meses se profana o Shabat: por Nissan e por Tishrei, pois neles os mensageiros saem para a Síria e neles se fixam as festas. E quando o Templo existia, profanava-se [o Shabat] por todos eles, para acertar [a data] do sacrifício."
+   ],
+   "explicacao": "Na sexta vimos os quatro anos-novos e os quatro julgamentos. Agora entramos no tema central do tratado: a fixação do mês pela lua nova. O tribunal em Jerusalém declarava o novo mês, e mensageiros saíam para avisar as comunidades distantes — mas só nos meses que têm festa. Nos meses de Nissan e Tishrei, cheios de festas, as testemunhas que viram a lua podiam até viajar no Shabat para depor."
+  },
+  {
+   "id": "guemara",
+   "titulo": "Guemará",
+   "tituloHe": "גמרא",
+   "avanco": {
+    "texto": "Berachot · daf 4 amud b de 64",
+    "pct": 4.8
+   },
+   "ref": "Berakhot 4b:12-15",
+   "heRef": "ברכות ד׳ ב:י״ב-ט״ו",
+   "he": [
+    "רַבִּי יוֹחָנָן סָבַר: מַקִּישׁ שְׁכִיבָה לְקִימָה, מָה קִימָה — קְרִיאַת שְׁמַע וְאַחַר כָּךְ תְּפִלָּה, אַף שְׁכִיבָה נָמֵי — קְרִיאַת שְׁמַע וְאַחַר כָּךְ תְּפִלָּה. רַבִּי יְהוֹשֻׁעַ בֶּן לֵוִי סָבַר: מַקִּישׁ שְׁכִיבָה לְקִימָה: מָה קִימָה — קְרִיאַת שְׁמַע סָמוּךְ לְמִטָּתוֹ, אַף שְׁכִיבָה נָמֵי — קְרִיאַת שְׁמַע סָמוּךְ לְמִטָּתוֹ.",
+    "מֵתִיב מָר בְּרֵיהּ דְּרָבִינָא, בָּעֶרֶב מְבָרֵךְ שְׁתַּיִם לְפָנֶיהָ וּשְׁתַּיִם לְאַחֲרֶיהָ. וְאִי אָמְרַתְּ בָּעֵי לִסְמוֹךְ, הָא לָא קָא סָמֵךְ גְּאוּלָּה לִתְפִלָּה, דְּהָא בָּעֵי לְמֵימַר ״הַשְׁכִּיבֵנוּ״!",
+    "אָמְרִי: כֵּיוָן דְּתַקִּינוּ רַבָּנַן ״הַשְׁכִּיבֵנוּ״ — כִּגְאוּלָּה אֲרִיכְתָּא דָּמְיָא. דְּאִי לָא תֵּימָא הָכִי, שַׁחֲרִית הֵיכִי מָצֵי סָמֵיךְ? וְהָא אָמַר רַבִּי יוֹחָנָן: בַּתְּחִלָּה אוֹמֵר: ״ה׳ שְׂפָתַי תִּפְתָּח״, וּלְבַסּוֹף הוּא אוֹמֵר: ״יִהְיוּ לְרָצוֹן אִמְרֵי פִי״.",
+    "אֶלָּא הָתָם כֵּיוָן דְּתַקִּינוּ רַבָּנַן לְמֵימַר ״ה׳ שְׂפָתַי תִּפְתָּח״ — כִּתְפִלָּה אֲרִיכְתָּא דָּמְיָא. הָכָא נָמֵי, כֵּיוָן דְּתַקִּינוּ רַבָּנַן לְמֵימַר ״הַשְׁכִּיבֵנוּ״ — כִּגְאוּלָּה אֲרִיכְתָּא דָּמְיָא."
+   ],
+   "fonte": {
+    "he": "William Davidson Edition - Vocalized Aramaic",
+    "heLicenca": "CC-BY-NC",
+    "en": "William Davidson Edition - English",
+    "enLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "Rabi Yochanan pensa: [o versículo] compara o deitar ao levantar; assim como ao levantar é Shemá e depois a reza, também ao deitar é Shemá e depois a reza. Rabi Yehoshua ben Levi pensa: compara o deitar ao levantar; assim como ao levantar o Shemá é perto da cama, também ao deitar o Shemá é perto da cama.",
+    "Mar, filho de Ravina, objetou: [a Mishná diz que] à noite se dizem duas bênçãos antes [do Shemá] e duas depois. E se dizes que é preciso juntar, não está juntando a redenção à reza, pois tem que dizer 'Hashkivenu'!",
+    "Respondem: como os Sábios instituíram o 'Hashkivenu', ele é como uma redenção prolongada. Pois, se não disseres assim, como se pode juntar de manhã? Mas Rabi Yochanan disse: no começo [da Amidá] diz 'Eterno, abre os meus lábios', e no fim diz 'sejam aceitas as palavras da minha boca'!",
+    "Mas lá, como os Sábios instituíram dizer 'Eterno, abre os meus lábios', é como uma reza prolongada. Aqui também, como os Sábios instituíram dizer 'Hashkivenu', é como uma redenção prolongada."
+   ],
+   "explicacao": "A Guemará explica como os dois sábios leem o mesmo versículo e tira uma regra útil: textos que os Sábios acrescentaram à reza (como o 'Hashkivenu' à noite e o 'Eterno, abre os meus lábios' antes da Amidá) não são interrupções, e sim parte da bênção. É por isso que, no arvit, depois do 'Gaal Israel' e do Hashkivenu, vamos direto para a Amidá.",
+   "ptExp": [
+    "Na sexta, a Guemará disse que Rabi Yochanan e Rabi Yehoshua ben Levi tiram as suas opiniões do mesmo versículo, 'ao te deitares e ao te levantares'. Aqui está como: o versículo compara a noite à manhã. Para Rabi Yochanan, a comparação é na ordem: de manhã é Shemá e logo a Amidá, então à noite também. Para Rabi Yehoshua ben Levi, a comparação é na proximidade da cama: de manhã o Shemá é logo ao acordar, então à noite o Shemá deve ser o mais perto possível de deitar — por isso a Amidá vem antes, e o Shemá por último.",
+    "Mar, filho de Ravina, levanta uma dificuldade contra Rabi Yochanan: a Mishná diz que à noite há duas bênçãos depois do Shemá — a da redenção ('Gaal Israel') e o 'Hashkivenu' ('faz-nos deitar em paz'). Então à noite não se junta a redenção à Amidá, porque o Hashkivenu fica no meio!",
+    "Resposta: como foram os próprios Sábios que instituíram o Hashkivenu, ele é considerado uma continuação da bênção da redenção, e não uma interrupção. Prova: se acréscimos instituídos pelos Sábios interrompessem, nem de manhã seria possível juntar — porque Rabi Yochanan ensina que antes da Amidá se diz 'Eterno, abre os meus lábios' (Tehilim 51:17), e esse versículo ficaria entre a redenção e a reza.",
+    "A conclusão: o 'Eterno, abre os meus lábios', instituído pelos Sábios, conta como parte da Amidá, uma 'reza prolongada'; e o Hashkivenu conta como parte da redenção, uma 'redenção prolongada'. Por isso não interrompem. É exatamente a ordem que seguimos até hoje no arvit."
+   ]
+  },
+  {
+   "id": "halacha",
+   "titulo": "Halachá",
+   "tituloHe": "הלכה",
+   "subtitulo": "Peninei Halachá",
+   "avanco": {
+    "texto": "Peninei Halachá · Likutim I · cap. 1 de 11",
+    "pct": 4.9
+   },
+   "ref": "Peninei Halakhah, Likkutim I 1:7",
+   "heRef": "פניני הלכה, ליקוטים א א׳:ז׳",
+   "he": [
+    "הלכות תלמוד תורה / מצוות ידיעת התורה מול מצוות אחרות",
+    "על גבי הכלל המפורסם, שכל מצווה שאין בידי אחרים לקיימה דוחה לימוד תורה, יש להוסיף יסוד חשוב ביותר. כידוע מצוות לימוד תורה מחולקת לשני חלקים, האחד המצווה לדעת את כל יסודות התורה, והשני שגם מי שכבר יודע את כל היסודות מצווה עליו להמשיך ולעסוק בתורה ולהתעמק בה. את מצוות ידיעת התורה מקיימים בעיקר נערים צעירים שלומדים את יסודות התורה, וכן בעלי תשובה שלא זכו ללמוד תורה בנערותם.",
+    "וכל מה שאמרו שדוחים לימוד תורה כדי לקיים את המצוות הוא בתנאי שמצוות ידיעת התורה לא תיפגע, אבל כאשר ברור שקיום מצווה מסוימת יגרום לביטולה של מצוות ידיעת התורה, שעל ידי קיומה אותו יהודי לא ידע את יסודות התורה, אזי מצוות הלימוד גוברת, והמצווה האחרת תידחה מפניה.",
+    "לכן, כאשר באים אנשים רבים לישיבות ומבקשים מהנערים להתנדב לכל מיני צרכי מצווה, למשל פונים אליהם מבתי חולים וממשפחות שיש בביתם קשיש הזקוק לעזרה, וכן פונים מהמשמר האזרחי וממגן דוד אדום בבקשה שהבחורים יתנדבו, וגם משפחות אבלות מבקשות בחורים שישלימו להם מניין וילכו עם המשפחות ביום השלושים וביום השנה לקבר יקירם. על ראשי הישיבות והמורים לבחון היטב את המצב, אם הם רואים שבעקבות כל ההתנדבויות הללו בסופו של דבר לא ידעו הבחורים את יסודות התורה, עליהם להורות לתלמידים להמשיך בלימודם ולא להתנדב, וזאת למרות שלא יימצאו אנשים אחרים שיתנדבו במקומם.",
+    "וכל זה אמור לגבי מצוות התנדבותיות, שאינן מוטלות באופן אישי על כל אחד ואחד מישראל. אבל המצוות המוטלות על כל אדם מישראל דוחות תלמוד תורה. ולכן מבטלים תורה כדי להניח תפילין בימות החול, ולברך ברכת המזון לאחר האכילה, ולשמוע שופר בראש השנה, וליטול לולב בסוכות, ולאכול מצה בפסח. והטעם לכך, משום שקיומן של המצוות המוטלות על כל אדם מישראל אינו לוקח זמן רב כל כך, ואין כל בעייה לקיים אותן ועם זאת ללמוד את התורה ולדעתה (עפ\"י שו\"ע הרב הל' ת\"ת ג, א, ובקונ\"א שם)."
+   ],
+   "fonte": {
+    "he": "Peninei Halakhah, Yeshivat Har Bracha",
+    "heLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "Leis do estudo de Torá / O mandamento de conhecer a Torá diante de outros mandamentos",
+    "Sobre a famosa regra de que todo mandamento que não pode ser cumprido por outros afasta o estudo de Torá, é preciso acrescentar um fundamento muito importante. Como se sabe, o mandamento do estudo de Torá se divide em duas partes: a primeira, o mandamento de conhecer todos os fundamentos da Torá; e a segunda, que também quem já conhece todos os fundamentos tem o mandamento de continuar a se ocupar da Torá e a se aprofundar nela. O mandamento de conhecer a Torá é cumprido principalmente pelos jovens que estudam os fundamentos da Torá, e também pelos baalê teshuvá que não tiveram o mérito de estudar Torá na juventude.",
+    "E tudo o que disseram, que se afasta o estudo de Torá para cumprir os mandamentos, é com a condição de que o mandamento de conhecer a Torá não seja prejudicado. Mas quando está claro que cumprir um certo mandamento vai causar a anulação do mandamento de conhecer a Torá — de modo que, por cumpri-lo, aquele judeu não vai conhecer os fundamentos da Torá —, então o mandamento do estudo prevalece, e o outro mandamento é afastado diante dele.",
+    "Por isso, quando muitas pessoas vêm às yeshivot e pedem que os jovens se voluntariem para todo tipo de necessidade de mitsvá — por exemplo, procuram-nos hospitais e famílias que têm em casa um idoso que precisa de ajuda; procuram-nos a Guarda Civil e o Maguen David Adom pedindo que os rapazes se voluntariem; e também famílias enlutadas pedem rapazes para completar o minyan e acompanhar as famílias no dia dos trinta e no aniversário de falecimento ao túmulo do seu querido —, os diretores das yeshivot e os professores devem examinar bem a situação. Se veem que, por causa de todos esses voluntariados, no fim os rapazes não vão conhecer os fundamentos da Torá, devem instruir os alunos a continuar o estudo e não se voluntariar, mesmo que não se encontrem outras pessoas para se voluntariar no lugar deles.",
+    "E tudo isso se diz sobre mandamentos voluntários, que não cabem pessoalmente a cada um de Israel. Mas os mandamentos que cabem a toda pessoa de Israel afastam o estudo de Torá. Por isso se interrompe a Torá para pôr tefilin nos dias de semana, para dizer a bênção depois da refeição, para ouvir o shofar em Rosh Hashaná, para tomar o lulav em Sucot e para comer matsá em Pessach. A razão é que cumprir os mandamentos que cabem a toda pessoa de Israel não leva tanto tempo, e não há nenhum problema em cumpri-los e, ao mesmo tempo, estudar a Torá e conhecê-la (segundo o Shulchan Aruch HaRav, Leis do estudo de Torá 3:1, e no Kuntres Acharon ali)."
+   ],
+   "explicacao": "Na sexta vimos a regra: o mandamento que só eu posso fazer vem antes do estudo. Hoje o Rav Melamed acrescenta uma exceção importante: o estudo dos fundamentos da Torá, nos anos de formação, tem prioridade até sobre voluntariados valiosos, se eles fossem impedir o jovem de chegar a conhecer a Torá. Já as mitsvot pessoais (tefilin, Bircat Hamazon, shofar, lulav, matsá) sempre vêm antes, porque tomam pouco tempo e não atrapalham o aprendizado."
+  },
+  {
+   "id": "chumash",
+   "titulo": "Chumash",
+   "tituloHe": "חומש",
+   "subtitulo": "1ª aliyá de Vaera",
+   "ref": "Exodus 6:2-13",
+   "heRef": "שמות ו׳:ב׳-י״ג",
+   "he": [
+    "וַיְדַבֵּר אֱלֹהִים אֶל־מֹשֶׁה וַיֹּאמֶר אֵלָיו אֲנִי יְהוָה׃",
+    "וָאֵרָא אֶל־אַבְרָהָם אֶל־יִצְחָק וְאֶל־יַעֲקֹב בְּאֵל שַׁדָּי וּשְׁמִי יְהוָה לֹא נוֹדַעְתִּי לָהֶם׃",
+    "וְגַם הֲקִמֹתִי אֶת־בְּרִיתִי אִתָּם לָתֵת לָהֶם אֶת־אֶרֶץ כְּנָעַן אֵת אֶרֶץ מְגֻרֵיהֶם אֲשֶׁר־גָּרוּ בָהּ׃",
+    "וְגַם אֲנִי שָׁמַעְתִּי אֶת־נַאֲקַת בְּנֵי יִשְׂרָאֵל אֲשֶׁר מִצְרַיִם מַעֲבִדִים אֹתָם וָאֶזְכֹּר אֶת־בְּרִיתִי׃",
+    "לָכֵן אֱמֹר לִבְנֵי־יִשְׂרָאֵל אֲנִי יְהוָה וְהוֹצֵאתִי אֶתְכֶם מִתַּחַת סִבְלֹת מִצְרַיִם וְהִצַּלְתִּי אֶתְכֶם מֵעֲבֹדָתָם וְגָאַלְתִּי אֶתְכֶם בִּזְרוֹעַ נְטוּיָה וּבִשְׁפָטִים גְּדֹלִים׃",
+    "וְלָקַחְתִּי אֶתְכֶם לִי לְעָם וְהָיִיתִי לָכֶם לֵאלֹהִים וִידַעְתֶּם כִּי אֲנִי יְהוָה אֱלֹהֵיכֶם הַמּוֹצִיא אֶתְכֶם מִתַּחַת סִבְלוֹת מִצְרָיִם׃",
+    "וְהֵבֵאתִי אֶתְכֶם אֶל־הָאָרֶץ אֲשֶׁר נָשָׂאתִי אֶת־יָדִי לָתֵת אֹתָהּ לְאַבְרָהָם לְיִצְחָק וּלְיַעֲקֹב וְנָתַתִּי אֹתָהּ לָכֶם מוֹרָשָׁה אֲנִי יְהוָה׃",
+    "וַיְדַבֵּר מֹשֶׁה כֵּן אֶל־בְּנֵי יִשְׂרָאֵל וְלֹא שָׁמְעוּ אֶל־מֹשֶׁה מִקֹּצֶר רוּחַ וּמֵעֲבֹדָה קָשָׁה׃",
+    "וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה לֵּאמֹר׃",
+    "בֹּא דַבֵּר אֶל־פַּרְעֹה מֶלֶךְ מִצְרָיִם וִישַׁלַּח אֶת־בְּנֵי־יִשְׂרָאֵל מֵאַרְצוֹ׃",
+    "וַיְדַבֵּר מֹשֶׁה לִפְנֵי יְהוָה לֵאמֹר הֵן בְּנֵי־יִשְׂרָאֵל לֹא־שָׁמְעוּ אֵלַי וְאֵיךְ יִשְׁמָעֵנִי פַרְעֹה וַאֲנִי עֲרַל שְׂפָתָיִם׃",
+    "וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה וְאֶל־אַהֲרֹן וַיְצַוֵּם אֶל־בְּנֵי יִשְׂרָאֵל וְאֶל־פַּרְעֹה מֶלֶךְ מִצְרָיִם לְהוֹצִיא אֶת־בְּנֵי־יִשְׂרָאֵל מֵאֶרֶץ מִצְרָיִם׃"
+   ],
+   "fonte": {
+    "he": "Tanach with Nikkud",
+    "heLicenca": "Public Domain",
+    "en": "The Contemporary Torah, Jewish Publication Society, 2006",
+    "enLicenca": "CC-BY-NC"
+   },
+   "pt": [
+    "E Deus falou a Moshé e lhe disse: Eu sou o Eterno.",
+    "E apareci a Avraham, a Yitschak e a Yaakov como El Shadai, mas pelo Meu nome, o Eterno, não Me fiz conhecer a eles.",
+    "E também estabeleci a Minha aliança com eles, de lhes dar a terra de Canaan, a terra das suas peregrinações, em que peregrinaram.",
+    "E também Eu ouvi o lamento dos filhos de Israel, que o Egito escraviza, e lembrei a Minha aliança.",
+    "Por isso, dize aos filhos de Israel: Eu sou o Eterno, e vos tirarei de debaixo das cargas do Egito, e vos salvarei do trabalho deles, e vos redimirei com braço estendido e com grandes julgamentos.",
+    "E vos tomarei para Mim como povo, e serei para vós Deus; e sabereis que Eu sou o Eterno, vosso Deus, que vos tira de debaixo das cargas do Egito.",
+    "E vos trarei à terra sobre a qual levantei a Minha mão [jurando] dá-la a Avraham, a Yitschak e a Yaakov, e a darei a vós como herança. Eu sou o Eterno.",
+    "E Moshé falou assim aos filhos de Israel, mas não ouviram a Moshé, por falta de ânimo e pelo trabalho duro.",
+    "E o Eterno falou a Moshé, dizendo:",
+    "vai, fala ao Faraó, rei do Egito, que deixe os filhos de Israel saírem da sua terra.",
+    "E Moshé falou diante do Eterno, dizendo: eis que os filhos de Israel não me ouviram; e como o Faraó me ouvirá, se eu sou de lábios fechados?",
+    "E o Eterno falou a Moshé e a Aharon, e lhes deu ordens para os filhos de Israel e para o Faraó, rei do Egito, para tirar os filhos de Israel da terra do Egito."
+   ],
+   "explicacao": "Domingo: 1ª aliyá de Vaerá, a nova parashá. Na sexta, Shemot terminou com a pergunta dura de Moshé: 'por que fizeste mal a este povo?'. A resposta vem agora, com as quatro expressões de redenção — 'vos tirarei, vos salvarei, vos redimirei, vos tomarei' —, origem dos quatro copos do Seder de Pessach. Mas o povo 'não ouviu, por falta de ânimo (kótser ruach) e pelo trabalho duro': quem está esmagado pelo sofrimento nem consegue ouvir uma boa notícia."
+  }
+ ]
+}

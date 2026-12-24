@@ -576,5 +576,142 @@
   "he": "ליקוטים",
   "alias": [],
   "def": "'Coletâneas': volumes do Peninei Halachá que reúnem vários assuntos, como estudo de Torá, sinagoga, tsitsit, tefilin e mezuzá."
+ },
+ {
+  "termo": "siyum",
+  "he": "סיום",
+  "alias": [
+   "siyum"
+  ],
+  "def": "A conclusão do estudo de um tratado ou livro, costumeiramente marcada com uma pequena festa e com a recitação do Hadran."
+ },
+ {
+  "termo": "Hadran",
+  "he": "הדרן",
+  "alias": [
+   "hadran"
+  ],
+  "def": "Oração dita ao terminar um tratado: 'voltaremos a ti', expressando o compromisso de retornar e revisar o que foi estudado."
+ },
+ {
+  "termo": "minim",
+  "he": "מינים",
+  "alias": [
+   "minim",
+   "minut"
+  ],
+  "def": "Hereges ou sectários da época dos Sábios, que se afastavam da Torá Oral; a Mishná proíbe costumes que imitam as suas práticas."
+ },
+ {
+  "termo": "Merkavá",
+  "he": "מרכבה",
+  "alias": [
+   "merkavá"
+  ],
+  "def": "A visão do 'carro' divino em Yechezkel 1, base da tradição mística; por sua profundidade, havia restrições ao seu estudo e leitura em público."
+ },
+ {
+  "termo": "Hashkivenu",
+  "he": "השכיבנו",
+  "alias": [
+   "hashkivenu"
+  ],
+  "def": "Segunda bênção depois do Shemá da noite, 'faz-nos deitar em paz'; considerada continuação da bênção da redenção."
+ },
+ {
+  "termo": "Gaal Israel",
+  "he": "גאל ישראל",
+  "alias": [
+   "gaal israel",
+   "redenção"
+  ],
+  "def": "A bênção da redenção, recitada depois do Shemá, que termina com 'bendito… que redimiu Israel'; deve ser juntada à Amidá."
+ },
+ {
+  "termo": "Amidá",
+  "he": "עמידה",
+  "alias": [
+   "amidá",
+   "shemonê esrê"
+  ],
+  "def": "A reza central, dita em pé, três vezes por dia (shacharit, minchá e arvit); também chamada 'a tefilá' na Guemará."
+ },
+ {
+  "termo": "arvit",
+  "he": "ערבית",
+  "alias": [
+   "arvit",
+   "maariv"
+  ],
+  "def": "A reza da noite. A Guemará discute se é obrigatória ou opcional; o costume aceito em Israel é tratá-la como obrigatória."
+ },
+ {
+  "termo": "Ashrei",
+  "he": "אשרי",
+  "alias": [
+   "ashrei",
+   "tehilá ledavid"
+  ],
+  "def": "O Salmo 145 ('Tehilá leDavid'), precedido de 'Ashrei yoshvê vetecha'; dito três vezes por dia, em ordem alfabética e sem o verso da letra nun."
+ },
+ {
+  "termo": "seyag",
+  "he": "סייג",
+  "alias": [
+   "seyag",
+   "cerca"
+  ],
+  "def": "'Cerca': uma regra rabínica mais estrita que protege a pessoa de chegar a transgredir a lei da Torá."
+ },
+ {
+  "termo": "Shulchan Aruch",
+  "he": "שולחן ערוך",
+  "alias": [
+   "shulchan aruch",
+   "shulchan-aruch"
+  ],
+  "def": "O código de halachá de Rabi Yossef Caro (séc. XVI), com as notas do Rema; base da halachá prática, dividido em Orach Chayim, Yorê Deá, Even HaEzer e Choshen Mishpat."
+ },
+ {
+  "termo": "Rosh",
+  "he": "רא\"ש",
+  "alias": [
+   "rosh"
+  ],
+  "def": "Rabeinu Asher ben Yechiel (séc. XIII-XIV), cujo comentário ao Talmud resume as decisões de halachá dos rishonim anteriores."
+ },
+ {
+  "termo": "rishonim",
+  "he": "ראשונים",
+  "alias": [
+   "rishonim"
+  ],
+  "def": "Os sábios 'primeiros' (c. séc. XI a XV), como Rashi, Rambam e Ramban, que comentaram o Talmud e codificaram a halachá."
+ },
+ {
+  "termo": "acharonim",
+  "he": "אחרונים",
+  "alias": [
+   "acharonim"
+  ],
+  "def": "Os sábios 'posteriores', a partir do Shulchan Aruch (séc. XVI) até hoje."
+ },
+ {
+  "termo": "lua nova",
+  "he": "מולד / קידוש החודש",
+  "alias": [
+   "lua nova",
+   "kidush hachódesh"
+  ],
+  "def": "Na época do Sanhedrin, o mês começava quando testemunhas viam a lua nova e o tribunal declarava 'santificado'; daí as datas das festas."
+ },
+ {
+  "termo": "Pessach Katan",
+  "he": "פסח קטן",
+  "alias": [
+   "pessach katan",
+   "pessach sheni"
+  ],
+  "def": "O 'segundo Pessach' (14 de Iyar), para quem não pôde trazer o sacrifício de Pessach no tempo certo."
  }
 ]
