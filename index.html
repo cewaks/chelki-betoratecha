@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>חלקי בתורתך</title>
 <meta name="claude:search" content="App pessoal de estudo diário de Torá em hebraico com tradução em português: Mishná, Guemará, Halachá e Chumash, cerca de dez minutos por dia. Cada bloco tem o texto original, a tradução e uma explicação curta, com botão para marcar como estudado. Tem sequência de dias seguidos, calendário de histórico e ajustes de exibição. Parecido com programas de limud yomi como Daf Yomi e Chitas.">
-<meta name="theme-color" content="#1f2a44">
+<meta name="theme-color" content="#1b4796">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon.svg">
@@ -14,14 +14,18 @@
 <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#f6f3ec; --card:#fffdf8; --ink:#1f2433; --muted:#6b6f7b; --line:#e6e0d3;
-  --brand:#1f2a44; --gold:#b8892f; --ok:#2f7d5b; --okbg:#e5f2ea;
+  --bg:#ffffff; --card:#ffffff; --ink:#15203b; --muted:#5c6478; --line:#d9deea;
+  --brand:#1b4796; --gold:#96285a; --ok:#2f7d5b;
+  --campo:#1b4796; --campo2:#2a5bb3; --sol:#ffd25e;
   --he-size:1.35rem; --pt-size:1rem;
 }
 @media (prefers-color-scheme:dark){
-  :root{--bg:#12151d;--card:#1b1f2a;--ink:#ece8de;--muted:#9a9ea8;--line:#2b3040;--brand:#e9d9b4;--gold:#d7ad5c;--ok:#5fbf8f;--okbg:#1c3229}
+  :root{--bg:#0f1629;--card:#18213a;--ink:#edf0f8;--muted:#a3adc6;--line:#2c3857;--brand:#a9c4ff;--gold:#f0a3c4;--ok:#5fbf8f;--campo:#173a7c;--campo2:#24509e}
 }
+body.sexta{--campo:#7b1e4a;--campo2:#9a3364;--brand:#7b1e4a}
+@media (prefers-color-scheme:dark){body.sexta{--campo:#651a3e;--campo2:#852f58;--brand:#f0a3c4}}
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 html,body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;-webkit-text-size-adjust:100%}
 button{font:inherit;color:inherit;cursor:pointer}
 .wrap{max-width:720px;margin:0 auto;padding:0 14px calc(90px + env(safe-area-inset-bottom))}
@@ -34,35 +38,19 @@ header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92
 .datebox .g{font-weight:600}
 .datebox .h{font-family:"Frank Ruhl Libre",serif;color:var(--muted);font-size:.95rem}
 .streak{font-weight:700;color:var(--gold);min-width:52px;text-align:center}
-.hero{margin:18px 0 10px;display:flex;align-items:center;gap:14px}
-.ring{--p:0;width:64px;height:64px;border-radius:50%;flex:none;display:grid;place-items:center;
-  background:conic-gradient(var(--ok) calc(var(--p)*1%),var(--line) 0)}
-.ring span{width:52px;height:52px;border-radius:50%;background:var(--bg);display:grid;place-items:center;font-weight:700;font-size:.9rem}
-.hero h1{margin:0;font-family:"Frank Ruhl Libre",serif;font-size:1.6rem;color:var(--brand)}
-.hero p{margin:2px 0 0;color:var(--muted);font-size:.9rem}
 .aviso{background:#fff4d6;color:#6b5000;border:1px solid #f0dc9c;border-radius:12px;padding:10px 12px;font-size:.9rem;margin:10px 0}
 @media (prefers-color-scheme:dark){.aviso{background:#2d2614;color:#f0d690;border-color:#4d4120}}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;margin:14px 0;overflow:hidden;transition:border-color .2s}
-.card.feito{border-color:var(--ok)}
 .chead{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line)}
-.chead .tit{flex:1;cursor:pointer}
+.chead .tit{flex:1}
 .ouv{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;padding:0;border-radius:50%;border:1px solid var(--line);color:var(--ink);text-decoration:none;flex:none}
 .ouv svg{width:20px;height:20px;display:block}
 .ouv:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
-.ouvTudo{display:inline-flex;align-items:center;gap:6px;margin-top:6px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;font-weight:600;font-size:.88rem}
-.tog{border:0;background:transparent;width:36px;height:36px;border-radius:50%;font-size:1.1rem;color:var(--muted);transition:transform .2s;flex:none}
-.tog:hover{background:var(--bg)}
-.card.fechado .tog{transform:rotate(-90deg)}
-.card.fechado .seg,.card.fechado details.exp{display:none}
-.card.fechado .chead{border-bottom:0}
-@media (prefers-reduced-motion:reduce){.tog{transition:none}}
 .chead .tit b{font-size:1.05rem}
 .chead .tit .he{font-family:"Frank Ruhl Libre",serif;color:var(--gold);margin-inline-start:6px;font-size:1.1rem}
 .chead .subt{display:block;font-size:.85rem;color:var(--muted);font-weight:500}
 .chead a{display:block;color:var(--muted);font-size:.82rem;text-decoration:none}
 .chead a:hover{text-decoration:underline}
-.check{border:2px solid var(--line);background:transparent;border-radius:999px;padding:6px 12px;font-weight:600;font-size:.85rem;white-space:nowrap}
-.feito .check{background:var(--ok);border-color:var(--ok);color:#fff}
 .seg{padding:12px 14px;border-bottom:1px dashed var(--line)}
 .seg:last-of-type{border-bottom:0}
 .he-t{font-family:"Frank Ruhl Libre",serif;font-size:var(--he-size);line-height:1.75;direction:rtl;text-align:right}
@@ -74,32 +62,15 @@ details.exp summary{padding:10px 14px;font-weight:600;font-size:.9rem;color:var(
 details.exp summary::-webkit-details-marker{display:none}
 details.exp summary::before{content:"💡 "}
 details.exp div{padding:0 14px 12px;line-height:1.6;font-size:.95rem}
-.pend{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin:10px 0}
-.pend h3{margin:0 0 4px;font-size:1rem}
-.pend p{margin:0 0 8px;color:var(--muted);font-size:.88rem}
-.pend .lst{display:flex;flex-wrap:wrap;gap:8px}
-.pend button{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:8px 12px;font-size:.88rem;min-height:40px}
-.pend button span{color:var(--gold);font-weight:600;margin-inline-start:4px}
-.reza{background:var(--card);border:1px solid var(--line);border-radius:16px;margin:14px 0;overflow:hidden}
-.reza summary{padding:12px 14px;font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:8px}
-.reza summary::-webkit-details-marker{display:none}
-.reza summary .he{font-family:"Frank Ruhl Libre",serif;color:var(--gold);font-size:1.1rem}
-.reza .rt{padding:0 14px 14px}
-.reza .rt .he-t{margin-bottom:8px}
-.reza .fonte{font-size:.8rem;color:var(--muted);margin-top:8px}
+.fonte{font-size:.85rem;color:var(--muted);margin-top:12px}
 .segexp{margin-top:8px;border-left:3px solid var(--gold);padding-left:10px}
 .segexp summary{font-size:.85rem;color:var(--gold);font-weight:600;cursor:pointer}
 .segexp div{font-size:calc(var(--pt-size)*.95);line-height:1.6;margin-top:4px}
 .modo-he .segexp{display:none}
-.fim{text-align:center;padding:24px 10px;display:none}
-.fim.show{display:block;animation:pop .5s ease}
-.fim .big{font-size:2.6rem}
-.fim h2{font-family:"Frank Ruhl Libre",serif;margin:.2em 0;color:var(--ok)}
-@keyframes pop{from{transform:scale(.8);opacity:0}to{transform:none;opacity:1}}
 .tabbar{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);
   display:flex;justify-content:center;gap:4px;padding:6px 8px calc(6px + env(safe-area-inset-bottom));z-index:6}
 .tabbar button{flex:1;max-width:160px;border:0;background:transparent;padding:6px;border-radius:10px;font-size:.78rem;color:var(--muted)}
-.tabbar button .i{display:block;font-size:1.25rem}
+.tabbar button svg{display:block;width:24px;height:24px;margin:0 auto 2px}
 .tabbar button.on{color:var(--brand);background:color-mix(in srgb,var(--brand) 8%,transparent);font-weight:600}
 .view{display:none}.view.on{display:block}
 .cal{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:10px}
@@ -140,13 +111,87 @@ details.exp div{padding:0 14px 12px;line-height:1.6;font-size:.95rem}
 .shab{text-align:center;padding:36px 16px;background:var(--card);border:1px solid var(--line);border-radius:16px;margin:14px 0}
 .shab .big{font-family:"Frank Ruhl Libre",serif;font-size:2.2rem;color:var(--gold)}
 .cal button.sab{background:transparent;border-style:dashed;color:var(--muted)}
+/* página do dia: os quatro blocos em volta da pergunta, como numa página do Talmud */
+.daf{margin:0 -14px;padding:16px 14px 18px;background:var(--campo);color:#fff}
+.folha{display:grid;grid-template-columns:76px minmax(0,1fr) 76px;gap:6px;max-width:560px;margin:0 auto}
+.folha .r{border:0;background:var(--campo2);color:#fff;border-radius:4px;padding:10px 6px;display:flex;align-items:center;justify-content:center;gap:2px 10px;flex-wrap:wrap;text-align:center;font-size:.85rem;line-height:1.3;min-height:58px}
+.folha .r .he{font-family:"Frank Ruhl Libre",serif;font-weight:700;font-size:1.35rem;line-height:1.1}
+.folha .r small{font-size:.8rem;opacity:.9}
+.folha .r.lado{flex-direction:column;flex-wrap:nowrap}
+.folha .r:nth-child(1),.folha .r:nth-child(5){grid-column:1/-1}
+.folha .r.ok{background:#fff;color:#15203b}
+.folha .r.novo{animation:tinta .7s ease-out}
+@keyframes tinta{from{background:var(--campo2);color:#fff}to{background:#fff;color:#15203b}}
+.folha .meio{padding:22px 10px;min-height:250px;display:flex;flex-direction:column;justify-content:center;gap:18px;text-align:center}
+.folha h1{margin:0;font-family:"Frank Ruhl Libre",serif;font-weight:500;font-size:clamp(1.45rem,6.4vw,2rem);line-height:1.18;text-wrap:balance}
+.sol{border:0;border-radius:999px;background:var(--sol);color:#15203b;font-weight:700;padding:13px 14px;min-height:48px;font-size:1rem;white-space:nowrap}
+@media (max-width:350px){.folha{grid-template-columns:62px minmax(0,1fr) 62px}.folha .r.lado{padding:10px 2px}.folha h1{font-size:1.25rem}.sol{font-size:.82rem;padding:13px 8px}}
+.daf .sob{max-width:560px;margin:14px auto 0;text-align:center;font-size:.95rem;line-height:1.45}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--sol);outline-offset:2px}
+.lista{list-style:none;margin:8px 0 0;padding:0}
+.lista li{border-bottom:1px solid var(--line)}
+.lista button,.lista a{display:flex;width:100%;align-items:center;justify-content:space-between;gap:12px;min-height:60px;padding:10px 2px;border:0;background:none;text-align:start;color:var(--ink);text-decoration:none}
+.lista b{display:block;font-size:1.05rem}
+.lista span span{color:var(--muted);font-size:.9rem}
+.lista svg{flex:none;width:20px;height:20px;color:var(--muted)}
+.pend{margin:14px 0;color:var(--muted);font-size:.92rem}
+.pend summary{min-height:44px;display:flex;align-items:center;cursor:pointer}
+.pend .lst{display:flex;flex-wrap:wrap;gap:8px}
+.pend button{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:8px 14px;min-height:44px}
+/* estudo: um bloco por vez */
+.estudando>header,.estudando>.tabbar{display:none}
+.topo{position:sticky;top:0;z-index:5;margin:0 -14px;padding:calc(8px + env(safe-area-inset-top)) 14px 8px;background:var(--bg);display:flex;align-items:center;gap:12px}
+.topo .x{border:0;background:none;width:44px;height:44px;margin-inline-start:-10px;display:grid;place-items:center;flex:none}
+.topo svg{width:24px;height:24px}
+.partes{flex:1;display:flex;gap:5px}
+.partes i{flex:1;height:6px;border-radius:3px;background:var(--line)}
+.partes i.ok{background:var(--brand)}
+.partes i.aqui{background:color-mix(in srgb,var(--brand) 45%,var(--line))}
+.passo{padding-bottom:30px}
+.passo h2{font-family:"Frank Ruhl Libre",serif;font-weight:500;font-size:1.75rem;line-height:1.2;margin:14px 0 6px;text-wrap:balance}
+.passo h2 .he{color:var(--gold);margin-inline-start:8px}
+.passo h3{font-size:1.1rem;margin:26px 0 4px}
+.passo .meta{color:var(--muted);font-size:.9rem;line-height:1.5;margin:0 0 8px}
+.passo .meta a{color:inherit}
+.passo .seg{padding:18px 0}
+.passo details.exp{margin:14px -14px 0}
+.passo .txt{font-size:calc(var(--pt-size)*1.08);line-height:1.65;max-width:38em}
+.passo .perg{font-family:"Frank Ruhl Libre",serif;font-size:1.35rem;line-height:1.35;margin:22px 0;padding:18px;background:var(--campo);color:#fff;border-radius:4px}
+.qr{border-bottom:1px solid var(--line)}
+.qr summary{padding:14px 0;min-height:48px;font-weight:600;line-height:1.45;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.qr summary::-webkit-details-marker{display:none}
+.qr summary::after{content:"Ver resposta";flex:none;color:var(--gold);font-size:.85rem;font-weight:500;line-height:1.7}
+.qr[open] summary::after{content:"Esconder"}
+.qr p{margin:0 0 16px;line-height:1.6}
+.pe{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--bg);border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom))}
+.pe div{max-width:692px;margin:0 auto;display:flex;gap:10px}
+.pe button{flex:1;min-height:50px;border-radius:999px;font-weight:700;padding:10px 14px;border:1px solid var(--line);background:var(--bg)}
+.pe .pri{background:var(--brand);color:var(--bg);border-color:var(--brand);flex:1.6}
+.passo .daf{margin-bottom:18px}
+.passo .folha .meio{min-height:170px}
+#impressao{display:none}
+@media (prefers-reduced-motion:reduce){.folha .r.novo{animation:none}}
+@media print{
+  body>*{display:none!important}
+  body>#impressao{display:block!important;color:#000;background:#fff;font:12.5pt/1.5 "Frank Ruhl Libre",serif}
+  html,body{background:#fff}
+  #impressao h1{font-size:21pt;line-height:1.15;margin:0 0 8pt}
+  #impressao h2{font-size:15pt;margin:0 0 6pt}
+  #impressao h3{font-size:13pt;margin:12pt 0 4pt}
+  #impressao .quando{margin:0 0 12pt}
+  #impressao .q{break-inside:avoid;margin:0 0 7pt}
+  #impressao .q b{display:block}
+  #impressao .nova{break-before:page}
+  #impressao .f{font-size:9.5pt;margin-top:12pt}
+  @page{margin:18mm}
+}
 </style>
 </head>
 <body>
 <header>
   <div class="hrow">
     <button class="navbtn" id="ant" aria-label="Dia anterior">‹</button>
-    <div class="datebox"><div class="g" id="dataG"></div><div class="h" id="dataH"></div></div>
+    <div class="datebox"><div class="g" id="dataG"></div><div class="h" id="dataH" dir="rtl"></div></div>
     <button class="navbtn" id="prox" aria-label="Próximo dia">›</button>
     <div class="streak" id="streak" title="Dias seguidos"></div>
   </div>
@@ -154,23 +199,29 @@ details.exp div{padding:0 14px 12px;line-height:1.6;font-size:.95rem}
 
 <div class="wrap">
   <section class="view on" id="v-hoje">
-    <div class="hero">
-      <div class="ring" id="ring"><span id="ringTxt">0/4</span></div>
-      <div><h1>חלקי בתורתך</h1><p id="sub"></p><a class="ouvTudo" id="ouvTudo" target="_blank" rel="noopener" hidden>🎧 Ouvir o estudo</a></div>
+    <div id="inicio"><div class="loading">Carregando…</div></div>
+    <ul class="lista" id="atalhos"></ul>
+    <details class="pend" id="pend" hidden></details>
+  </section>
+
+  <section class="view" id="v-estudo">
+    <div class="topo">
+      <button class="x" id="sair" aria-label="Fechar o estudo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      <div class="partes" id="partes" role="img"></div>
+      <a class="ouv" id="ouv" target="_blank" rel="noopener" aria-label="Ouvir este bloco"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1v-6h3zM3 19a2 2 0 0 0 2 2h1v-6H3z"/></svg></a>
     </div>
-    <div id="aviso"></div>
-    <div id="pend"></div>
-    <details class="reza" id="rezaAntes" hidden><summary><span>Antes do estudo</span><span class="he">יְהִי רָצוֹן</span></summary><div class="rt">
+    <div class="passo" id="passo" tabindex="-1" style="outline:0"></div>
+    <div class="pe"><div id="pe"></div></div>
+  </section>
+
+  <template id="rezaAntes">
       <div class="he-t">יְהִי רָצוֹן מִלְּפָנֶיךָ ה׳ אֱלֹהַי שֶׁלֹּא יֶאֱרַע דְּבַר תַּקָּלָה עַל יָדִי, וְלֹא אֶכָּשֵׁל בִּדְבַר הֲלָכָה, וְיִשְׂמְחוּ בִּי חֲבֵרַי, וְלֹא אוֹמַר עַל טָמֵא טָהוֹר וְלֹא עַל טָהוֹר טָמֵא, וְלֹא יִכָּשְׁלוּ חֲבֵרַי בִּדְבַר הֲלָכָה, וְאֶשְׂמַח בָּהֶם.</div>
       <div class="pt-t">Seja da Tua vontade, Eterno, meu Deus, que não aconteça nenhum tropeço por minha causa, que eu não erre em nenhuma questão de halachá, que os meus companheiros se alegrem comigo; que eu não declare puro o que é impuro, nem impuro o que é puro; que os meus companheiros não errem em questão de halachá, e que eu me alegre com eles.</div>
-      <div class="fonte">Oração de Rabi Nechunyá ben HaKaná ao entrar na casa de estudo (Berachot 28b).</div></div></details>
-    <div id="blocos"><div class="loading">Carregando…</div></div>
-    <details class="reza" id="rezaDepois" hidden><summary><span>Depois do estudo</span><span class="he">מוֹדֶה אֲנִי</span></summary><div class="rt">
+      <div class="fonte">Oração de Rabi Nechunyá ben HaKaná ao entrar na casa de estudo (Berachot 28b).</div></template>
+  <template id="rezaDepois">
       <div class="he-t">מוֹדֶה אֲנִי לְפָנֶיךָ ה׳ אֱלֹהַי שֶׁשַּׂמְתָּ חֶלְקִי מִיּוֹשְׁבֵי בֵּית הַמִּדְרָשׁ, וְלֹא שַׂמְתָּ חֶלְקִי מִיּוֹשְׁבֵי קְרָנוֹת. שֶׁאֲנִי מַשְׁכִּים וְהֵם מַשְׁכִּימִים: אֲנִי מַשְׁכִּים לְדִבְרֵי תוֹרָה, וְהֵם מַשְׁכִּימִים לִדְבָרִים בְּטֵלִים. אֲנִי עָמֵל וְהֵם עֲמֵלִים: אֲנִי עָמֵל וּמְקַבֵּל שָׂכָר, וְהֵם עֲמֵלִים וְאֵינָם מְקַבְּלִים שָׂכָר. אֲנִי רָץ וְהֵם רָצִים: אֲנִי רָץ לְחַיֵּי הָעוֹלָם הַבָּא, וְהֵם רָצִים לִבְאֵר שַׁחַת.</div>
       <div class="pt-t">Agradeço diante de Ti, Eterno, meu Deus, que puseste a minha parte entre os que se sentam na casa de estudo, e não puseste a minha parte entre os que se sentam nas esquinas. Pois eu acordo cedo e eles acordam cedo: eu acordo cedo para as palavras de Torá, e eles acordam cedo para coisas vãs. Eu me esforço e eles se esforçam: eu me esforço e recebo recompensa, e eles se esforçam e não recebem recompensa. Eu corro e eles correm: eu corro para a vida do Mundo Vindouro, e eles correm para o poço da destruição.</div>
-      <div class="fonte">Oração de Rabi Nechunyá ben HaKaná ao sair da casa de estudo (Berachot 28b).</div></div></details>
-    <div class="fim" id="fim"><div class="big">🎉</div><h2>יישר כח!</h2><p>Estudo do dia completo. Até amanhã!</p></div>
-  </section>
+      <div class="fonte">Oração de Rabi Nechunyá ben HaKaná ao sair da casa de estudo (Berachot 28b).</div></template>
 
   <section class="view" id="v-hist">
     <div class="stats">
@@ -182,7 +233,7 @@ details.exp div{padding:0 14px 12px;line-height:1.6;font-size:.95rem}
       <button class="navbtn" id="mAnt">‹</button><b id="mTit"></b><button class="navbtn" id="mProx">›</button>
     </div>
     <div class="cal" id="cal"></div>
-    <p class="small" style="margin-top:14px">Toque num dia para abrir o estudo dele. Verde = completo, verde claro = parcial.</p>
+    <p class="small" style="margin-top:14px">Toque num dia para abrir o estudo dele. Verde = completo, verde claro = parcial. Os dois contam para a sequência.</p>
   </section>
 
   <section class="view" id="v-conf">
@@ -228,7 +279,7 @@ details.exp div{padding:0 14px 12px;line-height:1.6;font-size:.95rem}
       <b>Programa diário</b><br>
       Mishná: em sequência, 2 mishnayot por dia, desde Meguilá 1:1 · Guemará: em sequência desde Berachot 2a (~120 palavras por dia) · Halachá: Peninei Halachá, uma seção por dia (até 25/12 o livro de Shabat; desde 27/12, Likutim I — leis do estudo de Torá) · Chumash: a aliyá do dia da parashá (na sexta, a 6ª e a 7ª, para fechar a parashá). Na Guemará, cada trecho tem uma explicação baseada no comentário do Rav Steinsaltz. Antes e depois do estudo: as rezas de Rabi Nechunyá ben HaKaná (Berachot 28b).<br>
       No Shabat não há estudo: a Guemará e o Peninei continuam no domingo de onde pararam.<br>
-      Dias que ficaram para trás aparecem em “Ficou para trás”, na tela de hoje. Termos sublinhados abrem o glossário. Toque no título de um bloco (ou na setinha) para recolher ou expandir; ao marcar como estudado, ele se recolhe sozinho. O 🎧 abre o bloco em áudio no Claude (voz do Claude, velocidade 1 a 1,5×).<br><br>
+      Um bloco estudado já mantém a sequência; com os quatro, o dia fica completo. Dias com blocos por estudar ficam no fim da tela de hoje. Termos sublinhados abrem o glossário. O fone de ouvido abre o bloco em áudio no Claude (voz do Claude, velocidade 1 a 1,5×). Na sexta há também um dvar Torá para a mesa e perguntas para as crianças, com uma folha para imprimir antes do Shabat.<br><br>
       <b>Fontes</b><br>
       Textos e calendário: <a href="https://www.sefaria.org" target="_blank" rel="noopener">Sefaria</a>. Hebraico: Torat Emet (CC-BY-NC), William Davidson Edition (CC-BY-NC), Peninei Halachá — Yeshivat Har Brachá (CC-BY-NC) e Tanach with Nikkud (domínio público).
       Tradução e explicações em português: geradas com IA a partir do original e de traduções de referência — confira sempre com o texto e com um rav.
@@ -238,10 +289,12 @@ details.exp div{padding:0 14px 12px;line-height:1.6;font-size:.95rem}
 
 <div class="sheet" id="glo" role="dialog" aria-modal="true"><div><h3><span id="gloT"></span><span class="he" id="gloH"></span></h3><p id="gloD"></p><button id="gloX">Fechar</button></div></div>
 
+<div id="impressao"></div>
+
 <nav class="tabbar">
-  <button data-v="hoje" class="on"><span class="i">📖</span>Estudo</button>
-  <button data-v="hist"><span class="i">📅</span>Histórico</button>
-  <button data-v="conf"><span class="i">⚙️</span>Ajustes</button>
+  <button data-v="hoje" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c-2-1.5-5-2-9-2v14c4 0 7 .5 9 2 2-1.5 5-2 9-2V4c-4 0-7 .5-9 2zM12 6v14"/></svg>Estudo</button>
+  <button data-v="hist"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Histórico</button>
+  <button data-v="conf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg>Ajustes</button>
 </nav>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.39.7/dist/umd/supabase.min.js"></script>
@@ -287,7 +340,6 @@ function aplicaRemoto(x) {
 }
 function redesenha(diaMudou) {
   salva(); atualiza();
-  document.querySelectorAll('.card').forEach(c => recolhe(c, feitos(dia).includes(c.dataset.id)));
   if (document.getElementById('v-hist').classList.contains('on')) calendario();
 }
 function aoVivo() {                                       // recebe na hora o que outro aparelho marcar
@@ -358,14 +410,15 @@ const feitos = d => st.feitos[d] || [];
 const ehShabat = d => deIso(d).getDay() === 6;
 const anterior = d => { do d = soma(d, -1); while (ehShabat(d)); return d; };   // dia de estudo anterior
 const completo = d => feitos(d).length >= N;
+const estudou = d => feitos(d).length > 0;             // um bloco já mantém a sequência
 function sequencia() {
   let n = 0, d = HOJE;
-  if (ehShabat(d) || !completo(d)) d = anterior(d);   // hoje ainda não conta, mas não quebra; Shabat não conta
-  while (d >= INICIO && completo(d)) { n++; d = anterior(d); }
+  if (ehShabat(d) || !estudou(d)) d = anterior(d);   // hoje ainda não conta, mas não quebra; Shabat não conta
+  while (d >= INICIO && estudou(d)) { n++; d = anterior(d); }
   return n;
 }
 function recorde() {
-  const dias = Object.keys(st.feitos).filter(completo).sort();
+  const dias = Object.keys(st.feitos).filter(estudou).sort();
   let rec = 0, cur = 0, ant = null;
   for (const d of dias) { cur = (ant && anterior(d) === ant) ? cur + 1 : 1; rec = Math.max(rec, cur); ant = d; }
   return rec;
@@ -391,7 +444,7 @@ fetch('conteudo/glossario.json', { cache: 'no-cache' }).then(r => r.json()).then
   const porNome = new Map(nomes.map(([n, i]) => [n.toLowerCase(), i]));
   const alt = nomes.map(([n]) => n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|');
   reGlo = { re: new RegExp(`(?<![\\p{L}'])(${alt})(?![\\p{L}])`, 'giu'), porNome };
-  if (atual && !ehShabat(dia)) mostra(dia);
+  if (passo) abre(passo, true);
 }).catch(() => {});
 // marca a 1ª ocorrência de cada termo por bloco ('usados' é compartilhado entre os trechos do bloco)
 function glosa(texto, usados) {
@@ -412,122 +465,191 @@ function abreGlossario(i) {
 const fechaGlo = () => $('#glo').classList.remove('on');
 document.getElementById('gloX').onclick = fechaGlo;
 document.getElementById('glo').onclick = e => { if (e.target.id === 'glo') fechaGlo(); };
-addEventListener('keydown', e => { if (e.key === 'Escape') fechaGlo(); });
+addEventListener('keydown', e => { if (e.key === 'Escape') { if ($('#glo').classList.contains('on')) fechaGlo(); else if (passo) sai(); } });
 
 // ---------- render ----------
 const TAM = [[1.15,.92],[1.35,1],[1.6,1.1],[1.9,1.2]];
 function aplicaPrefs() {
   document.documentElement.style.setProperty('--he-size', TAM[st.tam][0]+'rem');
   document.documentElement.style.setProperty('--pt-size', TAM[st.tam][1]+'rem');
-  document.body.className = 'modo-' + st.modo;
+  document.body.classList.remove('modo-ambos', 'modo-he', 'modo-pt'); document.body.classList.add('modo-' + st.modo);
   for (const [id, v] of [['#modo', st.modo], ['#tam', String(st.tam)], ['#expl', st.expl]])
     document.querySelectorAll(id + ' button').forEach(b => b.classList.toggle('on', b.dataset.v === v));
 }
 
-let atual = null;
+let atual = null, passo = null, recem = null;
+const SETA = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>';
+const plural = (n, um, varios) => `${n} ${n === 1 ? um : varios}`;
+const blocoDe = id => atual.blocos.find(b => b.id === id);
+const faltam = () => atual.blocos.filter(b => !feitos(dia).includes(b.id));
+
+// tempo estimado de leitura, conforme o que está sendo exibido (hebraico, português ou os dois)
+const palavras = l => l.join(' ').split(/\s+/).length;
+const minutos = b => Math.max(1, Math.round((st.modo === 'pt' ? 0 : palavras(b.he) / 110) + (st.modo === 'he' ? 0 : palavras(b.pt) / 200)));
+
 async function mostra(d) {
-  dia = d;
+  dia = d; atual = null; passo = null; recem = null;
   history.replaceState(null, '', d === HOJE ? location.pathname : `?d=${d}`);
   $('#dataG').textContent = d === HOJE ? 'Hoje, ' + deIso(d).toLocaleDateString('pt-BR', { day:'numeric', month:'long' }) : fmtG(d);
   $('#dataH').textContent = fmtH(d);
   $('#prox').disabled = d >= HOJE;
   $('#ant').disabled = d <= INICIO;
-  $('#blocos').innerHTML = '<div class="loading">Carregando…</div>'; $('#ouvTudo').hidden = true;
-  $('#rezaAntes').hidden = true; $('#rezaDepois').hidden = true;
-  $('#aviso').innerHTML = ''; $('#fim').classList.remove('show');
+  document.body.classList.toggle('sexta', deIso(d).getDay() === 5);
+  $('#inicio').innerHTML = '<div class="loading">Carregando…</div>'; $('#atalhos').innerHTML = '';
+  atualiza();
   if (d < INICIO) {
     const ini = deIso(INICIO).toLocaleDateString('pt-BR', { weekday:'long', day:'numeric', month:'long' });
-    $('#blocos').innerHTML = `<div class="aviso">O programa de estudo começa no ${ini}. Até lá, שבת שלום!</div>`;
-    $('#sub').textContent = ''; $('#ring').style.setProperty('--p', 0); $('#ringTxt').textContent = `0/${N}`;
+    $('#inicio').innerHTML = `<div class="aviso">O programa de estudo começa no ${ini}. Até lá, שבת שלום!</div>`;
     return;
   }
   if (ehShabat(d)) {
-    $('#blocos').innerHTML = `<div class="shab"><div class="big">שבת שלום</div><p>No Shabat não há estudo no app.<br>O programa continua no domingo, de onde parou.</p></div>`;
-    $('#sub').textContent = ''; $('#ring').style.setProperty('--p', 0); $('#ringTxt').textContent = '—'; pendentes();
+    $('#inicio').innerHTML = `<div class="shab"><div class="big">שבת שלום</div><p>No Shabat não há estudo no app.<br>O programa continua no domingo, de onde parou.</p></div>`;
     return;
   }
-  try { atual = await carrega(d); }
-  catch { $('#blocos').innerHTML = `<div class="aviso">O estudo deste dia ainda não foi preparado. Enquanto isso, as leituras do dia estão na <a href="https://www.sefaria.org/texts" target="_blank" rel="noopener">Sefaria</a>.</div>`; $('#sub').textContent = ''; return; }
+  let x;
+  try { x = await carrega(d); }
+  catch { if (dia === d) $('#inicio').innerHTML = `<div class="aviso">O estudo deste dia ainda não foi preparado. Enquanto isso, as leituras do dia estão na <a href="https://www.sefaria.org/texts" target="_blank" rel="noopener">Sefaria</a>.</div>`; return; }
   if (dia !== d) return;
-  $('#ouvTudo').href = `${OUVIR}#d-${d}`; $('#ouvTudo').hidden = false;
-  $('#rezaAntes').hidden = false; $('#rezaDepois').hidden = false;
-  $('#rezaAntes').open = feitos(d).length === 0;       // antes de começar, a reza aparece aberta
-  $('#rezaDepois').open = completo(d);
-  $('#sub').textContent = atual.parasha ? `Parashat ${atual.parasha.en} · פרשת ${atual.parasha.he}` : '';
-    $('#blocos').innerHTML = atual.blocos.map(b => `
-    <article class="card" data-id="${b.id}">
-      <div class="chead">
-        <div class="tit"><b>${esc(b.titulo)}</b><span class="he">${esc(b.tituloHe)}</span>${b.subtitulo ? `<span class="subt">${esc(b.subtitulo)}</span>` : ''}
-          <a href="https://www.sefaria.org/${encodeURIComponent(b.ref.replace(/ /g,'_'))}?lang=bi" target="_blank" rel="noopener">${esc(b.ref)} · ${esc(b.heRef)} ↗</a>
-          ${b.avanco ? `<div class="av">${esc(b.avanco.texto)} · ${esc(b.avanco.pct)}%<i style="--p:${Number(b.avanco.pct) || 0}"></i></div>` : ''}</div>
-        <a class="ouv" href="${OUVIR}#d-${d}-${b.id}" target="_blank" rel="noopener" aria-label="Ouvir ${esc(b.titulo)}" title="Ouvir"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1v-6h3zM3 19a2 2 0 0 0 2 2h1v-6H3z"/></svg></a>
-        <button class="check"></button>
-        <button class="tog" aria-label="Recolher ou expandir" aria-expanded="true">▾</button>
-      </div>
-      ${(u => b.he.map((h, i) => `<div class="seg"><div class="he-t">${esc(h)}</div>${b.pt[i] ? `<div class="pt-t">${glosa(b.pt[i], u)}</div>` : ''}${b.ptExp && b.ptExp[i] ? `<details class="segexp"><summary>Explicação do trecho</summary><div>${glosa(b.ptExp[i], u)}</div></details>` : ''}</div>`).join('')
-        + (b.explicacao ? `<details class="exp" ${st.expl==='abertas'?'open':''}><summary>Explicação</summary><div>${glosa(b.explicacao, u)}</div></details>` : ''))(new Set())}
-    </article>`).join('');
-  document.querySelectorAll('.card .check').forEach(btn => btn.onclick = () => marca(btn.closest('.card').dataset.id));
-  document.querySelectorAll('.card').forEach(c => {
-    const alterna = () => recolhe(c, !c.classList.contains('fechado'));
-    c.querySelector('.tog').onclick = alterna;
-    c.querySelector('.tit').onclick = e => { if (!e.target.closest('a, .gl')) alterna(); };
-    recolhe(c, feitos(d).includes(c.dataset.id));          // blocos já estudados abrem recolhidos
-  });
-  document.querySelectorAll('.card .gl').forEach(g => g.onclick = () => abreGlossario(+g.dataset.g));
-  atualiza();
+  atual = x; atualiza();
 }
 
-function recolhe(card, fechar) {
-  card.classList.toggle('fechado', fechar);
-  card.querySelector('.tog').setAttribute('aria-expanded', String(!fechar));
+// A página do dia: os quatro blocos em volta, o centro com o texto recebido. Bloco estudado fica branco.
+function folha(centro) {
+  const f = feitos(dia);
+  const [a, b, c, d] = atual.blocos.map((x, i) => `<button class="r ${i === 1 || i === 2 ? 'lado' : ''} ${f.includes(x.id) ? 'ok' : ''} ${x.id === recem ? 'novo' : ''}" data-abre="${x.id}">
+      <span class="he">${esc(x.tituloHe)}</span><span>${esc(x.titulo)}</span><small>${f.includes(x.id) ? 'estudado' : minutos(x) + ' min'}</small></button>`);
+  return `<div class="folha">${a}${b}<div class="meio">${centro}</div>${c}${d}</div>`;
+}
+function ligaAbre(el) { el.querySelectorAll('[data-abre]').forEach(b => b.onclick = () => entraEstudo(b.dataset.abre)); }
+
+function fraseSequencia() {
+  const s = sequencia();
+  if (dia !== HOJE) return completo(dia) ? 'Dia completo.' : 'Você pode estudar este dia quando quiser.';
+  if (completo(HOJE)) return `Dia completo. ${plural(s, 'dia', 'dias seguidos')} de estudo.`;
+  if (estudou(HOJE)) return `${plural(s, 'dia', 'dias seguidos')} de estudo. O que vier agora completa o dia.`;
+  return s ? `${plural(s, 'dia', 'dias seguidos')} de estudo. Um bloco hoje já mantém a sequência.` : 'Um bloco por dia já faz uma sequência.';
+}
+
+function inicio() {
+  const resta = faltam(), g = atual.gancho;
+  // enquanto a pergunta do dia não foi respondida, o botão leva ao bloco que a responde
+  const alvo = resta.find(b => b.id === g?.bloco) || resta[0];
+  const pergunta = g?.pergunta || (alvo ? `${alvo.titulo} de hoje` : 'Estudo de hoje');
+  const titulo = !resta.length ? 'יישר כח!' : g && alvo.id !== g.bloco ? `A seguir: ${alvo.titulo}` : pergunta;
+  $('#inicio').innerHTML = `<div class="daf">${folha(`<h1 dir="auto">${esc(titulo).replace(/-/g, '\u2011')}</h1>${alvo ? `<div><button class="sol" data-abre="${alvo.id}">${resta.length === N ? 'Descobrir' : 'Continuar'} em ${minutos(alvo)} min</button></div>` : ''}`)}
+    <p class="sob">${esc(fraseSequencia())}</p></div>`;
+  const linha = (atrib, t, sub) => `<li><button ${atrib}><span><b>${t}</b><span>${esc(sub)}</span></span>${SETA}</button></li>`;
+  $('#atalhos').innerHTML = (atual.mesa ? linha('data-abre="mesa"', 'Dvar Torá para a mesa', atual.mesa.titulo) : '')
+    + (atual.criancas ? linha('data-abre="criancas"', 'Perguntas para as crianças', `${atual.criancas.pequenos.length} para os pequenos, ${atual.criancas.maiores.length} para os maiores`) : '')
+    + `<li><a href="${OUVIR}#d-${dia}" target="_blank" rel="noopener"><span><b>Ouvir o estudo</b><span>Os quatro blocos em áudio</span></span>${SETA}</a></li>`;
+  ligaAbre($('#v-hoje'));
+}
+
+// ---------- estudo, um passo por vez ----------
+// passos: 'antes' (reza), id de um bloco, 'feito', 'depois' (reza final), 'mesa', 'criancas'
+let alvoDepois = null, empilhou = false;
+function entraEstudo(p) {
+  if (!passo) { try { history.pushState({ estudo: 1 }, ''); empilhou = true; } catch { empilhou = false; } }
+  if (blocoDe(p) && !estudou(dia) && !passo) { alvoDepois = p; p = 'antes'; }   // a reza abre o estudo do dia
+  abre(p);
+}
+function fecha() { passo = null; recem = null; aba('hoje'); atualiza(); }
+function sai() { if (empilhou) history.back(); else fecha(); }                     // o "voltar" do celular também fecha
+addEventListener('popstate', () => { empilhou = false; if (passo) fecha(); });
+
+const itens = (l) => l.map(x => `<details class="qr"><summary>${esc(x.p)}</summary><p>${esc(x.r)}</p></details>`).join('');
+function telaBloco(b) {
+  const u = new Set();
+  const perg = atual.gancho?.bloco === b.id ? `<p class="perg">${esc(atual.gancho.pergunta)}</p>` : '';
+  return `<h2>${esc(b.titulo)}<span class="he">${esc(b.tituloHe)}</span></h2>
+    <p class="meta">${b.subtitulo ? esc(b.subtitulo) + '<br>' : ''}<a href="https://www.sefaria.org/${encodeURIComponent(b.ref.replace(/ /g,'_'))}?lang=bi" target="_blank" rel="noopener">${esc(b.ref)}</a>, cerca de ${minutos(b)} min</p>
+    ${b.avanco ? `<div class="av">${esc(b.avanco.texto)}, ${esc(b.avanco.pct)}%<i style="--p:${Number(b.avanco.pct) || 0}"></i></div>` : ''}${perg}
+    ${b.he.map((h, i) => `<div class="seg"><div class="he-t">${esc(h)}</div>${b.pt[i] ? `<div class="pt-t">${glosa(b.pt[i], u)}</div>` : ''}${b.ptExp && b.ptExp[i] ? `<details class="segexp"><summary>Explicação do trecho</summary><div>${glosa(b.ptExp[i], u)}</div></details>` : ''}</div>`).join('')}
+    ${b.explicacao ? `<details class="exp" ${st.expl === 'abertas' ? 'open' : ''}><summary>Explicação</summary><div>${glosa(b.explicacao, u)}</div></details>` : ''}`;
+}
+function telaMesa(m) {
+  return `<h2>${esc(m.titulo)}</h2><p class="meta">Dvar Torá para a mesa, parashat ${esc(atual.parasha.en)}</p>
+    <div class="txt">${m.texto.map(t => `<p>${esc(t)}</p>`).join('')}</div>
+    <p class="perg">${esc(m.pergunta)}</p><p class="fonte">Fontes: ${m.fontes.map(esc).join('; ')}.</p>`;
+}
+function telaCriancas(c) {
+  return `<h2>Perguntas para as crianças</h2><p class="meta">Parashat ${esc(atual.parasha.en)}</p>
+    <h3>Para os pequenos</h3>${itens(c.pequenos)}<h3>Para os maiores</h3>${itens(c.maiores)}
+    <p class="perg">${esc(c.conversa)}</p>`;
+}
+const PODE_IMPRIMIR = typeof window.print === 'function';
+function imprime() {
+  const m = atual.mesa, c = atual.criancas;
+  const qs = l => l.map(x => `<div class="q"><b>${esc(x.p)}</b>${esc(x.r)}</div>`).join('');
+  $('#impressao').innerHTML = `${m ? `<h1>${esc(m.titulo)}</h1><p class="quando">Parashat ${esc(atual.parasha.en)}, ${esc(fmtG(dia))}</p>${m.texto.map(t => `<p>${esc(t)}</p>`).join('')}<h3>Para conversar na mesa</h3><p>${esc(m.pergunta)}</p><p class="f">Fontes: ${m.fontes.map(esc).join('; ')}.</p>` : ''}
+    ${c ? `<div class="${m ? 'nova' : ''}"><h2>Perguntas para as crianças</h2><h3>Para os pequenos</h3>${qs(c.pequenos)}<h3>Para os maiores</h3>${qs(c.maiores)}<h3>Para conversar</h3><p>${esc(c.conversa)}</p></div>` : ''}`;
+  window.print();
+}
+
+function abre(p, mesmoLugar) {
+  passo = p;
+  const b = blocoDe(p), f = feitos(dia), resta = faltam(), prox = resta[0];
+  const el = $('#passo'), pe = $('#pe');
+  const botoes = l => { pe.innerHTML = l.map(([t, , pri]) => `<button class="${pri ? 'pri' : ''}">${esc(t)}</button>`).join(''); [...pe.children].forEach((x, i) => x.onclick = l[i][1]); };
+  $('#ouv').hidden = !b; if (b) $('#ouv').href = `${OUVIR}#d-${dia}-${b.id}`;
+  $('#partes').innerHTML = atual.blocos.map(x => `<i class="${f.includes(x.id) ? 'ok' : x.id === p ? 'aqui' : ''}"></i>`).join('');
+  $('#partes').setAttribute('aria-label', `${f.length} de ${N} blocos estudados`);
+  if (p === 'antes') {
+    el.innerHTML = '<h2>Antes do estudo</h2>' + $('#rezaAntes').innerHTML;
+    botoes([[`Começar: ${blocoDe(alvoDepois).titulo}`, () => abre(alvoDepois), 1]]);
+  } else if (b) {
+    el.innerHTML = telaBloco(b);
+    botoes(f.includes(p)
+      ? [['Desmarcar', () => { marca(p); abre(p, true); }], prox ? [`Seguir: ${prox.titulo}`, () => abre(prox.id), 1] : ['Fechar', sai, 1]]
+      : [['Terminei este bloco', () => { marca(p); recem = p; abre('feito'); }, 1]]);
+  } else if (p === 'feito') {
+    const t = resta.length ? `${plural(f.length, 'bloco estudado', 'blocos estudados')}` : 'יישר כח!';
+    el.innerHTML = `<div class="daf">${folha(`<h1 dir="auto">${t}</h1>`)}<p class="sob">${esc(fraseSequencia())}</p></div>
+      <p class="txt">${resta.length ? `Se tiver mais ${plural(minutos(prox), 'minuto', 'minutos')}, ${esc(prox.titulo)} vem agora. Se não, o que você estudou já conta.` : 'Os quatro blocos de hoje estão estudados.'}</p>`;
+    ligaAbre(el); recem = null;
+    botoes(resta.length ? [['Parar por hoje', () => abre('depois')], [`Seguir: ${prox.titulo}`, () => abre(prox.id), 1]] : [['Reza final', () => abre('depois'), 1]]);
+    navigator.vibrate?.(40);
+  } else if (p === 'depois') {
+    el.innerHTML = '<h2>Depois do estudo</h2>' + $('#rezaDepois').innerHTML;
+    botoes([['Concluir', sai, 1]]);
+  } else {
+    el.innerHTML = p === 'mesa' ? telaMesa(atual.mesa) : telaCriancas(atual.criancas);
+    const outro = p === 'mesa' ? atual.criancas && ['Para as crianças', () => abre('criancas')] : atual.mesa && ['Dvar Torá', () => abre('mesa')];
+    botoes([...(outro ? [outro] : []), PODE_IMPRIMIR ? ['Imprimir para o Shabat', imprime, 1] : ['Fechar', sai, 1]]);
+  }
+  el.querySelectorAll('.gl').forEach(g => g.onclick = () => abreGlossario(+g.dataset.g));
+  document.body.classList.add('estudando');
+  document.querySelectorAll('.view').forEach(v => v.classList.toggle('on', v.id === 'v-estudo'));
+  if (!mesmoLugar) { scrollTo(0, 0); el.focus({ preventScroll: true }); }
 }
 
 function marca(id) {
-  const f = new Set(feitos(dia)); const antes = completo(dia);
+  const f = new Set(feitos(dia));
   f.has(id) ? f.delete(id) : f.add(id);
   st.feitos[dia] = [...f]; if (!f.size) delete st.feitos[dia];
   sujo(dia); salva(); agendaEnvio(); atualiza();
-  const card = document.querySelector(`.card[data-id="${id}"]`);
-  if (card) recolhe(card, f.has(id));                       // marcou: recolhe; desmarcou: abre
-  if (f.size === 1 && f.has(id)) $('#rezaAntes').open = false;
-  if (!antes && completo(dia)) { $('#rezaDepois').open = true; $('#fim').classList.add('show'); $('#rezaDepois').scrollIntoView({ behavior:'smooth', block:'start' }); navigator.vibrate?.(60); }
-  else if (f.has(id)) {
-    const prox = [...document.querySelectorAll('.card')].find(c => !feitos(dia).includes(c.dataset.id));
-    prox?.scrollIntoView({ behavior:'smooth', block:'start' });
-  }
 }
 
 // Dias anteriores com blocos ainda não estudados (desde o primeiro uso, últimos 30 dias)
 let indice = [];
 fetch('conteudo/indice.json', { cache: 'no-cache' }).then(r => r.json()).then(x => { indice = x; pendentes(); }).catch(() => {});
 function pendentes() {
-  const el = $('#pend');
-  const usados = Object.keys(st.feitos).sort();
-  if (dia !== HOJE || !usados.length) { el.innerHTML = ''; return; }
-  const desde = [usados[0], soma(HOJE, -30)].sort()[1];
-  const lista = indice.filter(d => d >= desde && d < HOJE && feitos(d).length < N);
-  if (!lista.length) { el.innerHTML = ''; return; }
+  const el = $('#pend'), usados = Object.keys(st.feitos).sort();
+  const desde = [usados[0] || HOJE, soma(HOJE, -30)].sort()[1];
+  const lista = dia !== HOJE ? [] : indice.filter(d => d >= desde && d < HOJE && feitos(d).length < N);
+  el.hidden = !lista.length;
+  if (!lista.length) return;
   const curto = d => deIso(d).toLocaleDateString('pt-BR', { weekday:'short', day:'2-digit', month:'2-digit' }).replace('.', '');
-  el.innerHTML = `<div class="pend"><h3>Ficou para trás</h3><p>Dá para estudar e marcar depois — o dia conta como completo quando todos os blocos forem marcados.</p>
-    <div class="lst">${lista.slice(-10).reverse().map(d => `<button data-d="${d}">${curto(d)}<span>${N - feitos(d).length === 1 ? 'falta 1' : 'faltam ' + (N - feitos(d).length)}</span></button>`).join('')}</div></div>`;
+  el.innerHTML = `<summary>Se quiser, dá para completar ${plural(lista.length, 'dia anterior', 'dias anteriores')}</summary>
+    <div class="lst">${lista.slice(-10).reverse().map(d => `<button data-d="${d}">${curto(d)}</button>`).join('')}</div>`;
   el.querySelectorAll('button').forEach(b => b.onclick = () => { mostra(b.dataset.d); scrollTo(0, 0); });
 }
 
 function atualiza() {
   pendentes();
-  const f = feitos(dia);
-  document.querySelectorAll('.card').forEach(c => {
-    const ok = f.includes(c.dataset.id);
-    c.classList.toggle('feito', ok);
-    c.querySelector('.check').textContent = ok ? '✓ Estudei' : 'Marcar';
-  });
-  $('#ring').style.setProperty('--p', f.length / N * 100);
-  $('#ringTxt').textContent = `${f.length}/${N}`;
-  $('#fim').classList.toggle('show', completo(dia));
-  if (ehShabat(dia)) $('#ringTxt').textContent = '—';
   const s = sequencia();
   $('#streak').textContent = s ? `🔥 ${s}` : '';
+  if (atual) inicio();
 }
 
 // ---------- histórico ----------
@@ -553,19 +675,20 @@ $('#mProx').onclick = () => { const d = deIso(mes + '-01'); d.setMonth(d.getMont
 
 // ---------- navegação ----------
 function aba(v) {
+  document.body.classList.remove('estudando');
   document.querySelectorAll('.tabbar button').forEach(b => b.classList.toggle('on', b.dataset.v === v));
   document.querySelectorAll('.view').forEach(s => s.classList.toggle('on', s.id === 'v-' + v));
   if (v === 'hist') calendario();
   scrollTo(0, 0);
 }
 document.querySelectorAll('.tabbar button').forEach(b => b.onclick = () => aba(b.dataset.v));
+$('#sair').onclick = sai;
 $('#ant').onclick = () => dia > INICIO && mostra(soma(dia, -1));
 $('#prox').onclick = () => dia < HOJE && mostra(soma(dia, 1));
 
 for (const [id, k, conv] of [['#modo','modo',String], ['#tam','tam',Number], ['#expl','expl',String]])
   document.querySelectorAll(id + ' button').forEach(b => b.onclick = () => {
-    st[k] = conv(b.dataset.v); salva(); aplicaPrefs();
-    if (k === 'expl') document.querySelectorAll('details.exp').forEach(x => x.open = st.expl === 'abertas');
+    st[k] = conv(b.dataset.v); salva(); aplicaPrefs(); atualiza();
   });
 
 $('#exp').onclick = () => {

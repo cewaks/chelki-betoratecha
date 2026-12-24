@@ -1,5 +1,5 @@
 // Cache: app offline; conteúdo do dia busca da rede primeiro e guarda cópia
-const V = 'chelki-v3';
+const V = 'chelki-v4';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon.svg'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => c.addAll(SHELL))); self.skipWaiting(); });
 self.addEventListener('activate', e => {

@@ -1,0 +1,74 @@
+{
+ "2026-12-24": { "gancho": { "bloco": "guemara", "pergunta": "O rei David se levantava à meia-noite ou já ao anoitecer?" } },
+ "2026-12-25": {
+  "gancho": { "bloco": "guemara", "pergunta": "Até a meia-noite, David dormia como um cavalo. E depois dela?" },
+  "mesa": {
+   "titulo": "O mesmo poço, visto de dois lados",
+   "texto": [
+    "Yaakov morre, a família o enterra em Chevron e volta para o Egito. E de repente os irmãos de Yossef ficam com medo: \"Talvez Yossef nos odeie e nos devolva todo o mal que lhe fizemos\" (Bereshit 50:15). Mas eles já viviam em paz havia dezessete anos. O que mudou?",
+    "O Midrash conta uma cena que não está escrita na Torá. Na volta do enterro, Yossef saiu do caminho e foi até o poço onde os irmãos o tinham jogado quando era jovem. Os irmãos viram e pensaram: ele não esqueceu. Agora que o pai morreu, vai se vingar.",
+    "Só que Yossef tinha ido até lá para dizer uma bênção: \"Bendito Aquele que me fez um milagre neste lugar.\" Os irmãos olharam para o poço e viram a culpa deles. Yossef olhou para o mesmo poço e viu o lugar onde Deus o salvou.",
+    "É isso que ele responde quando os irmãos se ajoelham diante dele: \"Vós pensastes mal contra mim; Deus o pensou para o bem\" (50:20). Yossef não diz que o que fizeram foi certo, nem finge que não doeu. Ele escolhe qual história contar sobre o que viveu. E não para nas palavras: promete sustentar os irmãos e os filhos deles, \"e falou ao coração deles\".",
+    "Todos nós temos algum poço no passado. Não dá para mudar o que aconteceu ali. Dá para voltar a ele e perguntar: o que nasceu daquilo? Quem me ajudou a sair? O livro de Bereshit começou com dois irmãos, Káyin e Hével, que não souberam viver juntos. Ele se encerra com irmãos que se reconciliam. Chazak, chazak venitchazek. Shabat shalom!"
+   ],
+   "pergunta": "Que momento difícil você hoje consegue olhar e agradecer por algo que veio dele?",
+   "fontes": ["Bereshit 50:15-21", "Bereshit Rabá 100:8", "Midrash Tanchuma, Vayechi", "Chizkuni sobre Bereshit 50:15"]
+  },
+  "criancas": {
+   "pequenos": [
+    { "p": "Quantos filhos homens Yaakov tinha?", "r": "Doze! Deles vieram as doze tribos de Israel." },
+    { "p": "Yaakov comparou alguns filhos com animais. Quem era o leão?", "r": "Yehudá. O leão é forte e corajoso, e da família de Yehudá veio o rei David." },
+    { "p": "E quem era a gazela, que corre bem rápido?", "r": "Naftali." },
+    { "p": "Como se chamavam os dois filhos de Yossef?", "r": "Efraim e Menashe. Na sexta à noite, muitos pais abençoam os filhos dizendo: \"Que Deus te faça como Efraim e como Menashe.\"" },
+    { "p": "Os irmãos foram maus com Yossef. O que Yossef fez no final?", "r": "Não se vingou. Falou com carinho e prometeu cuidar deles e dos filhos deles." }
+   ],
+   "maiores": [
+    { "p": "Por que Yaakov cruzou as mãos quando abençoou Efraim e Menashe?", "r": "Para pôr a mão direita sobre Efraim, que era o mais novo. Yossef tentou corrigir, mas Yaakov disse: \"Eu sei, meu filho, eu sei.\" (Bereshit 48:14-19)" },
+    { "p": "Quantos anos Yaakov viveu no Egito?", "r": "Dezessete. É a mesma idade que Yossef tinha quando a história dele com os irmãos começou. (47:28 e 37:2)" },
+    { "p": "Onde Yaakov pediu para ser enterrado, e quem já estava lá?", "r": "Na gruta de Machpelá, em Chevron. Lá estavam Avraham e Sará, Yitschak e Rivká, e Leá. (49:29-31)" },
+    { "p": "Por que os irmãos ficaram com medo de Yossef depois do enterro?", "r": "Acharam que ele só tinha sido bom por causa do pai. O Midrash conta que eles o viram parar no poço, mas ele estava lá para agradecer a Deus." },
+    { "p": "O que Yossef fez os irmãos jurarem antes de morrer? Quem cumpriu a promessa?", "r": "Que levariam os seus ossos para a Terra de Israel. Quem os levou na saída do Egito foi Moshé. (50:25 e Shemot 13:19)" }
+   ],
+   "conversa": "Se um irmão ou um amigo te magoou e depois pediu desculpas, o que ajuda você a perdoar de verdade?"
+  }
+ },
+ "2026-12-27": { "gancho": { "bloco": "guemara", "pergunta": "Como uma harpa acordava o rei David à meia-noite?" } },
+ "2026-12-28": { "gancho": { "bloco": "guemara", "pergunta": "Se Moshé sabia a hora exata, por que disse \"cerca da meia-noite\"?" } },
+ "2026-12-29": { "gancho": { "bloco": "guemara", "pergunta": "O que o rei David fazia sem vergonha nenhuma, mesmo sendo rei?" } },
+ "2026-12-30": { "gancho": { "bloco": "chumash", "pergunta": "O que Moshé fez antes de Deus chamá-lo da sarça?" } },
+ "2026-12-31": { "gancho": { "bloco": "chumash", "pergunta": "O que Deus responde a quem diz que não sabe falar?" } },
+ "2027-01-01": {
+  "gancho": { "bloco": "mishna", "pergunta": "Quantos anos-novos existem no calendário judaico?" },
+  "mesa": {
+   "titulo": "O nome que ficou",
+   "texto": [
+    "O livro se chama Shemot, \"Nomes\", e começa com uma lista de nomes. Mas quando nasce o maior personagem do livro, a Torá não diz como os pais o chamaram. Só sabemos o nome que ele recebeu meses depois, de uma princesa egípcia: \"E chamou o seu nome Moshé, e disse: porque das águas o tirei\" (Shemot 2:10).",
+    "O Midrash diz que Moshé tinha dez nomes. E que Deus lhe disse: de todos eles, só vou te chamar pelo nome que te deu Bitya, a filha do Faraó. Por que justamente esse? \"Daqui se vê a recompensa de quem faz bondade.\"",
+    "Pense no que ela fez. O pai dela tinha mandado jogar os meninos no rio. Ela viu o cesto, abriu, viu um menino chorando e entendeu logo: \"este é dos filhos dos hebreus\". Sabia exatamente a ordem que estava desobedecendo, e o tirou da água.",
+    "O nome Moshé guarda esse gesto. Cada vez que alguém o chamava, lembrava que ele estava vivo porque uma pessoa não virou o rosto. E foi isso que ele aprendeu a fazer: quando cresceu, saiu para ver os seus irmãos, defendeu quem apanhava e ajudou as filhas de Yitró no poço. Quem foi tirado das águas tirou um povo inteiro.",
+    "Os pais nos dão um nome quando nascemos. Outro nome, o que as pessoas lembram, vem daquilo que fazemos pelos outros. Shabat shalom!"
+   ],
+   "pergunta": "Quem já \"tirou você da água\" num momento difícil, e essa pessoa sabe disso?",
+   "fontes": ["Shemot 2:1-17", "Vayikrá Rabá 1:3", "Shemot Rabá 1:26"]
+  },
+  "criancas": {
+   "pequenos": [
+    { "p": "Onde a mãe de Moshé o escondeu?", "r": "Num cesto, entre os juncos, na beira do rio." },
+    { "p": "Quem ficou de longe olhando o cesto?", "r": "A irmã dele, Miriam." },
+    { "p": "Quem encontrou o bebê?", "r": "A filha do Faraó. Ela teve pena dele e cuidou dele como um filho." },
+    { "p": "O que Moshé viu de estranho no deserto?", "r": "Uma sarça, um arbusto, que pegava fogo e não queimava!" },
+    { "p": "No que se transformou o cajado de Moshé?", "r": "Numa serpente. E depois voltou a ser cajado." }
+   ],
+   "maiores": [
+    { "p": "Quem eram Shifrá e Puá, e por que foram corajosas?", "r": "As parteiras. O Faraó mandou matar os meninos, e elas não obedeceram, porque temiam a Deus. Rashi explica que eram Yochéved e Miriam. (1:15-17)" },
+    { "p": "O que quer dizer o nome Moshé?", "r": "A filha do Faraó explicou: \"porque das águas o tirei\". (2:10)" },
+    { "p": "Quem amamentou Moshé depois que a princesa o encontrou?", "r": "A própria mãe dele! Miriam ofereceu chamar uma ama e trouxe a mãe, que ainda recebeu salário. (2:7-9)" },
+    { "p": "Por que Moshé disse que não podia falar com o Faraó?", "r": "Porque não era \"homem de palavras\". Deus respondeu que estaria com a boca dele e mandou o irmão, Aharon, junto. (4:10-16)" },
+    { "p": "Aharon era o irmão mais velho. Ficou com inveja quando Moshé foi escolhido?", "r": "Não. Foi ao encontro dele e se alegrou no coração. (4:14 e 4:27)" }
+   ],
+   "conversa": "Miriam era só uma menina e ajudou a salvar o irmão. O que uma criança pode fazer para ajudar alguém esta semana?"
+  }
+ },
+ "2027-01-03": { "gancho": { "bloco": "chumash", "pergunta": "De onde vêm os quatro copos do Seder de Pessach?" } },
+ "2027-01-04": { "gancho": { "bloco": "guemara", "pergunta": "Que letra falta no Ashrei, e por quê?" } }
+}
