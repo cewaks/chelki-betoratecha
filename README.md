@@ -14,13 +14,17 @@ Guemará: além da tradução, cada trecho tem `ptExp` (explicação do trecho, 
 
 **Shabat:** não há estudo. O gerador não cria arquivo para sábado; Mishná, Guemará e Peninei continuam no domingo de onde pararam. No app, o Shabat não quebra a sequência.
 
+**Sexta:** além dos quatro blocos, um dvar Torá para a mesa e perguntas e respostas para as crianças (nível de 8 anos), com folha para imprimir antes do Shabat. Não contam para o 4/4.
+
 As posições das leituras em sequência ficam em `tools/plano.json` (uma entrada por data). Para mudar de livro do Peninei ou de tratado, edite a última entrada ali.
 O programa começa em 13/12/2026 (constante `INICIO` no index.html); dias anteriores foram removidos e marcações de antes dessa data são apagadas pelo app.
 
 ## Como funciona
 - `conteudo/AAAA-MM-DD.json` — o estudo pronto de cada dia (hebraico + português + explicação).
 - Se o arquivo do dia não existir, o app avisa e aponta para a Sefaria.
-- Dias anteriores com blocos não marcados aparecem em "Ficou para trás" na tela de hoje.
+- A tela inicial mostra os quatro blocos em volta da pergunta do dia (`gancho`), como numa página do Talmud; o estudo abre um bloco por vez, com a reza antes e depois.
+- Um bloco marcado já mantém a sequência de dias; os quatro completam o dia.
+- Dias anteriores com blocos não marcados aparecem no fim da tela de hoje.
 - Progresso (dias marcados, sequência, preferências) fica no `localStorage` do aparelho e, com login (mesma conta do app Tarefas), é sincronizado na tabela `chelki_progresso` do Supabase (RLS: cada usuário só vê o próprio progresso). Também há exportar/importar backup nos Ajustes.
 - Cada bloco em sequência mostra o avanço (campo `avanco` gerado pelo `rascunho.mjs`, ex.: "Berachot · daf 3 de 64").
 - `conteudo/glossario.json`: termos técnicos com definição curta; o app sublinha a 1ª ocorrência de cada termo por bloco. Ao traduzir dias novos, acrescentar termos novos que apareçam.
@@ -35,6 +39,12 @@ NODE_USE_ENV_PROXY=1 node tools/rascunho.mjs 2026-12-15 2026-12-16 ...   # datas
 #    (um item de "pt" por segmento de hebraico — o script confere)
 # 3. juntar e atualizar conteudo/indice.json
 node tools/juntar.mjs tools/pt-xxxx.json
+# 4. pergunta do dia (todo dia) e, na sexta, dvar Torá e perguntas das crianças, num arquivo tools/extras-*.json:
+#    { "AAAA-MM-DD": { "gancho": { "bloco": "guemara", "pergunta": "..." },
+#        "mesa": { "titulo", "texto": [parágrafos], "pergunta", "fontes": [...] },
+#        "criancas": { "perguntas": [{ "p", "r" }], "conversa" } } }
+#    a pergunta do dia tem de ser respondida pelo bloco indicado; as fontes do dvar Torá têm de ser conferidas
+node tools/extras.mjs tools/extras-xxxx.json
 ```
 (`NODE_USE_ENV_PROXY=1` só é necessário no ambiente com proxy do Claude Code.)
 

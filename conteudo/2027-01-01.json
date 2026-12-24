@@ -212,5 +212,66 @@
    ],
    "explicacao": "Sexta-feira: 6ª e 7ª aliyá de Shemot, fechando a parashá. Moshé volta ao Egito com o cajado, Aharon o encontra com um beijo, e o povo acredita. Mas o primeiro encontro com o Faraó dá errado: 'quem é o Eterno?' — e o trabalho piora, sem palha para os tijolos. A parashá termina com a pergunta dura de Moshé, 'por que fizeste mal a este povo?', e a promessa: 'agora verás'. Às vezes a redenção começa com as coisas piorando."
   }
- ]
+ ],
+ "gancho": {
+  "bloco": "mishna",
+  "pergunta": "Quantos anos-novos existem no calendário judaico?"
+ },
+ "mesa": {
+  "titulo": "O nome que ficou",
+  "texto": [
+   "O livro se chama Shemot, \"Nomes\", e começa com uma lista de nomes. Mas quando nasce o maior personagem do livro, a Torá não diz como os pais o chamaram. Só sabemos o nome que ele recebeu meses depois, de uma princesa egípcia: \"E chamou o seu nome Moshé, e disse: porque das águas o tirei\" (Shemot 2:10).",
+   "O Midrash diz que Moshé tinha dez nomes. E que Deus lhe disse: de todos eles, só vou te chamar pelo nome que te deu Bitya, a filha do Faraó. Por que justamente esse? \"Daqui se vê a recompensa de quem faz bondade.\"",
+   "Pense no que ela fez. O pai dela tinha mandado jogar os meninos no rio. Ela viu o cesto, abriu, viu um menino chorando e entendeu logo: \"este é dos filhos dos hebreus\". Sabia exatamente a ordem que estava desobedecendo, e o tirou da água.",
+   "O nome Moshé guarda esse gesto. Cada vez que alguém o chamava, lembrava que ele estava vivo porque uma pessoa não virou o rosto. E foi isso que ele aprendeu a fazer: quando cresceu, saiu para ver os seus irmãos, defendeu quem apanhava e ajudou as filhas de Yitró no poço. Quem foi tirado das águas tirou um povo inteiro.",
+   "Os pais nos dão um nome quando nascemos. Outro nome, o que as pessoas lembram, vem daquilo que fazemos pelos outros. Shabat shalom!"
+  ],
+  "pergunta": "Quem já \"tirou você da água\" num momento difícil, e essa pessoa sabe disso?",
+  "fontes": [
+   "Shemot 2:1-17",
+   "Vayikrá Rabá 1:3",
+   "Shemot Rabá 1:26"
+  ]
+ },
+ "criancas": {
+  "perguntas": [
+   {
+    "p": "Onde a mãe de Moshé o escondeu?",
+    "r": "Num cesto, entre os juncos, na beira do rio."
+   },
+   {
+    "p": "Quem encontrou o bebê?",
+    "r": "A filha do Faraó. Ela teve pena dele e cuidou dele como um filho."
+   },
+   {
+    "p": "O que Moshé viu de estranho no deserto?",
+    "r": "Uma sarça, um arbusto, que pegava fogo e não queimava!"
+   },
+   {
+    "p": "No que se transformou o cajado de Moshé?",
+    "r": "Numa serpente. E depois voltou a ser cajado."
+   },
+   {
+    "p": "Quem eram Shifrá e Puá, e por que foram corajosas?",
+    "r": "As parteiras. O Faraó mandou matar os meninos, e elas não obedeceram, porque temiam a Deus. Rashi explica que eram Yochéved e Miriam. (1:15-17)"
+   },
+   {
+    "p": "O que quer dizer o nome Moshé?",
+    "r": "A filha do Faraó explicou: \"porque das águas o tirei\". (2:10)"
+   },
+   {
+    "p": "Quem amamentou Moshé depois que a princesa o encontrou?",
+    "r": "A própria mãe dele! Miriam ofereceu chamar uma ama e trouxe a mãe, que ainda recebeu salário. (2:7-9)"
+   },
+   {
+    "p": "Por que Moshé disse que não podia falar com o Faraó?",
+    "r": "Porque não era \"homem de palavras\". Deus respondeu que estaria com a boca dele e mandou o irmão, Aharon, junto. (4:10-16)"
+   },
+   {
+    "p": "Aharon era o irmão mais velho. Ficou com inveja quando Moshé foi escolhido?",
+    "r": "Não. Foi ao encontro dele e se alegrou no coração. (4:14 e 4:27)"
+   }
+  ],
+  "conversa": "Miriam era só uma menina e ajudou a salvar o irmão. O que uma criança pode fazer para ajudar alguém esta semana?"
+ }
 }

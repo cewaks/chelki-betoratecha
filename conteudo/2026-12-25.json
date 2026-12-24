@@ -190,5 +190,63 @@
    ],
    "explicacao": "Sexta-feira: 6ª e 7ª aliyá de Vayechi, que fecham o livro de Bereshit. Morre Yaakov e é levado à Me'arat HaMachpelá; os irmãos temem a vingança de Yossef, e ele responde: 'vós pensastes o mal, Deus o pensou para o bem'. No fim, Yossef morre aos 110 anos e faz os irmãos jurarem levar os seus ossos para a Terra de Israel — a promessa da redenção. Ao terminar um livro da Torá diz-se: Chazak, chazak venitchazek!"
   }
- ]
+ ],
+ "gancho": {
+  "bloco": "guemara",
+  "pergunta": "Até a meia-noite, David dormia como um cavalo. E depois dela?"
+ },
+ "mesa": {
+  "titulo": "O mesmo poço, visto de dois lados",
+  "texto": [
+   "Yaakov morre, a família o enterra em Chevron e volta para o Egito. E de repente os irmãos de Yossef ficam com medo: \"Talvez Yossef nos odeie e nos devolva todo o mal que lhe fizemos\" (Bereshit 50:15). Mas eles já viviam em paz havia dezessete anos. O que mudou?",
+   "O Midrash conta uma cena que não está escrita na Torá. Na volta do enterro, Yossef saiu do caminho e foi até o poço onde os irmãos o tinham jogado quando era jovem. Os irmãos viram e pensaram: ele não esqueceu. Agora que o pai morreu, vai se vingar.",
+   "Só que Yossef tinha ido até lá para dizer uma bênção: \"Bendito Aquele que me fez um milagre neste lugar.\" Os irmãos olharam para o poço e viram a culpa deles. Yossef olhou para o mesmo poço e viu o lugar onde Deus o salvou.",
+   "É isso que ele responde quando os irmãos se ajoelham diante dele: \"Vós pensastes mal contra mim; Deus o pensou para o bem\" (50:20). Yossef não diz que o que fizeram foi certo, nem finge que não doeu. Ele escolhe qual história contar sobre o que viveu. E não para nas palavras: promete sustentar os irmãos e os filhos deles, \"e falou ao coração deles\".",
+   "Todos nós temos algum poço no passado. Não dá para mudar o que aconteceu ali. Dá para voltar a ele e perguntar: o que nasceu daquilo? Quem me ajudou a sair? O livro de Bereshit começou com dois irmãos, Káyin e Hével, que não souberam viver juntos. Ele se encerra com irmãos que se reconciliam. Chazak, chazak venitchazek. Shabat shalom!"
+  ],
+  "pergunta": "Que momento difícil você hoje consegue olhar e agradecer por algo que veio dele?",
+  "fontes": [
+   "Bereshit 50:15-21",
+   "Bereshit Rabá 100:8",
+   "Midrash Tanchuma, Vayechi",
+   "Chizkuni sobre Bereshit 50:15"
+  ]
+ },
+ "criancas": {
+  "perguntas": [
+   {
+    "p": "Yaakov comparou alguns filhos com animais. Quem era o leão?",
+    "r": "Yehudá. O leão é forte e corajoso, e da família de Yehudá veio o rei David."
+   },
+   {
+    "p": "E quem era a gazela, que corre bem rápido?",
+    "r": "Naftali."
+   },
+   {
+    "p": "Como se chamavam os dois filhos de Yossef?",
+    "r": "Efraim e Menashe. Na sexta à noite, muitos pais abençoam os filhos dizendo: \"Que Deus te faça como Efraim e como Menashe.\""
+   },
+   {
+    "p": "Os irmãos foram maus com Yossef. O que Yossef fez no final?",
+    "r": "Não se vingou. Falou com carinho e prometeu cuidar deles e dos filhos deles."
+   },
+   {
+    "p": "Por que Yaakov cruzou as mãos quando abençoou Efraim e Menashe?",
+    "r": "Para pôr a mão direita sobre Efraim, que era o mais novo. Yossef tentou corrigir, mas Yaakov disse: \"Eu sei, meu filho, eu sei.\" (Bereshit 48:14-19)"
+   },
+   {
+    "p": "Onde Yaakov pediu para ser enterrado, e quem já estava lá?",
+    "r": "Na gruta de Machpelá, em Chevron. Lá estavam Avraham e Sará, Yitschak e Rivká, e Leá. (49:29-31)"
+   },
+   {
+    "p": "Por que os irmãos ficaram com medo de Yossef depois do enterro?",
+    "r": "Acharam que ele só tinha sido bom por causa do pai. O Midrash conta que eles o viram parar no poço, mas ele estava lá para agradecer a Deus."
+   },
+   {
+    "p": "O que Yossef fez os irmãos jurarem antes de morrer? Quem cumpriu a promessa?",
+    "r": "Que levariam os seus ossos para a Terra de Israel. Quem os levou na saída do Egito foi Moshé. (50:25 e Shemot 13:19)"
+   }
+  ],
+  "conversa": "Se um irmão ou um amigo te magoou e depois pediu desculpas, o que ajuda você a perdoar de verdade?"
+ }
 }
