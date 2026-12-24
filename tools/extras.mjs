@@ -14,7 +14,7 @@ for (const [data, x] of Object.entries(extras)) {
   if (new Date(data + 'T12:00:00Z').getUTCDay() === 5) {
     const m = x.mesa, c = x.criancas;
     exige(m && texto(m.titulo) && m.texto?.length && m.texto.every(texto) && texto(m.pergunta) && m.fontes?.length, `${data}: sexta sem dvar Torá completo (mesa)`);
-    exige(c && perguntas(c.pequenos) && perguntas(c.maiores) && texto(c.conversa), `${data}: sexta sem perguntas completas (criancas)`);
+    exige(c && perguntas(c.perguntas) && texto(c.conversa), `${data}: sexta sem perguntas completas (criancas)`);
   }
   for (const k of ['gancho', 'mesa', 'criancas']) if (x[k]) dia[k] = x[k];
   await writeFile(arq, JSON.stringify(dia, null, 1));

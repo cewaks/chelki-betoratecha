@@ -213,11 +213,7 @@
   ]
  },
  "criancas": {
-  "pequenos": [
-   {
-    "p": "Quantos filhos homens Yaakov tinha?",
-    "r": "Doze! Deles vieram as doze tribos de Israel."
-   },
+  "perguntas": [
    {
     "p": "Yaakov comparou alguns filhos com animais. Quem era o leão?",
     "r": "Yehudá. O leão é forte e corajoso, e da família de Yehudá veio o rei David."
@@ -233,16 +229,10 @@
    {
     "p": "Os irmãos foram maus com Yossef. O que Yossef fez no final?",
     "r": "Não se vingou. Falou com carinho e prometeu cuidar deles e dos filhos deles."
-   }
-  ],
-  "maiores": [
+   },
    {
     "p": "Por que Yaakov cruzou as mãos quando abençoou Efraim e Menashe?",
     "r": "Para pôr a mão direita sobre Efraim, que era o mais novo. Yossef tentou corrigir, mas Yaakov disse: \"Eu sei, meu filho, eu sei.\" (Bereshit 48:14-19)"
-   },
-   {
-    "p": "Quantos anos Yaakov viveu no Egito?",
-    "r": "Dezessete. É a mesma idade que Yossef tinha quando a história dele com os irmãos começou. (47:28 e 37:2)"
    },
    {
     "p": "Onde Yaakov pediu para ser enterrado, e quem já estava lá?",

@@ -540,7 +540,7 @@ function inicio() {
     <p class="sob">${esc(fraseSequencia())}</p></div>`;
   const linha = (atrib, t, sub) => `<li><button ${atrib}><span><b>${t}</b><span>${esc(sub)}</span></span>${SETA}</button></li>`;
   $('#atalhos').innerHTML = (atual.mesa ? linha('data-abre="mesa"', 'Dvar Torá para a mesa', atual.mesa.titulo) : '')
-    + (atual.criancas ? linha('data-abre="criancas"', 'Perguntas para as crianças', `${atual.criancas.pequenos.length} para os pequenos, ${atual.criancas.maiores.length} para os maiores`) : '')
+    + (atual.criancas ? linha('data-abre="criancas"', 'Perguntas para as crianças', `${atual.criancas.perguntas.length} perguntas com respostas`) : '')
     + `<li><a href="${OUVIR}#d-${dia}" target="_blank" rel="noopener"><span><b>Ouvir o estudo</b><span>Os quatro blocos em áudio</span></span>${SETA}</a></li>`;
   ligaAbre($('#v-hoje'));
 }
@@ -574,7 +574,7 @@ function telaMesa(m) {
 }
 function telaCriancas(c) {
   return `<h2>Perguntas para as crianças</h2><p class="meta">Parashat ${esc(atual.parasha.en)}</p>
-    <h3>Para os pequenos</h3>${itens(c.pequenos)}<h3>Para os maiores</h3>${itens(c.maiores)}
+    ${itens(c.perguntas)}
     <p class="perg">${esc(c.conversa)}</p>`;
 }
 const PODE_IMPRIMIR = typeof window.print === 'function';
@@ -582,7 +582,7 @@ function imprime() {
   const m = atual.mesa, c = atual.criancas;
   const qs = l => l.map(x => `<div class="q"><b>${esc(x.p)}</b>${esc(x.r)}</div>`).join('');
   $('#impressao').innerHTML = `${m ? `<h1>${esc(m.titulo)}</h1><p class="quando">Parashat ${esc(atual.parasha.en)}, ${esc(fmtG(dia))}</p>${m.texto.map(t => `<p>${esc(t)}</p>`).join('')}<h3>Para conversar na mesa</h3><p>${esc(m.pergunta)}</p><p class="f">Fontes: ${m.fontes.map(esc).join('; ')}.</p>` : ''}
-    ${c ? `<div class="${m ? 'nova' : ''}"><h2>Perguntas para as crianças</h2><h3>Para os pequenos</h3>${qs(c.pequenos)}<h3>Para os maiores</h3>${qs(c.maiores)}<h3>Para conversar</h3><p>${esc(c.conversa)}</p></div>` : ''}`;
+    ${c ? `<div class="${m ? 'nova' : ''}"><h2>Perguntas para as crianças</h2>${qs(c.perguntas)}<h3>Para conversar</h3><p>${esc(c.conversa)}</p></div>` : ''}`;
   window.print();
 }
 

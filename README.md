@@ -14,7 +14,7 @@ Guemará: além da tradução, cada trecho tem `ptExp` (explicação do trecho, 
 
 **Shabat:** não há estudo. O gerador não cria arquivo para sábado; Mishná, Guemará e Peninei continuam no domingo de onde pararam. No app, o Shabat não quebra a sequência.
 
-**Sexta:** além dos quatro blocos, um dvar Torá para a mesa e perguntas e respostas para as crianças (pequenos e maiores), com folha para imprimir antes do Shabat. Não contam para o 4/4.
+**Sexta:** além dos quatro blocos, um dvar Torá para a mesa e perguntas e respostas para as crianças (nível de 8 anos), com folha para imprimir antes do Shabat. Não contam para o 4/4.
 
 As posições das leituras em sequência ficam em `tools/plano.json` (uma entrada por data). Para mudar de livro do Peninei ou de tratado, edite a última entrada ali.
 O programa começa em 13/12/2026 (constante `INICIO` no index.html); dias anteriores foram removidos e marcações de antes dessa data são apagadas pelo app.
@@ -42,7 +42,7 @@ node tools/juntar.mjs tools/pt-xxxx.json
 # 4. pergunta do dia (todo dia) e, na sexta, dvar Torá e perguntas das crianças, num arquivo tools/extras-*.json:
 #    { "AAAA-MM-DD": { "gancho": { "bloco": "guemara", "pergunta": "..." },
 #        "mesa": { "titulo", "texto": [parágrafos], "pergunta", "fontes": [...] },
-#        "criancas": { "pequenos": [{ "p", "r" }], "maiores": [{ "p", "r" }], "conversa" } } }
+#        "criancas": { "perguntas": [{ "p", "r" }], "conversa" } } }
 #    a pergunta do dia tem de ser respondida pelo bloco indicado; as fontes do dvar Torá têm de ser conferidas
 node tools/extras.mjs tools/extras-xxxx.json
 ```

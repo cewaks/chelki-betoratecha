@@ -234,14 +234,10 @@
   ]
  },
  "criancas": {
-  "pequenos": [
+  "perguntas": [
    {
     "p": "Onde a mãe de Moshé o escondeu?",
     "r": "Num cesto, entre os juncos, na beira do rio."
-   },
-   {
-    "p": "Quem ficou de longe olhando o cesto?",
-    "r": "A irmã dele, Miriam."
    },
    {
     "p": "Quem encontrou o bebê?",
@@ -254,9 +250,7 @@
    {
     "p": "No que se transformou o cajado de Moshé?",
     "r": "Numa serpente. E depois voltou a ser cajado."
-   }
-  ],
-  "maiores": [
+   },
    {
     "p": "Quem eram Shifrá e Puá, e por que foram corajosas?",
     "r": "As parteiras. O Faraó mandou matar os meninos, e elas não obedeceram, porque temiam a Deus. Rashi explica que eram Yochéved e Miriam. (1:15-17)"
