@@ -22,7 +22,7 @@ O programa começa em 13/12/2026 (constante `INICIO` no index.html); dias anteri
 ## Como funciona
 - `conteudo/AAAA-MM-DD.json` — o estudo pronto de cada dia (hebraico + português + explicação).
 - Se o arquivo do dia não existir, o app avisa e aponta para a Sefaria.
-- A tela inicial mostra os quatro blocos em volta da pergunta do dia (`gancho`), como numa página do Talmud; o estudo abre um bloco por vez, com a reza antes e depois.
+- A tela inicial é uma casa em Jerusalém: cada bloco estudado acende uma janela, e embaixo fica a pergunta do dia (`gancho`). O céu muda com a hora; o estudo abre um bloco por vez, com a reza antes e depois.
 - Um bloco marcado já mantém a sequência de dias; os quatro completam o dia.
 - Dias anteriores com blocos não marcados aparecem no fim da tela de hoje.
 - Progresso (dias marcados, sequência, preferências) fica no `localStorage` do aparelho e, com login (mesma conta do app Tarefas), é sincronizado na tabela `chelki_progresso` do Supabase (RLS: cada usuário só vê o próprio progresso). Também há exportar/importar backup nos Ajustes.
