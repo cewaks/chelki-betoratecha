@@ -22,9 +22,8 @@ O programa começa em 13/12/2026 (constante `INICIO` no index.html); dias anteri
 ## Como funciona
 - `conteudo/AAAA-MM-DD.json` — o estudo pronto de cada dia (hebraico + português + explicação).
 - Se o arquivo do dia não existir, o app avisa e aponta para a Sefaria.
-- A tela inicial é uma casa em Jerusalém: cada bloco estudado acende uma janela, e embaixo fica a pergunta do dia (`gancho`). O céu muda com a hora; o estudo abre um bloco por vez, com a reza antes e depois.
 - Um bloco marcado já mantém a sequência de dias; os quatro completam o dia.
-- Dias anteriores com blocos não marcados aparecem no fim da tela de hoje.
+- Dias anteriores com blocos não marcados aparecem em "Ficou para trás" na tela de hoje.
 - Progresso (dias marcados, sequência, preferências) fica no `localStorage` do aparelho e, com login (mesma conta do app Tarefas), é sincronizado na tabela `chelki_progresso` do Supabase (RLS: cada usuário só vê o próprio progresso). Também há exportar/importar backup nos Ajustes.
 - Cada bloco em sequência mostra o avanço (campo `avanco` gerado pelo `rascunho.mjs`, ex.: "Berachot · daf 3 de 64").
 - `conteudo/glossario.json`: termos técnicos com definição curta; o app sublinha a 1ª ocorrência de cada termo por bloco. Ao traduzir dias novos, acrescentar termos novos que apareçam.
@@ -39,11 +38,11 @@ NODE_USE_ENV_PROXY=1 node tools/rascunho.mjs 2026-12-15 2026-12-16 ...   # datas
 #    (um item de "pt" por segmento de hebraico — o script confere)
 # 3. juntar e atualizar conteudo/indice.json
 node tools/juntar.mjs tools/pt-xxxx.json
-# 4. pergunta do dia (todo dia) e, na sexta, dvar Torá e perguntas das crianças, num arquivo tools/extras-*.json:
-#    { "AAAA-MM-DD": { "gancho": { "bloco": "guemara", "pergunta": "..." },
+# 4. na sexta, dvar Torá e perguntas das crianças, num arquivo tools/extras-*.json:
+#    { "AAAA-MM-DD": {
 #        "mesa": { "titulo", "texto": [parágrafos], "pergunta", "fontes": [...] },
 #        "criancas": { "perguntas": [{ "p", "r" }], "conversa" } } }
-#    a pergunta do dia tem de ser respondida pelo bloco indicado; as fontes do dvar Torá têm de ser conferidas
+#    (opcional: "gancho", pergunta do dia, hoje não exibida no app); as fontes do dvar Torá têm de ser conferidas
 node tools/extras.mjs tools/extras-xxxx.json
 ```
 (`NODE_USE_ENV_PROXY=1` só é necessário no ambiente com proxy do Claude Code.)
