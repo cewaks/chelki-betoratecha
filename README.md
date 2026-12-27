@@ -10,7 +10,7 @@ PWA pessoal de estudo diário (~10 min), no espírito do "ותן חלקנו": um
 | Halachá | Peninei Halachá (Rav Eliezer Melamed) | 1 seção por dia. 13–25/12: Shabat 1:1–1:12 (pausado; retomar em 1:13 — já traduzido na reserva). Desde 27/12: Likutim I 1:1 (sem tradução inglesa na Sefaria: traduzir do hebraico) |
 | Chumash | aliyá do dia da parashá | domingo = 1ª … quinta = 5ª, sexta = 6ª + 7ª (calendário de Israel) |
 
-Guemará: além da tradução, cada trecho tem `ptExp` (explicação do trecho, a partir do comentário do Rav Steinsaltz — campo `steinsaltz` do rascunho — e da edição William Davidson). Rezas antes/depois do estudo: Berachot 28b.
+Guemará: além da tradução, cada trecho tem `ptExp` (explicação do trecho, a partir do comentário do Rav Steinsaltz — campo `steinsaltz` do rascunho — e da edição William Davidson). Rezas antes/depois do estudo: Berachot 28b, na versão mais completa dos sidurim (com os versículos), e, para quem estuda sozinho, a do Taz (Orach Chayim 110:8).
 
 **Shabat:** não há estudo. O gerador não cria arquivo para sábado; Mishná, Guemará e Peninei continuam no domingo de onde pararam. No app, o Shabat não quebra a sequência.
 
